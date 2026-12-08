@@ -456,7 +456,7 @@ a { color: inherit; }
 .lightbox-backdrop.open { display: flex; }
 
 .lightbox-modal {
-  width: min(1760px, 98vw);
+  width: min(1780px, 98vw);
   height: 96vh;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -464,12 +464,12 @@ a { color: inherit; }
   box-shadow: var(--shadow-lg);
   overflow: hidden;
   display: grid;
-  grid-template-columns: minmax(0, 1.18fr) minmax(520px, 1.0fr);
+  grid-template-columns: minmax(0, 1.10fr) minmax(540px, 1.05fr);
   position: relative;
   transition: grid-template-columns 0.18s ease;
 }
 .lightbox-modal.wide-text {
-  grid-template-columns: minmax(0, 0.72fr) minmax(640px, 1.35fr);
+  grid-template-columns: minmax(0, 0.70fr) minmax(660px, 1.40fr);
 }
 @media (max-width: 1080px) {
   .lightbox-modal, .lightbox-modal.wide-text { grid-template-columns: 1fr; grid-template-rows: 42vh 1fr; height: 96vh; }
@@ -569,12 +569,12 @@ a { color: inherit; }
 .btn-copy-abs:hover { border-color: var(--accent); color: var(--accent); }
 
 .caption-block {
-  padding: 7px 10px; border-radius: 8px; background: var(--surface);
-  border-left: 3px solid var(--accent); font-size: 12.2px; line-height: 1.5; color: var(--text-2);
+  padding: 8px 11px; border-radius: 8px; background: var(--surface);
+  border-left: 3px solid var(--accent); font-size: 13.5px; line-height: 1.52; color: var(--text-2);
 }
 .caption-block strong { color: var(--text); }
 .abstract-text {
-  margin: 0; font-size: 13.4px; line-height: 1.66; color: var(--text);
+  margin: 0; font-size: 16px; line-height: 1.72; color: var(--text);
   white-space: pre-wrap;
 }
 
@@ -1118,6 +1118,39 @@ window.__AKR_GALLERY_DATA__ = {"built_at": "2026-12-07 22:05", "total": 174, "to
     applyTransform();
   }
 
+  function fitAbstractFont() {
+    if (!lightbox.classList.contains("open")) return;
+    const sidebar = lightbox.querySelector(".lb-sidebar");
+    const absEl = $("lb-abs-text");
+    const capEl = $("lb-caption");
+    if (!sidebar || !absEl) return;
+    // 移动端上下布局不强行压字号
+    if (window.innerWidth <= 1080) {
+      absEl.style.fontSize = "15px";
+      absEl.style.lineHeight = "1.68";
+      capEl.style.fontSize = "13px";
+      return;
+    }
+    let fs = state.absLang === "zh" ? 17.0 : 15.5;
+    let lh = state.absLang === "zh" ? 1.74 : 1.62;
+    let capFs = 13.5;
+    absEl.style.fontSize = fs + "px";
+    absEl.style.lineHeight = String(lh);
+    capEl.style.fontSize = capFs + "px";
+
+    // 自适应微调：在不出现滚动条的前提下保持尽可能大的清晰字号
+    let guard = 0;
+    while (sidebar.scrollHeight > sidebar.clientHeight + 1 && fs > 12.5 && guard < 24) {
+      fs = Math.round((fs - 0.5) * 10) / 10;
+      if (fs <= 15.0) lh = Math.max(1.52, Math.round((lh - 0.04) * 100) / 100);
+      if (fs <= 14.5 && capFs > 12.0) capFs = Math.round((capFs - 0.5) * 10) / 10;
+      absEl.style.fontSize = fs + "px";
+      absEl.style.lineHeight = String(lh);
+      capEl.style.fontSize = capFs + "px";
+      guard += 1;
+    }
+  }
+
   function renderLightboxLang(rec) {
     const isZh = state.absLang === "zh";
     $("lb-title").textContent = isZh ? (rec.title_zh || rec.title) : rec.title;
@@ -1134,6 +1167,7 @@ window.__AKR_GALLERY_DATA__ = {"built_at": "2026-12-07 22:05", "total": 174, "to
     const btn = $("btn-abs-lang");
     btn.classList.toggle("is-zh", isZh);
     btn.textContent = isZh ? "查看英文原文" : "切换中文摘要";
+    requestAnimationFrame(fitAbstractFont);
   }
 
   function openLightbox(idx) {
@@ -1190,6 +1224,7 @@ window.__AKR_GALLERY_DATA__ = {"built_at": "2026-12-07 22:05", "total": 174, "to
     lightbox.classList.add("open");
     document.body.style.overflow = "hidden";
     writeUrlState(rec.id);
+    requestAnimationFrame(fitAbstractFont);
   }
 
   function updateLbFav(rec) {
@@ -1242,10 +1277,12 @@ window.__AKR_GALLERY_DATA__ = {"built_at": "2026-12-07 22:05", "total": 174, "to
     const modal = lightbox.querySelector(".lightbox-modal");
     const isWide = modal.classList.toggle("wide-text");
     $("btn-wide-text").textContent = isWide ? "还原宽度" : "加宽阅读";
+    setTimeout(fitAbstractFont, 200);
   };
 
   $("lb-authors").onclick = () => {
     $("lb-authors").classList.toggle("expanded");
+    requestAnimationFrame(fitAbstractFont);
   };
 
   $("btn-copy-abs").onclick = async () => {
@@ -1354,6 +1391,7 @@ window.__AKR_GALLERY_DATA__ = {"built_at": "2026-12-07 22:05", "total": 174, "to
     rTimer = setTimeout(() => {
       const nc = getColCount();
       if (nc !== lastCols) { lastCols = nc; rebuildMasonry(); }
+      fitAbstractFont();
     }, 160);
   });
 
