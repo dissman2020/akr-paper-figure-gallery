@@ -39,7 +39,18 @@
       "aspect_ratio": 1.846,
       "size_kb": 249.9,
       "featured_group": "主图画法与标杆",
-      "akr_takeaway": "顶会最经典的“左痛点对比（盲目检索）+ 右按需反思闭环”Figure 1 构图范本，按需检索+评判机制也是 AKR 重要基线参照。"
+      "akr_takeaway": "顶会最经典的“左痛点对比（盲目检索）+ 右按需反思闭环”Figure 1 构图范本，按需检索+评判机制也是 AKR 重要基线参照。",
+      "paper_type": "方法创新",
+      "score_motivation": 5,
+      "score_logic": 5,
+      "score_aesthetics": 5,
+      "taste_total": 15,
+      "taste_tier": "S",
+      "plain_analogy": "写文章按需翻书，边写边逐句自查依据并择优定稿。",
+      "motivation_note": "打破传统RAG不分青红皂白固定拉回Top-K强塞上下文的默认假设，直指盲目检索伤害通用性与事实性的核心盲区。",
+      "logic_note": "剥去术语，就是让模型边写边判查不查、准不准、有无依据，用单模型自回归统一生成与审稿，机制可靠直觉极强。",
+      "aesthetics_note": "左痛点对比右三步闭环，顶部问答、底部写游记形成双例对照，绿红反思标签语义鲜明且零冗余框，看图即懂全文。",
+      "taste_summary": "范式破局典范：用可学习反思符打通按需检索与事实验证，架构图堪比教科书。"
     },
     {
       "rank": 2,
@@ -78,7 +89,18 @@
       "aspect_ratio": 2.568,
       "size_kb": 177.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "基准评测",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "把带时间戳的线索对话，按需塞进可拉长的聊天史里考记忆。",
+      "motivation_note": "打破以往对话评测长度固定、能力单一的局限，定义含更新与拒答的五维可伸缩记忆考题；配套方法优化仍属检索常规改进。",
+      "logic_note": "将证据句构造、模拟对话与测试期动态插桩历史解耦，控制变量清晰可靠；索引—检索—阅读三阶段拆解也直白稳妥。",
+      "aesthetics_note": "图2用红字标出证据并展示时间戳与历史穿插过程，信息实在但对话文本偏密，左右子图缺衔接箭头需读图注串联。",
+      "taste_summary": "标杆级长时记忆评测范式，拆解清晰可复用，但配套优化偏工程常规。"
     },
     {
       "rank": 3,
@@ -123,7 +145,18 @@
       "aspect_ratio": 1.667,
       "size_kb": 288.6,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 5,
+      "score_logic": 5,
+      "score_aesthetics": 4,
+      "taste_total": 14,
+      "taste_tier": "S",
+      "plain_analogy": "小助手分组看材料并行草拟方案，大专家单遍审稿择优。",
+      "motivation_note": "打破大模型须通读全量检索文档或专训反思的默认假设，将推测解码思想升维迁移至篇章级RAG大小模型分工。",
+      "logic_note": "迁移并行起草与专家单遍审稿的成熟机制，分簇输入同步缓解长文位置偏差并降延迟，因果直观且极高置信。",
+      "aesthetics_note": "图1采用上三栏旧范式对比加下红框三步流，同色圆圈直观表征聚簇分稿与择优闭环，仅解说文字略密。",
+      "taste_summary": "大小模型草拟验证解耦的范式佳作，极简高效且免微调大模型。"
     },
     {
       "rank": 4,
@@ -162,7 +195,18 @@
       "aspect_ratio": 2.079,
       "size_kb": 276.7,
       "featured_group": "主图画法与标杆",
-      "akr_takeaway": "提出“充分上下文”分层剖析视角，精准区分“没查够”与“查到了但用错/幻觉”，非常适合 AKR 论文动机图与误差拆解。"
+      "akr_takeaway": "提出“充分上下文”分层剖析视角，精准区分“没查够”与“查到了但用错/幻觉”，非常适合 AKR 论文动机图与误差拆解。",
+      "paper_type": "实证诊断",
+      "score_motivation": 5,
+      "score_logic": 4,
+      "score_aesthetics": 5,
+      "taste_total": 14,
+      "taste_tier": "S",
+      "plain_analogy": "考试前先查资料给全了没，分清没背会还是缺题干",
+      "motivation_note": "打破把RAG答错笼统归咎于检索或生成黑盒的惯性，首次按上下文充分性将幻觉与拒答误差清晰拆层。",
+      "logic_note": "先定义并判定资料是否够答题，再据此分层归因并引导选择性拒答，从现象诊断到缓解手段推演顺滑可信。",
+      "aesthetics_note": "左列紫橙四例定义充分性，右置三模型四列饼图矩阵，蓝红绿配色一眼洞穿RAG加剧幻觉的反直觉真相，零冗余。",
+      "taste_summary": "教科书级诊断范式：用一个极简维度重新切分老问题，一图看懂全文洞察。"
     },
     {
       "rank": 5,
@@ -200,7 +244,18 @@
       "aspect_ratio": 2.401,
       "size_kb": 232.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "把原文书页直接并入人名关系网游走，兼顾查细节与联想。",
+      "motivation_note": "敏锐指出图增强 RAG 虽提升联想却在基础事实召回上反逊向量检索，将 RAG 纳入事实、理解与联想三维记忆标尺。",
+      "logic_note": "只存抽离实体必然丢失原话细节，将原始段落深度融入 PPR 图游走并辅以在线过滤，补齐细节与关联的因果自然顺滑。",
+      "aesthetics_note": "Fig.1 用三栏任务案例配下方柱状图，排版清爽、绿勾红叉直观；但属效果对比图，缺失段落融合与 PPR 机制闭环。",
+      "taste_summary": "反直觉切口精准、补齐结构化 RAG 事实短板，但主图缺核心算法机制呈现。"
     },
     {
       "rank": 6,
@@ -241,7 +296,18 @@
       "aspect_ratio": 1.887,
       "size_kb": 141.3,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 5,
+      "score_aesthetics": 4,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "简单问题本地速办、难题转交云端专家，且可随时调档位。",
+      "motivation_note": "打破LLM部署只能在昂贵云端大模型与弱端侧小模型间二选一的默认假设，引入测试时动态质量-成本权衡视角。",
+      "logic_note": "迁移现实中按难易分级分流的成熟机制，通过难度预测器与可调阈值平衡开销与质量，剥离术语后因果极度直观。",
+      "aesthetics_note": "Fig.2三行横排对比全云、全端与路由，极简清爽、零视觉噪音；唯未展开Router内部决策机制，信息略偏概念化。",
+      "taste_summary": "简洁经典的云端-端侧按难易路由范式，值得借鉴其动态阈值控本思路。"
     },
     {
       "rank": 7,
@@ -298,7 +364,18 @@
       "aspect_ratio": 1.495,
       "size_kb": 335.1,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "基准评测",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "给AI配沙盒IDE、终端与浏览器，按人类程序员方式评测",
+      "motivation_note": "将软件接口泛化为通用智能体底座并统一15项评测，但本质是对Devin范式的开源工程复现，未打破深层科学假设。",
+      "logic_note": "以代码+命令行+浏览器统一交互直觉清晰、无术语包装，但核心属于平台与沙盒工程集成，缺乏可检验的算法因果推演。",
+      "aesthetics_note": "Fig.1仅斜向叠放三张暗色UI产品截图，后层严重遮挡、代码小字难辨，完全未呈现系统架构与多智能体协同机制。",
+      "taste_summary": "高影响力开源工程与评测底座，但科研方法洞察有限且主图仅靠截图撑场。"
     },
     {
       "rank": 8,
@@ -336,7 +413,18 @@
       "aspect_ratio": 1.974,
       "size_kb": 284.5,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 5,
+      "score_logic": 5,
+      "score_aesthetics": 4,
+      "taste_total": 14,
+      "taste_tier": "S",
+      "plain_analogy": "像海马体借概念关联网一步联想起跨页线索",
+      "motivation_note": "打破扁平向量独立切块与昂贵多轮迭代检索的默认前提，借海马体索引理论将多跳联想重构为单步图扩散。",
+      "logic_note": "剥离神经学术语即离线抽三元组并连同义词，在线以个性化 PageRank 一步激活关联文档，机制极简可靠。",
+      "aesthetics_note": "Fig.2 三列脑区与模块一一对齐，离线与在线双行镜像极清；唯右侧海马体内人像图标略小，中行向左回指箭头稍拗。",
+      "taste_summary": "跨学科机制迁移典范，零训练单步图扩散取代高价迭代，立意与逻辑俱佳。"
     },
     {
       "rank": 9,
@@ -381,7 +469,18 @@
       "aspect_ratio": 1.809,
       "size_kb": 459.0,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "聊天时只快速过滤记提纲，睡着后再离线合并冲突整理归档。",
+      "motivation_note": "打破记忆系统默认在线做全量抽取与整理的假设，直击推理延迟与API成本瓶颈，将重整理剥离至离线睡眠阶段。",
+      "logic_note": "迁移人脑三阶记忆与后台异步归档直觉，熵压缩过滤加话题分段再离线消歧，因果顺畅，但阶段a规则略显繁琐。",
+      "aesthetics_note": "Fig.2按a/b/c配底部在线与睡眠耗时轴清晰叙事，但a区塞入双压缩分支、矩阵峰值图与大量卡通图标，噪点重。",
+      "taste_summary": "在线轻量过滤+离线睡眠整理的切口极实用，但架构图元素过满、前端规则偏重。"
     },
     {
       "rank": 10,
@@ -419,7 +518,18 @@
       "aspect_ratio": 2.281,
       "size_kb": 170.3,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "先写下自己脑中存货，再同外部资料逐轮归类对账择优",
+      "motivation_note": "直指不完美检索必然发生这一现实痛点，将内外知识冲突识别为检索后瓶颈，要求最坏情况下 RAG 也不逊于裸模型。",
+      "logic_note": "先自适应唤起模型内部文档，再带来源标签逐轮聚拢一致项、剔除无关项并按可靠性定案，内外对账因果清晰自然。",
+      "aesthetics_note": "Fig.4 左到右三段闭环清爽：蓝灰文档图标区分内外源，中段 t=1/2 借绿红配色归类与划叉剔噪，唯局部间距略松散。",
+      "taste_summary": "直击检索噪声致退化痛点，内外源显式归类对账机制清晰，值得借鉴。"
     },
     {
       "rank": 11,
@@ -462,7 +572,18 @@
       "aspect_ratio": 3.208,
       "size_kb": 160.4,
       "featured_group": "方向3 · 跨面协同与仲裁",
-      "akr_takeaway": "按任务需求在 Graph / Table / Chunk / Catalogue / Algorithm 间动态路由结构形态，是异构知识面路由的经典架构参照。"
+      "akr_takeaway": "按任务需求在 Graph / Table / Chunk / Catalogue / Algorithm 间动态路由结构形态，是异构知识面路由的经典架构参照。",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "做对比先列表、理关系先画图，按题型现搭最顺手结构",
+      "motivation_note": "质疑RAG离线固定分块或单一建图的默认假设，提出推理时按需重构散落文本为最适数据结构，切口精准跳出常规检索优化。",
+      "logic_note": "迁移人类做知识密集推理时先整理表格或图谱再提取推理的认知习惯，因果自然顺滑，但推理期动态建表开销与模板上限仍存。",
+      "aesthetics_note": "橙绿蓝三列左至右推进，拇指图标直观呈现五种结构路由，配合公司财报实例贯穿建表与拆题，层次清晰但小图标略密。",
+      "taste_summary": "值得借鉴：以推理时按题选结构打破固定分块定式，认知类比极自然。"
     },
     {
       "rank": 12,
@@ -517,7 +638,18 @@
       "aspect_ratio": 2.173,
       "size_kb": 236.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "基准评测",
+      "score_motivation": 4,
+      "score_logic": 3,
+      "score_aesthetics": 4,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "把模型丢进八个真实交互考场，看它多轮实战会不会掉链子",
+      "motivation_note": "在静态单轮评测主导期率先转向多轮交互式智能体能力体检，补齐评测范式缺口并揭示代码预训练的双面效应。",
+      "logic_note": "横向聚合OS、DB、网页等8类交互环境以统一接口测决策与指令遵循，思路直白但环境拼盘色彩略重、缺乏统一难度标尺。",
+      "aesthetics_note": "左示例气泡、中双箭头交互闭环、右8大环境实景截图，布局对称清爽一眼看懂全貌，仅左栏文字稍密且有拼写小瑕。",
+      "taste_summary": "交互式Agent评测开山标杆，场景叙事清晰，但本质属多环境聚合榜单。"
     },
     {
       "rank": 13,
@@ -555,7 +687,18 @@
       "aspect_ratio": 1.016,
       "size_kb": 92.5,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 5,
+      "score_logic": 5,
+      "score_aesthetics": 5,
+      "taste_total": 15,
+      "taste_tier": "S",
+      "plain_analogy": "像人读厚书：按情节分页记笔记，答题先看笔记再翻原页。",
+      "motivation_note": "跳出硬扩上下文窗口与碎块向量检索的默认内卷，回到“人如何读长文”的第一性问题重构长文本交互阅读范式。",
+      "logic_note": "直接迁移人类“分页—记大意—回翻原页”的成熟阅读认知机制，不靠复杂训练仅凭提示即可生效，因果极简可信。",
+      "aesthetics_note": "全图仅长文、分页栈、主旨记忆盒与回查机器人四要素，三步编号箭头串联留白极佳、零冗余模块，缺一环即断链。",
+      "taste_summary": "极简主义神作：零参数训练借人类阅读直觉破局超长文，图与法皆克制优雅。"
     },
     {
       "rank": 14,
@@ -597,7 +740,18 @@
       "aspect_ratio": 1.548,
       "size_kb": 169.4,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 5,
+      "score_logic": 5,
+      "score_aesthetics": 5,
+      "taste_total": 15,
+      "taste_tier": "S",
+      "plain_analogy": "写长文先打草稿，划出没底的词去查资料再重写这一句。",
+      "motivation_note": "直击RAG“先检一次再生成全文”的僵化前提，指出长文写作中信息需求随生成动态演变，开创主动前瞻检索范式。",
+      "logic_note": "高度迁移人类写稿查证直觉：先预测下句探路，一旦出现低置信词便以草稿作查询补检重写，零花哨术语却必然奏效。",
+      "aesthetics_note": "图1堪称教科书级闭环：用拜登生平三步纠错实例配下划线标不确定词，橙绿箭头回连检索器与结果框，零冗余一眼懂。",
+      "taste_summary": "极简破局典范：以生成不确定性驱动前瞻检索，动机逻辑与图面俱为满分。"
     },
     {
       "rank": 15,
@@ -636,7 +790,18 @@
       "aspect_ratio": 2.049,
       "size_kb": 138.7,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "学卡片盒记笔记，新卡自动关联旧卡并顺手改写旧卡标签。",
+      "motivation_note": "直击传统记忆写入即冻结的僵化局限，引入卡片盒动态演化理念，但仍困于靠LLM反复提示做索引的老框架。",
+      "logic_note": "卡片盒双向关联的类比自然好懂，但落地依赖多步LLM抽标签、判建边与改写旧卡，易受提示漂移且开销偏高。",
+      "aesthetics_note": "图2分四栏整体规整，但大面积重复小书本占版面，且建边与记忆演化机制边界模糊，未画出具体属性更新。",
+      "taste_summary": "卡片盒动态演化立意讨巧，但底层偏多步提示工程且图示解释力一般。"
     },
     {
       "rank": 16,
@@ -677,7 +842,18 @@
       "aspect_ratio": 2.143,
       "size_kb": 316.6,
       "featured_group": "方向3 · 跨面协同与仲裁",
-      "akr_takeaway": "系统对比基础 RAG / GraphRAG / Agentic RAG 在半结构化知识库上的能力边界，适合用作 AKR 论文相关工作与动机论据。"
+      "akr_takeaway": "系统对比基础 RAG / GraphRAG / Agentic RAG 在半结构化知识库上的能力边界，适合用作 AKR 论文相关工作与动机论据。",
+      "paper_type": "实证诊断",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "同一道药理题，分别用文档、图谱与工具试做并横评",
+      "motivation_note": "回应“何时该用GraphRAG”的实用困惑并指出检生鸿沟，但仍困在既有RAG变体横评与上下文瘦身的常规框架内。",
+      "logic_note": "按场景拆出9类配置做实证对比思路合理，但摘要所述上下文优化与新表示偏工程技巧，缺少直观核心机制。",
+      "aesthetics_note": "三栏用同一HIV查药案例并列展示文本、三元组与工具流，排布工整易懂，但仅作概念科普且未画核心方法，文字偏密。",
+      "taste_summary": "务实的工业选型横评，但方法创新与主图信息量均偏平淡，属稳健常规作。"
     },
     {
       "rank": 17,
@@ -719,7 +895,18 @@
       "aspect_ratio": 1.924,
       "size_kb": 289.7,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "做题与批改作业都用草稿和工具验算，再拿结果自我强化。",
+      "motivation_note": "指出纯文本自评在视觉推理中易生幻觉，让裁判也用工具校验；但仍是 Agent0 自演化框架向多模态的延伸改进。",
+      "logic_note": "单模型分饰解题与用工具验算的裁判思路通顺，但落地重度依赖四项加权奖励公式与交替 RL 训练，调参和稳定门槛高。",
+      "aesthetics_note": "Fig.2 蓝紫分栏闭环清晰，但顶部卡通头装饰多余、两侧重复画步骤链与沙盒，底部多超参奖励公式偏常规工程管线。",
+      "taste_summary": "“让裁判也用工具验算”切口实用，但偏重多权重 RL 管线、框架创新有限。"
     },
     {
       "rank": 18,
@@ -762,7 +949,18 @@
       "aspect_ratio": 2.261,
       "size_kb": 58.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 5,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "查百万行巨表不抄整页，先翻表头目录再直取关键格子。",
+      "motivation_note": "直指表格理解默认全表入窗或全行列编码在百万token大表下失效的盲区，将检索粒度重构为表头与单元格。",
+      "logic_note": "先靠查询扩展锁定相关列名与核心单元格，避免编码海量冗余行，大白话直觉顺滑，虽仍配合一定检索工程处理。",
+      "aesthetics_note": "Fig.1左四张极简网格用涂色与绿勾瞬间区分四种范式，右接柱状图直给F1增益，零冗余、教科书级叙事效率。",
+      "taste_summary": "精准切中超大表缩放痛点，架构对比图堪称视觉表达典范，极富启发。"
     },
     {
       "rank": 19,
@@ -804,7 +1002,18 @@
       "aspect_ratio": 3.063,
       "size_kb": 134.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "队员按章执行不动，只靠最终输赢在实战中特训队长排兵布阵",
+      "motivation_note": "精准击中单体RL难扩长程与模块化系统离线脱节的双重盲区，提出在多轮活流中仅对规划器做在线策略优化。",
+      "logic_note": "冻结执行与校验模块、借共享记忆把长程稀疏回报广播到每步规划更新，因果顺滑且避开了易碎的过程奖励建模。",
+      "aesthetics_note": "Fig.2左览多轮闭环、右剖单步状态转移，橙蓝配色与火焰图标精准标出训练与冻结边界，仅略缺RL回报反传箭线。",
+      "taste_summary": "模块化架构与在线RL结合克制利落，流内规划优化的切口与图示俱佳。"
     },
     {
       "rank": 20,
@@ -843,7 +1052,18 @@
       "aspect_ratio": 0.98,
       "size_kb": 134.4,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 5,
+      "score_aesthetics": 4,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "答题前先给每份参考资料写条读书笔记判真假",
+      "motivation_note": "精准击中传统 RAG 被动直吞噪音文档、压制模型自身知识且不知何时拒答的盲区，切口锋利务实。",
+      "logic_note": "直接迁移人类做阅读笔记的认知习惯：逐篇先评相关性再汇总作答或拒答，因果链路朴素直观、几乎零包装。",
+      "aesthetics_note": "Fig.1 以两首易混歌名对比有无 CoN 效果，图文清爽秒懂；但仅呈单案例抗噪，未展示未知拒答分支与训练流程。",
+      "taste_summary": "大道至简的抗噪佳作，直觉极强，值得借鉴“先评估再作答”的克制设计。"
     },
     {
       "rank": 21,
@@ -886,7 +1106,18 @@
       "aspect_ratio": 1.924,
       "size_kb": 94.5,
       "featured_group": "方向2 · 轨迹成本与效用",
-      "akr_takeaway": "不微调昂贵骨干 LLM，只用轻量值函数（Q-Function）评估多步检索回报，启发 AKR 做免改主干、跨模型通用的轻量外挂路由器。"
+      "akr_takeaway": "不微调昂贵骨干 LLM，只用轻量值函数（Q-Function）评估多步检索回报，启发 AKR 做免改主干、跨模型通用的轻量外挂路由器。",
+      "paper_type": "方法创新",
+      "score_motivation": 5,
+      "score_logic": 4,
+      "score_aesthetics": 5,
+      "taste_total": 14,
+      "taste_tier": "S",
+      "plain_analogy": "先给所有段落建索引，每得新线索就给剩余段落估分挑下一条。",
+      "motivation_note": "打破多步检索必须微调小LLM反复改写查询的默认假设，把多跳决策下沉到嵌入器，解耦检索训练与大生成器。",
+      "logic_note": "将当前线索状态与候选片段的点积直接当RL的Q值选下一跳，机制极简且可扩至千万token，唯受限于闭集切片。",
+      "aesthetics_note": "Fig.1极简克制，上下分Agent与环境闭环，内嵌找钥匙实例与状态动作嵌入点积公式，删任一框即断链。",
+      "taste_summary": "把多跳RL下沉到双塔嵌入器的范式重构极为惊艳，主图更是教科书级极简典范。"
     },
     {
       "rank": 22,
@@ -922,7 +1153,18 @@
       "aspect_ratio": 2.181,
       "size_kb": 103.1,
       "featured_group": "方向1 · 缺口状态机",
-      "akr_takeaway": "以压缩证据状态替代全量工具历史，显式引入写入门（Write Gate）与终止门（Halting Gate），直击盲目多查与上下文稀释。"
+      "akr_takeaway": "以压缩证据状态替代全量工具历史，显式引入写入门（Write Gate）与终止门（Halting Gate），直击盲目多查与上下文稀释。",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 4,
+      "taste_total": 10,
+      "taste_tier": "B",
+      "plain_analogy": "给多智能体配记事本，靠读写门滤废话并够料即停",
+      "motivation_note": "针对多智能体路由中无历史缺状态、全历史又过载的常规权衡痛点，仍在既有顺序编排框架内借记忆门控做增量优化。",
+      "logic_note": "迁移类似 LSTM 的读写门与早停思路压缩执行历史，大白话可懂，但耦合角色分配、路由、双门控与早停五组件偏重训练。",
+      "aesthetics_note": "Fig.2 以①至④步配底部蓝色执行记忆条，暖黄配色克制、零花哨贴图，流向一眼看清，仅②框内五模块连线略紧凑。",
+      "taste_summary": "状态压缩直觉合理且架构图整洁，但五路可学习门控偏工程组合。"
     },
     {
       "rank": 23,
@@ -965,7 +1207,18 @@
       "aspect_ratio": 2.677,
       "size_kb": 197.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "像随身助理看穿戴画面猜意图，未等开口就主动调工具帮忙",
+      "motivation_note": "将主动式LLM智能体从封闭桌面UI嫁接到可穿戴开放世界音视频场景并补建基准，属场景延伸型选题，独立范式洞察有限。",
+      "logic_note": "提取穿戴感知上下文结合历史人设，交由LLM预测主动服务需求再调工具，思路直白成立但偏常规提示管线，缺抗误触发机制。",
+      "aesthetics_note": "左三痛点配红警示、右我方配绿勾的范式对比清晰易读，但剪贴画繁杂、含拼写错误Enviroment，且未揭示内部机制。",
+      "taste_summary": "典型A+B场景嫁接与基准扩充，方法缺硬核机制，架构图偏宣讲风。"
     },
     {
       "rank": 24,
@@ -1010,7 +1263,18 @@
       "aspect_ratio": 2.394,
       "size_kb": 143.3,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "偏工程拼装，用向量库检索与LLM套壳假装语义文件系统",
+      "motivation_note": "借自然语言替代CLI管理文件之名，实为将热门LLM与向量检索嫁接到AIOS文件系统壳子上，缺乏底层独立洞察。",
+      "logic_note": "剥掉Parser与各类syscall的OS包装后，只是向量库加LLM工具调用，回避了一致性、权限与延迟等底层难题。",
+      "aesthetics_note": "图(a)堆叠多层冗余API框与Supervisor，图(b)机械罗列大量syscall接口标签，毫无因果焦点，典型软件接口清单图。",
+      "taste_summary": "典型概念套壳与工程拼装，OS术语包装掩盖不了底层普通RAG本质。"
     },
     {
       "rank": 25,
@@ -1049,7 +1313,18 @@
       "aspect_ratio": 1.478,
       "size_kb": 186.1,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "聊天前先翻记事本查旧事与双方爱好，再拼成回复。",
+      "motivation_note": "瞄准长期对话缺事件记忆与动态画像的公认痛点，仍在“记忆库+画像提取+条件生成”既有模块化框架内做常规补全。",
+      "logic_note": "拆成事件长短记忆、双边画像与生成三模块，方向合理但依赖多处独立微调与启发式拼接，属常规工程管线，直觉平平。",
+      "aesthetics_note": "三大虚线框配“修白车”实例，主干尚清，但内部塞满图标、火苗标识与多项拼接槽，属标准中规中矩顶会管线图。",
+      "taste_summary": "典型常规基线框架：需求真实、组件齐全，但缺破局洞察与极简机制提炼。"
     },
     {
       "rank": 26,
@@ -1090,7 +1365,18 @@
       "aspect_ratio": 2.71,
       "size_kb": 101.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "离线把经历建成时间记忆图，提问时让代理调工具翻图。",
+      "motivation_note": "区分情景回忆与跨事件时间推理有一定切口，但整体仍困在“离线建记忆图+在线代理检索”的既定框架内卷提分。",
+      "logic_note": "时间摘要与事实入图再配工具迭代检索思路成立，但较依赖人工设计工具集与两阶段工程调配，缺乏直击本质的新机制。",
+      "aesthetics_note": "图1仅展示两块带表情包的任务示例与六方法柱状图，顶部时间轴还被裁切，完全未呈现REMem核心图结构与推理流程。",
+      "taste_summary": "切分回忆与推理较清晰，但方法仍属图记忆套路且主图沦为刷榜柱状图。"
     },
     {
       "rank": 27,
@@ -1147,7 +1433,18 @@
       "aspect_ratio": 2.285,
       "size_kb": 287.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "基准评测",
+      "score_motivation": 5,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "给查库助手配残缺手册与模拟用户，边追问试错边跑通测试。",
+      "motivation_note": "彻底打破查库评测单轮清晰只读的静态假设，重构含模糊追问、分层知识库与全CRUD的真实动态交互范式。",
+      "logic_note": "通过元数据、知识库、函数式用户模拟器与可执行测例形成完整验证闭环，并设受控与自主双协议，逻辑扎实。",
+      "aesthetics_note": "图1左配环境右演六轮完整案例很生动，但SQL与报错代码文字过密偏小，且图面未清晰凸显双协议差异。",
+      "taste_summary": "揭穿静态查库刷榜泡沫的标杆评测重构，唯主图案例文字偏密。"
     },
     {
       "rank": 28,
@@ -1185,7 +1482,18 @@
       "aspect_ratio": 2.459,
       "size_kb": 110.2,
       "featured_group": "方向1 · 缺口状态机",
-      "akr_takeaway": "每轮不仅判充分性 st，还显式输出结构化缺口项 Gt 并只抽显著句；AKR 可升级为带「文档/SQL/图」知识面类型的缺口状态机。"
+      "akr_takeaway": "每轮不仅判充分性 st，还显式输出结构化缺口项 Gt 并只抽显著句；AKR 可升级为带「文档/SQL/图」知识面类型的缺口状态机。",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "写报告先列缺哪几条材料，定向补查后只抄关键句进笔记",
+      "motivation_note": "直面多跳迭代检索早停缺证与滚雪球吸噪的老痛点，将充分性判断细化为结构化缺口，但仍在既有迭代RAG框架内优化。",
+      "logic_note": "“判够不够→列缺口定向查→摘关键句入记忆”因果顺滑自然，剥离术语后与人工查资料做笔记的直觉高度一致。",
+      "aesthetics_note": "蓝黄双区把判定作答与缺口补查闭环画得清爽利落，变量标注克制、零文字堆砌，仅缺口书架图标略抽象需读图注。",
+      "taste_summary": "逻辑清爽、即插即用的多跳迭代控制闭环，虽无范式颠覆但工程品味在线。"
     },
     {
       "rank": 29,
@@ -1225,7 +1533,18 @@
       "aspect_ratio": 2.492,
       "size_kb": 179.5,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "实证诊断",
+      "score_motivation": 4,
+      "score_logic": 5,
+      "score_aesthetics": 5,
+      "taste_total": 14,
+      "taste_tier": "S",
+      "plain_analogy": "遇新旧证据打架，先察觉矛盾、再查证化解、无解则预警。",
+      "motivation_note": "尖锐质疑智能体只评任务准确率的盲区，揭示高准确率背后“早期察觉冲突却在终答掩盖不确定性”的反直觉失效模式。",
+      "logic_note": "将认识谦逊拆为发现、求证、上报三步轨迹行为，并配对无冲突对照组，完美迁移人类职场查证规范，因果无懈可击。",
+      "aesthetics_note": "Fig.2 蓝绿粉三栏极简推进，用三句大白话设问直指 ISE 指标，零装饰噪音、留白克制，删去任一栏即断链。",
+      "taste_summary": "选题立意高、三步认知逻辑与极简三栏主图俱佳，堪称智能体实证诊断典范。"
     },
     {
       "rank": 30,
@@ -1261,7 +1580,18 @@
       "aspect_ratio": 2.966,
       "size_kb": 233.7,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "按距离路标并行圈出小地图交大模型推理，免去逐跳瞎逛。",
+      "motivation_note": "质疑KG-RAG依赖重型GNN或LLM昂贵逐跳寻路的惯性，重新厘清轻量图结构召回与LLM推理的职责边界。",
+      "logic_note": "用有向距离编码标明相对位置，借轻量MLP并行打分捞出灵活子图交无微调LLM推理，减法因果清晰可信。",
+      "aesthetics_note": "Fig.1左举非路径商业子图例、中展三步主干并明标弃用GNN、右给推理链；唯左图Logo与人像略显杂乱。",
+      "taste_summary": "做减法典范：拆清图检索与LLM职责边界，轻量并行子图设计值得借鉴。"
     },
     {
       "rank": 31,
@@ -1302,7 +1632,18 @@
       "aspect_ratio": 2.261,
       "size_kb": 187.3,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 5,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "出题师专出半难工具题，做题生借工具变强倒逼题目持续升级",
+      "motivation_note": "直破RL智能体依赖人工数据的默认前提，以工具作为外生杠杆打破纯文本自演化能力天花板，实现零数据共演化。",
+      "logic_note": "师生军备竞赛借工具外挂撬动能力跃升极具直觉，但缺乏真值验证器而依赖多数投票伪标签与多奖励调和，略增脆弱性。",
+      "aesthetics_note": "Fig.2上下分呈GRPO与ADPO双闭环结构尚明，但装饰性猫头鹰插画冗余，且关键的不确定性与工具奖励未画进图。",
+      "taste_summary": "零数据加工具杠杆的范式破局极具野心，需警惕无真值伪标签的漂移风险。"
     },
     {
       "rank": 32,
@@ -1341,7 +1682,18 @@
       "aspect_ratio": 2.021,
       "size_kb": 204.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "偏拼装：给多智能体 RAG 奖励外挂注意力幻觉打分器",
+      "motivation_note": "将 TruthfulQA 注意力探针嫁接到三 LoRA 多智能体 PPO 补忠实度奖励，属典型技术套壳补丁。",
+      "logic_note": "用参数事实探针跨界衡量上下文忠实度逻辑存疑，且强依赖 SFT 热启、合作 PPO 与奖励加权调参，必然性弱。",
+      "aesthetics_note": "Fig.2 塞满三栏子框与交叉连线，夹杂常规解析冗余步骤，中部还错置训练优化标签，模块堆砌且视觉负担重。",
+      "taste_summary": "多模块套壳嫁接典型，跨域探针假设脆弱且图面繁杂，应避坑此类堆砌。"
     },
     {
       "rank": 33,
@@ -1380,7 +1732,18 @@
       "aspect_ratio": 2.79,
       "size_kb": 269.0,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "按树形边拆边查，借用兄弟答案并把同类小题打包批答。",
+      "motivation_note": "仍困在树形RAG既有框架内卷，针对证据密集问答的结构僵化与开销问题做自适应扩展和拓扑复用，缺乏破局感。",
+      "logic_note": "先序拆解后序汇总加聚类批答思路成立，但揉入上下文改写、可答性判断与三向取证多步路由，偏繁琐工程管线。",
+      "aesthetics_note": "Fig.2三栏字小难辨，b区堆叠十余彩色小框与交叉细箭头，c区塞满微缩示例长文，视觉负担重且主干不清。",
+      "taste_summary": "树形RAG的常规工程精修，批处理有小巧思，但模块与图示均显繁冗拥挤。"
     },
     {
       "rank": 34,
@@ -1418,7 +1781,18 @@
       "aspect_ratio": 1.313,
       "size_kb": 79.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "实证诊断",
+      "score_motivation": 5,
+      "score_logic": 5,
+      "score_aesthetics": 5,
+      "taste_total": 15,
+      "taste_tier": "S",
+      "plain_analogy": "算完第一步快到终点了，把草稿倒带塞回低层再查一次",
+      "motivation_note": "打破多跳答错即模型缺知识或不会推理的黑盒预设，直指第二跳启动过晚、高层已缺回忆电路这一深层机制盲区。",
+      "logic_note": "既然前跳结束时已处高层，便将隐状态直接倒带补丁回低层重跑，单刀直入修复高达66%错题，因果验证无懈可击。",
+      "aesthetics_note": "Fig.1 是教科书级极简图：灰格层网仅用蓝绿橙三色标出双跳轨迹与单根橙色倒带箭头，零装饰噪音，看图秒懂全文。",
+      "taste_summary": "机制诊断标杆：问题切口锋利、倒带干预极简致命、主图堪比教科书。"
     },
     {
       "rank": 35,
@@ -1454,7 +1828,18 @@
       "aspect_ratio": 2.533,
       "size_kb": 48.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "基准评测",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "先把旧聊天压成摘要，再拼人物关系和时间间隔标签续聊",
+      "motivation_note": "针对多轮长对话数据忽视跨会话时间间隔与细粒度说话人关系的已知缺口，用LLM合成百万级数据集，属旧框架内常规补缺。",
+      "logic_note": "以LLM生成带关系和时距标注的多会话数据，并用摘要加生成双模块训练630M小模型ReBot，思路顺理但无精妙机制。",
+      "aesthetics_note": "Fig.4过于空洞，摘要与生成模块仅剩空色块，且黄粉关系与时间间隔条竟凭空从事件摘要分叉而出，输入来源交代不清。",
+      "taste_summary": "常规长对话数据与小模型基线，架构图过度简略且数据流向不够严谨。"
     },
     {
       "rank": 36,
@@ -1491,7 +1876,18 @@
       "aspect_ratio": 1.826,
       "size_kb": 60.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "先追邻里空间账，再翻记忆时间旧账，守恒摊清每件事的功劳",
+      "motivation_note": "直击现有时序图解释方法无视核心Memory模块的盲区，并点出logits到概率非线性导致top-k截断失真的痛点。",
+      "logic_note": "当前预测拆回邻域拓扑与节点记忆，记忆再沿时间回溯至历史事件，借LRP守恒实现分账闭环，因果严谨自然。",
+      "aesthetics_note": "用2.5分具体数值演示四步归因，但缺独立图例强依赖图1配色，虚线框琐碎、箭头绕行且图注出现整句重复粘贴。",
+      "taste_summary": "切中TGN解释核心盲区且守恒推演扎实，但图面自洽度与细节打磨粗糙。"
     },
     {
       "rank": 37,
@@ -1530,7 +1926,18 @@
       "aspect_ratio": 1.48,
       "size_kb": 195.0,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 5,
+      "score_logic": 5,
+      "score_aesthetics": 4,
+      "taste_total": 14,
+      "taste_tier": "S",
+      "plain_analogy": "把所有工具编成模型词表新词，张口即可直接唤出调用。",
+      "motivation_note": "彻底打破“外挂检索器+工具文档塞上下文”的默认前提，将海量工具检索与调用重构为参数内原生词元生成。",
+      "logic_note": "如同人把工具名背进词汇表而非每次翻黄页，工具虚拟化为专属Token并经记忆、检索、轨迹三阶训练，因果极顺畅。",
+      "aesthetics_note": "上区示虚拟化与三阶训练，下区配四种索引对比与调用实例，边界清晰、主线突出，仅因并列四种编码细节略显密集。",
+      "taste_summary": "极富想象力的范式转换：以扩词表消弭工具检索边界，思路极简且扩展性极强。"
     },
     {
       "rank": 38,
@@ -1566,7 +1973,18 @@
       "aspect_ratio": 2.209,
       "size_kb": 75.0,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "实证诊断",
+      "score_motivation": 5,
+      "score_logic": 4,
+      "score_aesthetics": 5,
+      "taste_total": 14,
+      "taste_tier": "S",
+      "plain_analogy": "同一事物在不同语境共用值槽，靠同一索引标签按问抽值。",
+      "motivation_note": "直击形式语义学将信念、虚构、时间等语境割裂的默认前提，追问大模型是否遵循Fauconnier统一心理空间机制。",
+      "logic_note": "剥离语义学术语后“值槽+共享路由器”极直观，跨类型因果干预与推理报告分离实验严谨，仅子空间探测略偏专业工具。",
+      "aesthetics_note": "图1极简惊艳：左侧四类语境汇聚于中央SPACE INDEX蓝框，下方提问选空间、右侧读出，零噪音一秒看透。",
+      "taste_summary": "极具思想深度的机制发现，问题意识与极简视觉表达双双达到顶刊水准。"
     },
     {
       "rank": 39,
@@ -1608,7 +2026,18 @@
       "aspect_ratio": 3.08,
       "size_kb": 181.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "拼合对话历史与模型档案，靠回归网络估收益来选模型。",
+      "motivation_note": "顺应多轮长程交互降本需求，将单轮模型路由自然延伸至多轮预算约束场景，属既有赛道常规推进，未破前提。",
+      "logic_note": "用离线轨迹训历史-模型联合嵌入加MLP回归及人工错误惩罚，偏常规打分技巧，缺乏克服状态偏移的必然性。",
+      "aesthetics_note": "图2竟现Histroy与Fronzen两处拼错，更丢失标题核心的成本约束与在线路由决策流，仅画到训练损失。",
+      "taste_summary": "常规多轮路由回归方案，主图缺推理决策与成本环节且有拼写失误。"
     },
     {
       "rank": 40,
@@ -1646,7 +2075,18 @@
       "aspect_ratio": 2.348,
       "size_kb": 82.7,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "不造复杂搜索引擎，编本维基目录配操作手册让助手按图索骥",
+      "motivation_note": "反叛工业界堆砌切块、重排与专用服务栈的默认路径，反问“若可容忍延迟，纯文本技能加维基目录能否顶替重型RAG”。",
+      "logic_note": "离线用LLM生成维基式导航页，由通用智能体按书面流程逐字取证，剥掉术语极度直白且诚实交代慢10倍的适用边界。",
+      "aesthetics_note": "极简黑白框图仅以浅绿高亮核心wiki导航层，主流程与可插拔检索后端一目了然、零视觉噪音，属清爽克制的架构简图。",
+      "taste_summary": "极具清醒克制感的“大道至简”案例，敢挑破过度工程并诚实划定适用边界。"
     },
     {
       "rank": 41,
@@ -1684,7 +2124,18 @@
       "aspect_ratio": 3.126,
       "size_kb": 260.4,
       "featured_group": "方向3 · 跨面协同与仲裁",
-      "akr_takeaway": "最贴近 WorkSurface-Bench 的企业异构数据源基准与框架，揭示跨源失败根因在于实体链接与中间答案跨面传递断裂。"
+      "akr_takeaway": "最贴近 WorkSurface-Bench 的企业异构数据源基准与框架，揭示跨源失败根因在于实体链接与中间答案跨面传递断裂。",
+      "paper_type": "基准评测",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "先造模拟商城单表原子题，再按实体和答案递归拼成多跳题。",
+      "motivation_note": "针对企业零售跨表与文本协同取证缺评测集的常规需求建库，仍是在异构多跳基准赛道内补垂直场景，无底层范式突破。",
+      "logic_note": "通过实体链接与答案链接递归组合原子 QA 生成多跳题合情合理，但依赖合成模拟与常规规划提示链，机制直觉平淡。",
+      "aesthetics_note": "Fig.1 四段横排但内部塞满微小表格、双支路框、算子模板与人像图标，层级嵌套深、字小难辨，视觉拥挤噪音重。",
+      "taste_summary": "面向零售异构场景的务实评测基准，但合成套路偏常规且主图过度拥挤。"
     },
     {
       "rank": 42,
@@ -1727,7 +2178,18 @@
       "aspect_ratio": 1.801,
       "size_kb": 311.5,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "基准评测",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "借多季情景喜剧台词考群聊记忆，换人名防模型背剧作弊。",
+      "motivation_note": "填补长对话基准局限于双人短程的缺口并考虑改名防泄漏，但本质仍在既有记忆评测框架内用剧本代理群聊。",
+      "logic_note": "按时间轴截断制造可答与不可答题并改名防泄漏很实用，但粉丝题加TKG模板偏工程造数，剧本与真实群聊有落差。",
+      "aesthetics_note": "Fig.2虽分三步但塞满细小台词、表格、网页截图与零碎刻度线，视觉噪音重，且核心换名防泄漏机制图内未绘出。",
+      "taste_summary": "场景切口尚可但仍偏常规造数管线，主图文字过密且遗漏关键去泄漏设计。"
     },
     {
       "rank": 43,
@@ -1765,7 +2227,18 @@
       "aspect_ratio": 2.261,
       "size_kb": 178.6,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "基准评测",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "不只考管家记不记得旧账，还扣分惩罚把过期习惯当真的行为",
+      "motivation_note": "指出长期记忆评测偏重静态召回而忽视遗忘与更新，提出FAMA惩罚指标，但在2026年记忆演化评测浪潮中属扎实补齐。",
+      "logic_note": "惩罚沿用过期记忆的指标设计朴素可信，但底层数据仍靠四类LLM管理器脚本合成与投票筛选，真实演变质感偏套路。",
+      "aesthetics_note": "Fig.2四栏淡色管线与红绿质检闸门整齐易扫，但四枚Manager盒缺乏内部交互细节，核心“遗忘惩罚”存在感偏弱。",
+      "taste_summary": "遗忘惩罚指标切点务实，但数据合成管线偏常规模板，整体中规中矩。"
     },
     {
       "rank": 44,
@@ -1804,7 +2277,18 @@
       "aspect_ratio": 2.393,
       "size_kb": 112.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 5,
+      "score_aesthetics": 5,
+      "taste_total": 14,
+      "taste_tier": "S",
+      "plain_analogy": "常规步骤由学徒写，关键易错步才请师傅出手纠偏",
+      "motivation_note": "直指现有路由把整道多步题当整体分配的粗粒度盲区，抓住少数关键步引发级联崩溃的实证痛点，切口极准。",
+      "logic_note": "小模型续写常规步、路由估风险后仅用大模型重写高危步，精准迁移分步把关机制，简单阈值即省八成开销。",
+      "aesthetics_note": "Fig.1 仅用 1-2-3 极简闭环与冰火图标交代冻参、路由与替换逻辑，去任一框即断链，留白克制堪称教科书。",
+      "taste_summary": "极简高效的粒度降维之作，逻辑直观、架构图堪称范本，极有借鉴价值。"
     },
     {
       "rank": 45,
@@ -1840,7 +2324,18 @@
       "aspect_ratio": 1.402,
       "size_kb": 206.9,
       "featured_group": "主图画法与标杆",
-      "akr_takeaway": "左“时序错配痛点”+ 右“步骤级不确定性动态触发检索”四阶段流水线的 Figure 1 布局非常清爽，适合 AKR 借鉴排版节奏。"
+      "akr_takeaway": "左“时序错配痛点”+ 右“步骤级不确定性动态触发检索”四阶段流水线的 Figure 1 布局非常清爽，适合 AKR 借鉴排版节奏。",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 4,
+      "taste_total": 10,
+      "taste_tier": "B",
+      "plain_analogy": "长推理走到不确定步骤才暂停查一次资料，不盲目频查。",
+      "motivation_note": "将既有动态不确定性检索套用到大推理模型长思考链中，切中前置检索时序错位，但未打破动态检索已有范式。",
+      "logic_note": "按步切分、算步级不确定性再由策略门控触发检索，直觉顺畅，但依赖独立切步器、RSUS与外挂策略，偏管线技巧。",
+      "aesthetics_note": "Fig.1左栏对比传统RAG与长推理缺口、右栏四步纵流清爽克制、底栏帕累托图直给收益，唯四步内部略显黑盒。",
+      "taste_summary": "大推理模型动态检索的扎实工程适配，主图叙事克制清晰，方法本身创新偏温和。"
     },
     {
       "rank": 46,
@@ -1881,7 +2376,18 @@
       "aspect_ratio": 0.848,
       "size_kb": 241.5,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 7,
+      "taste_tier": "C",
+      "plain_analogy": "按法条案例分层建图，再派查证、审计、裁决三角色流水线",
+      "motivation_note": "虽指出案情相似度压过适用法条的问题，但本质仍是将热门 GraphRAG 与三智能体审核嫁接到法律场景的跟风套壳。",
+      "logic_note": "区分案例事实、法条与原则的分层结构尚合理，但后端查证-审计-裁决三角色仅靠提示分工，缺少防幻觉硬约束。",
+      "aesthetics_note": "Fig.1 未画核心方法，反堆满卡通法官与对话框，且现 Financail、irrelavant 等多处拼错，视觉噪音重。",
+      "taste_summary": "典型领域套壳 GraphRAG 加三角色流水线，主图粗糙多错词应避坑。"
     },
     {
       "rank": 47,
@@ -1917,7 +2423,18 @@
       "aspect_ratio": 2.239,
       "size_kb": 67.0,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "实证诊断",
+      "score_motivation": 5,
+      "score_logic": 5,
+      "score_aesthetics": 5,
+      "taste_total": 15,
+      "taste_tier": "S",
+      "plain_analogy": "共享值槽不贴真假标签，全靠提问处路由开关切换信念或现实",
+      "motivation_note": "直击语言模型心智表征的默认假设，颠覆“信念与现实分存并打标签”的直觉，揭示分离竟存于共享值槽上的查询路由子空间。",
+      "logic_note": "迁移计算机“无标签寄存器+读出多路选择器”原理，用跨路径操纵与无注入翻转精准解耦写入路由与帧选择，因果严丝合缝。",
+      "aesthetics_note": "教科书级极简构图，仅以浅蓝浅黄凸显值槽与路由双核，左双路径写入右查询切帧，删任一框因果即断，零噪音。",
+      "taste_summary": "本批标杆：颠覆表征预设、因果干预严密、架构图极简到无可删减。"
     },
     {
       "rank": 48,
@@ -1953,7 +2470,18 @@
       "aspect_ratio": 0.737,
       "size_kb": 148.4,
       "featured_group": "方向1 · 缺口状态机",
-      "akr_takeaway": "反馈驱动的「初始选库→评判过滤→充分性检查→不足则重选语料库」闭环，直接启发 AKR 跨面动态切换与重选面机制。"
+      "akr_takeaway": "反馈驱动的「初始选库→评判过滤→充分性检查→不足则重选语料库」闭环，直接启发 AKR 跨面动态切换与重选面机制。",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 3,
+      "taste_total": 7,
+      "taste_tier": "C",
+      "plain_analogy": "先挑语种资料库查书，四维打分觉得不够就换库改写重查",
+      "motivation_note": "虽留意到多语言文化问答的语料地域错位，但实质仍是把泛滥的Agentic迭代检索闭环直接嫁接到文化mRAG场景。",
+      "logic_note": "靠Planner选库、Critic四维主观打分判充分再改写循环，高度依赖黑盒启发式评分与多轮重试，缺乏文化校准必然性。",
+      "aesthetics_note": "借韩语文化题串联五步闭环，流向尚算直观，但大段示例占屏、卡通图标偏杂，且将Total Score错拼为Total Sore。",
+      "taste_summary": "典型热点闭环模板跨场景套壳，依赖黑盒打分且图面出现拼写硬伤。"
     },
     {
       "rank": 49,
@@ -1991,7 +2519,18 @@
       "aspect_ratio": 0.712,
       "size_kb": 271.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "基准评测",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 4,
+      "taste_total": 10,
+      "taste_tier": "B",
+      "plain_analogy": "从历史SQL拆出业务口径改写考题，配自动质检返工建库。",
+      "motivation_note": "指出Text-to-SQL忽视历史SQL日志中隐性业务口径的痛点，在BIRD体系下补齐日志复用评测，属务实场景补缺。",
+      "logic_note": "沿“拆子句—改写造题—语法语义校验—失败返工—专家复核”建库，附带五类知识抽检插件，严谨但偏常规工程流水线。",
+      "aesthetics_note": "竖向四色块层次清爽，用正反SQL例具象展示语义校验与失败返工闭环，无花哨装饰，数据构建图叙事效率很高。",
+      "taste_summary": "务实扎实的企业SQL日志评测基准，数据质检闭环清晰，但方法侧创新较常规。"
     },
     {
       "rank": 50,
@@ -2029,7 +2568,18 @@
       "aspect_ratio": 3.437,
       "size_kb": 152.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 5,
+      "score_aesthetics": 4,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "像自适应考试定题难与考生段位，按难度派最省钱的模型。",
+      "motivation_note": "跳出单维模型选型套路，敏锐抓住推理模型“尺寸×思考预算”二维权衡及新模型低成本接入痛点，切口精准实用。",
+      "logic_note": "高置信迁移心理测量学IRT与自适应测验机制，几道精选考题即可标定新配置能力并求解帕累托前沿，自然得令人叹服。",
+      "aesthetics_note": "图2左右分栏清晰闭环：左从对错矩阵与思考表情预算导出难度能力及快速标定，右汇入帕累托前沿，仅局部小字略密。",
+      "taste_summary": "跨学科迁移IRT做二维推理路由的佳作，可解释且省标定成本，值得借鉴。"
     },
     {
       "rank": 51,
@@ -2064,7 +2614,18 @@
       "aspect_ratio": 2.02,
       "size_kb": 163.1,
       "featured_group": "方向2 · 轨迹成本与效用",
-      "akr_takeaway": "面向企业多资源环境维护有界工作区资源摘要记忆，并用智能体引用反馈校准路由，极度契合 WorkSurface-Bench 多工作区场景。"
+      "akr_takeaway": "面向企业多资源环境维护有界工作区资源摘要记忆，并用智能体引用反馈校准路由，极度契合 WorkSurface-Bench 多工作区场景。",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "入职按文档引用记录摸清各库底细，下次直奔对口数据源。",
+      "motivation_note": "尖锐指出企业多源内容重叠令静态工具描述失效，打破工具说明一劳永逸假设，且坦承独立语料下旧法已够用。",
+      "logic_note": "巧妙复用下游自然产出的引用作为免费反馈更新资源画像，配离线匿名化防背库名，因果顺滑且切中真实痛点。",
+      "aesthetics_note": "图1构图清爽留白克制，企业图标与检索-路由-引用反馈闭环一眼看穿，唯左侧资源堆更新细节略偏示意。",
+      "taste_summary": "痛点精准且实证克制，借下游引用做自适应路由闭环极具启发。"
     },
     {
       "rank": 52,
@@ -2107,7 +2668,18 @@
       "aspect_ratio": 1.443,
       "size_kb": 168.7,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "按类目翻大工具箱，只在首次找到目标工具那步给学徒记功",
+      "motivation_note": "瞄准大规模工具库检索与兼容性难题，但本质仍是将近期Agentic RL过程奖励范式顺势迁移至工具选择场景。",
+      "logic_note": "先按类别缩圈再按首次命中分配搜索与选型奖励，思路自洽，但主要依赖精细的RL优势估计技巧，直觉洞察一般。",
+      "aesthetics_note": "上下分画类别搜索循环与多轨迹事件奖励，图例严谨且闭环完整，但下半区轨迹格与小扳手图标较密，需细读方懂。",
+      "taste_summary": "扎实的RL工具搜索工程解法，模块闭环严谨但缺乏跳出套路的范式惊喜。"
     },
     {
       "rank": 53,
@@ -2144,7 +2716,18 @@
       "aspect_ratio": 1.952,
       "size_kb": 214.4,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "偏竞赛工程拼装：粗排避开噪点，精排重融并用规则卡格式。",
+      "motivation_note": "本质是 MAGMaR 研讨会打榜系统报告，围绕赛道人设和格式约束套用粗精排流程，缺乏独立的科学问题或前提洞察。",
+      "logic_note": "粗排屏蔽 OCR/ASR 略有经验直觉，但堆砌 SMC、LGEA 等生造词，实为调大模型重排与规则后处理拼装。",
+      "aesthetics_note": "Fig.1 像工程白皮书，塞满 Qdrant、JSON 校验及未解释的 LMKG 缩写与罗列文字，冗余杂项多、焦点涣散。",
+      "taste_summary": "典型比赛系统工程堆料与术语过度包装，应避坑生造缩写和白皮书式框图。"
     },
     {
       "rank": 54,
@@ -2183,7 +2766,18 @@
       "aspect_ratio": 1.816,
       "size_kb": 269.5,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 7,
+      "taste_tier": "C",
+      "plain_analogy": "筛出敏感轮次后查道德经验手册记笔记，再综合评定伤害。",
+      "motivation_note": "针对多轮伤害检测缺外部规范和重复推理痛点，实质是将通用RAG与门控路由套用到已有RoT道德规范任务上。",
+      "logic_note": "按需查外部道德准则并累积历史再判级别的大意说得通，但高度依赖多段LLM提示词拼接，路由跳过亦有漏判风险。",
+      "aesthetics_note": "Fig.2堆满红色Prompt模板文本与风格不一的图标，箭头回环绕折，且分类器跳过检索的短路分支未画明去向。",
+      "taste_summary": "典型“RAG+门控路由”垂直场景嫁接，提示词流水线偏重、架构图欠精炼。"
     },
     {
       "rank": 55,
@@ -2219,7 +2813,18 @@
       "aspect_ratio": 2.207,
       "size_kb": 103.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "医院分诊把关，拿不准就转专家，事后拿疑难病例回炉训新手",
+      "motivation_note": "虽仍立足LLM降本路由这一常规痛点，但把静态级联改造成用升级失败样本反哺小模型蒸馏的动态闭环，落地感扎实。",
+      "logic_note": "分诊路由省首跳、共形阈值兜底质量、失败聚类定向蒸馏压缩后续升级率，全链路贴合现实分诊回炉机制，因果自洽。",
+      "aesthetics_note": "Fig.1极简清爽，四档单价、红虚升级与紫虚回流闭环一眼读懂，唯一微瑕是回流箭头仅指路由未指向被蒸馏小模型。",
+      "taste_summary": "虽非范式颠覆，但用失败蒸馏打通路由级联闭环，工程逻辑与图面极清爽。"
     },
     {
       "rank": 56,
@@ -2254,7 +2859,18 @@
       "aspect_ratio": 2.507,
       "size_kb": 196.0,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 5,
+      "score_logic": 3,
+      "score_aesthetics": 5,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "先查成熟破案套路图谱，再按图索骥去搜证",
+      "motivation_note": "直击各派 RAG 只检索“读什么内容”而把“怎么推理”暗藏权重的共性盲区，将检索单元重构为外置推理逻辑。",
+      "logic_note": "复用蒸馏推理骨架的直觉很好，但实际落地高度依赖两阶段 RL、预言机信息增益奖励 IDR 与 PAR 耦合调优。",
+      "aesthetics_note": "Fig.1 左侧三列并排对比旧内容检索范式，右侧暖色高亮外置逻辑检索与跨阶段蒸馏闭环，焦距精准、零多余噪音。",
+      "taste_summary": "“检内容改检逻辑”破局立意与范式对比图俱惊艳，但两阶段 RL 管线偏重。"
     },
     {
       "rank": 57,
@@ -2292,7 +2908,18 @@
       "aspect_ratio": 1.43,
       "size_kb": 98.6,
       "featured_group": "方向3 · 跨面协同与仲裁",
-      "akr_takeaway": "提出检索前四象限认识状态（Known/Unknown）与先验-证据冲突仲裁画像，直接启发 AKR 显式认识状态建模与诊断指标。"
+      "akr_takeaway": "提出检索前四象限认识状态（Known/Unknown）与先验-证据冲突仲裁画像，直接启发 AKR 显式认识状态建模与诊断指标。",
+      "paper_type": "实证诊断",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 5,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "看证前先摸底裁判原有把握，再测遇假抗偏与遇真纠错。",
+      "motivation_note": "尖锐指出RAG核查只看终局准确率的盲区，按证据前正确性与置信度四象限拆解参数先验与外部证据的仲裁行为。",
+      "logic_note": "用四象限认识状态解耦坚持与纠错两类相反能力，因果一目了然；延伸的JSD测试时仲裁轻量自然但非最核心亮点。",
+      "aesthetics_note": "Fig.1上旧法下PAVE极简对比，四色认识象限直接对齐右侧坚持与纠错双指标条形，零冗余、一眼秒懂。",
+      "taste_summary": "切口极准的认识状态诊断框架，架构图简洁教科书级，极值得跨面仲裁研究借鉴。"
     },
     {
       "rank": 58,
@@ -2328,7 +2955,18 @@
       "aspect_ratio": 1.778,
       "size_kb": 808.1,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "偏工程拼装：把拆题、循环改写检索、裁决包装成三智能体",
+      "motivation_note": "将医学问答中常见的多轮迭代检索与角色分工包装为“自演化”，实质是在既有 Agentic RAG 模板上做医疗套壳。",
+      "logic_note": "剥去“自演化”外壳仅剩固定双塔下的查询改写与充分性循环，三角色拆分全凭提示词流水线，缺乏必然有效机理。",
+      "aesthetics_note": "Fig.2 蓝绿紫三栏被五个巨幅卡通机器人贴图占去大量版面，含冗余坐标插图与拼写错误 Intial，装饰噪音极重。",
+      "taste_summary": "概念包装远大于实质，冻结检索循环硬套自演化与卡通贴图，应避坑。"
     },
     {
       "rank": 59,
@@ -2365,7 +3003,18 @@
       "aspect_ratio": 1.758,
       "size_kb": 311.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "训拒答前先筛掉模棱两可的灰色边界题，只留稳会稳不会样本",
+      "motivation_note": "尖锐指出拒答微调直接按回答对错切分数据会在边界引入严重标签噪声，从隐空间揭示“灰色地带”才是幻觉与过拒答根源。",
+      "logic_note": "用线性探针超平面距离作置信度，剔除近边界模糊样本再拒答微调，间隔去噪直觉清晰但受限于初始探针质量。",
+      "aesthetics_note": "三色虚线框按三步展开，高维超平面距离散点图较直观，但正反问答例反复重印、黑箭头跨框斜穿且步骤三略显冗长密挤。",
+      "taste_summary": "切口精准的去噪拒答思路，以隐空间几何间隔破标签噪声，图面略密。"
     },
     {
       "rank": 60,
@@ -2402,7 +3051,18 @@
       "aspect_ratio": 1.894,
       "size_kb": 189.4,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "实证诊断",
+      "score_motivation": 4,
+      "score_logic": 5,
+      "score_aesthetics": 5,
+      "taste_total": 14,
+      "taste_tier": "S",
+      "plain_analogy": "断链不是忘了知识而是中继阀门拧太小，把阀门拧大水流就通",
+      "motivation_note": "打破多语言大模型共享统一多跳回路的直觉假设，精准定位语言互斥的桥接路由头，揭示跨语言失灵源于信号衰减。",
+      "logic_note": "第一跳已算出中间实体，消融路由头致NLL暴涨，无需训练仅将其输出放大1+α即救回51.7%失败，正反因果闭环铁证如山。",
+      "aesthetics_note": "左示第一跳编码、右上下精准对照弱路由错答与放大后救回，色阶与虚实线图例极简克制、零冗余，看图即懂全文。",
+      "taste_summary": "机制诊断与极简视觉双料标杆，反直觉回路发现配零训练因果救治。"
     },
     {
       "rank": 61,
@@ -2437,7 +3097,18 @@
       "aspect_ratio": 1.317,
       "size_kb": 540.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "拆问带入上跳人名，摘抄单句抬头补标主语防代词串门。",
+      "motivation_note": "敏锐发现“拆问题”与“拆句子”同源于实体丢失，并以控检索实验分离出切句致代词脱锚的隐蔽生成失效，切口极准。",
+      "logic_note": "剥去术语即跨跳传递实体的顺序拆问加单句主语前缀，零建图零微调直击指代丢失病灶，因果直观且性价比极高。",
+      "aesthetics_note": "借两位影帝同现“He”的实例让痛点与解法一目了然，但全图文字偏满，右侧双栏重复画检索与机器人，箭线略绕。",
+      "taste_summary": "小而美的实战派佳作：精准诊断加极简双补丁，零建图代价正面硬刚图RAG。"
     },
     {
       "rank": 62,
@@ -2473,7 +3144,18 @@
       "aspect_ratio": 1.4,
       "size_kb": 1025.8,
       "featured_group": "方向2 · 轨迹成本与效用",
-      "akr_takeaway": "提出草稿条件化效用打分 + 来源族路由，仅在预期检索带来正效用时激活对应来源，直接对应 AKR“反事实效用防负迁移”。"
+      "akr_takeaway": "提出草稿条件化效用打分 + 来源族路由，仅在预期检索带来正效用时激活对应来源，直接对应 AKR“反事实效用防负迁移”。",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "先闭卷写初稿，按安全与需求打分决定是否查手册重写。",
+      "motivation_note": "指出心理问答中盲目检索反降质量并增安全风险的实证痛点，但本质仍是将已有选择性检索思路套入单一垂直场景。",
+      "logic_note": "草稿后置门控配合按类检索思路通顺，但依赖手工定义的三维效用打分、安全规则触发及常规QLoRA微调，直觉感一般。",
+      "aesthetics_note": "图1排版整洁、红绿分支直观，但顶部QLoRA微调与BM25建库两大常规框占比过高，整体属标准顶会工程管线图。",
+      "taste_summary": "验证了敏感场景盲目检索的负迁移，但方法为常规微调加规则门控组合。"
     },
     {
       "rank": 63,
@@ -2512,7 +3194,18 @@
       "aspect_ratio": 1.912,
       "size_kb": 261.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 1,
+      "taste_total": 5,
+      "taste_tier": "C",
+      "plain_analogy": "偏工程拼装：聚类采样、检索、DPO与模板四件套叠加。",
+      "motivation_note": "仍困在小模型KGQA刷榜旧框架，将语义聚类、检索、偏好对齐与提示模板打包嫁接，缺乏独立第一性洞察。",
+      "logic_note": "梯度聚类采样、检索器、关系偏好优化与答案模板呈弱耦合串联，全靠多段技巧堆涨点，缺少直观必然因果。",
+      "aesthetics_note": "图2核心标题出现大面积字体移位乱码，左侧聚类图晦涩难懂，右侧塞满大块文本模板，信息传递近乎失效。",
+      "taste_summary": "典型小模型KGQA多技巧拼装文，且主架构图存在严重编码乱码。"
     },
     {
       "rank": 64,
@@ -2548,7 +3241,18 @@
       "aspect_ratio": 3.286,
       "size_kb": 92.0,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "换随机假书测它看没看资料，逐层探查它是否靠背诵抢答",
+      "motivation_note": "沿袭“内外知识失衡致RAG幻觉”的已有共识，主攻消除前人度量依赖繁琐超参的痛点，属既有框架内的指标升级。",
+      "logic_note": "用随机文档反事实对照测外部依赖，用跨层概率爬坡率测内部记忆，剥离术语后双信号直觉清晰、因果合理。",
+      "aesthetics_note": "左右分列外源MMD对照与内层概率演进，版面极简清爽、核心直觉一目了然，仅缺双信号汇合判定收口且有一处拼写微瑕。",
+      "taste_summary": "干净克制的白盒幻觉探针，双信号直觉优美，但问题设定仍在既有赛道内。"
     },
     {
       "rank": 65,
@@ -2589,7 +3293,18 @@
       "aspect_ratio": 3.5,
       "size_kb": 151.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "按标签预估各模型质量花费与耗时，动态挑最优并持续学。",
+      "motivation_note": "瞄准线上多模型路由中质量成本延迟权衡、持续学习与候选池变动等务实痛点，在既有 LLM 路由框架内做扎实扩展。",
+      "logic_note": "上下文老虎机叠加质量与成本预测器思路清晰可信，但高度依赖标签聚类增强、多预测器维护与反馈调参，属常规工程法。",
+      "aesthetics_note": "Fig.2 四段横向分工明确，实线推理与虚线训练区分规范；但仍属标准系统框图，含标签聚类等多处常规辅助模块。",
+      "taste_summary": "贴近线上部署约束的扎实路由方案，但构思与系统管线皆属标准常规水平。"
     },
     {
       "rank": 66,
@@ -2632,7 +3347,18 @@
       "aspect_ratio": 2.233,
       "size_kb": 234.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "基准评测",
+      "score_motivation": 3,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 10,
+      "taste_tier": "B",
+      "plain_analogy": "删去冗余步骤建标准图文检索链，逐跳考核规划并照链教学。",
+      "motivation_note": "切中多模态RAG基准链短且只评终局答案的痛点，将过程级规划评估延伸至图文长链，属既有框架内的扎实推进。",
+      "logic_note": "用五种推理拓扑覆盖复杂查询，借HAVE跳级归因清退冗余跳并做链对齐评估与过程微调，从诊断到增强因果顺滑。",
+      "aesthetics_note": "Fig.2左数据过滤右1至7步迭代闭环与链对齐，分区规整配色和谐，但缩略图与小字偏密，需细读图注才能消化。",
+      "taste_summary": "扎实的多模态长链过程评测与对齐微调工作，逻辑完整但图面信息偏密集。"
     },
     {
       "rank": 67,
@@ -2670,7 +3396,18 @@
       "aspect_ratio": 1.726,
       "size_kb": 191.7,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "间谍带笔记专挑盲区套话，先记线索再筛假情报拼出隐藏地图",
+      "motivation_note": "将GraphRAG隐私泄露推进到受限查询预算下的系统级图谱窃取，安全切口明确，但仍属把智能体探测套进热门场景。",
+      "logic_note": "新颖度引导探索+双图记忆+先抽取后过滤的逻辑合理顺畅，但整体偏常规探索利用与记忆账本工程，缺乏惊艳机制。",
+      "aesthetics_note": "Fig.1左靶机右攻击者分栏清楚，底部医疗红叉示例直观示出过滤作用，但右侧数学上下标与虚线套框偏密，略显拥挤。",
+      "taste_summary": "受限预算窃取GraphRAG的务实安全工作，机制与图示均属合格顶会基准线。"
     },
     {
       "rank": 68,
@@ -2706,7 +3443,18 @@
       "aspect_ratio": 2.276,
       "size_kb": 322.3,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "按线索与标签卡片盒边想边翻找，顺手剪掉无关岔路",
+      "motivation_note": "标题借“重构非检索”造势颇大，实质仍是针对长对话静态检索僵化痛点，在动态图遍历框架内做常规改进。",
+      "logic_note": "用线索—标签—内容图支持 LLM 迭代展开与剪枝合乎直觉，但与常见图游走智能体同质，对标签构图质量依赖较重。",
+      "aesthetics_note": "Fig.4 塞入极小数学符号与高密彩线子图，且步骤②遍历与步骤③路由画出雷同微型图，字小拥挤、阅读负担重。",
+      "taste_summary": "包装略大于实质的动态图记忆方案，流程常规且主图微缩过密，借鉴度一般。"
     },
     {
       "rank": 69,
@@ -2744,7 +3492,18 @@
       "aspect_ratio": 2.092,
       "size_kb": 674.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "偏工程拼装，强行给常见记忆组件冠以脑区智能体名号堆叠。",
+      "motivation_note": "造出“灵魂侵蚀”等噱头词，将多智能体、脑科学隐喻、图谱与时间线一锅烩，属典型热门概念嫁接而非独立洞察。",
+      "logic_note": "剥掉海马体、杏仁核等包装后仅是常规日志加图谱加启发式触发，摘要自承靠手调时间触发提分，缺必然有效逻辑。",
+      "aesthetics_note": "Fig.2像静态软件组织架构图，堆砌十余脑区与元认知智能体框，删去数个框主链照常运转，毫无紧凑因果流。",
+      "taste_summary": "典型脑科学隐喻+多智能体概念堆砌，图面沦为静态盒墙，应警惕此类包装陷阱。"
     },
     {
       "rank": 70,
@@ -2785,7 +3544,18 @@
       "aspect_ratio": 1.748,
       "size_kb": 490.7,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 2,
+      "score_aesthetics": 1,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "偏工程拼装：堆对抗规则树、豁免库、分类器和快慢双路由",
+      "motivation_note": "针对智能体护栏易误拒正常请求的已知安全-效用权衡痛点，试图靠动态规则与豁免边界做改进，仍在常规护栏框架内。",
+      "logic_note": "摘要宣称免训练，图中却塞入对比损失训练 MLP 投影器，且混拼信息增益演化、树分裂、RAG 与快慢门控，耦合松散。",
+      "aesthetics_note": "Fig.2 狂塞二十余模块与恶魔卡通，标题撞框遮挡且右下深蓝底暗红字难辨，箭线交错导致核心因果被彻底淹没。",
+      "taste_summary": "模块堆砌失控且摘要“免训练”与图内训 MLP 自相矛盾，图面亦失格。"
     },
     {
       "rank": 71,
@@ -2823,7 +3593,18 @@
       "aspect_ratio": 1.851,
       "size_kb": 654.4,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 1,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 5,
+      "taste_tier": "C",
+      "plain_analogy": "偏工程拼装：先查缓存与FAQ，低置信再走RAG并调阈值",
+      "motivation_note": "将Redis缓存、FAQ意图匹配、RAG兜底与点赞调阈值组装成企业客服方案，属典型工业常规拼装，缺乏独立科研洞察。",
+      "logic_note": "本质是置信度阈值分流加多组现成组件堆叠，双编码上下文管理、两处LLM与反馈调参间耦合松散，缺严谨收敛与泛化保证。",
+      "aesthetics_note": "手绘风流程图箭头纵横交错，顶部长回环与多处重复绿脑图标视觉噪音重，Redis与多个辅助库塞满画面且主干因果难辨。",
+      "taste_summary": "避坑案例：工业常见FAQ+RAG拼装缺乏科学问题意识，图面杂乱如连线网。"
     },
     {
       "rank": 72,
@@ -2858,7 +3639,18 @@
       "aspect_ratio": 2.543,
       "size_kb": 227.6,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "写SQL前先发小查询摸清底细，写完按需求清单逐条打钩纠错",
+      "motivation_note": "面向Text-to-SQL语义歧义与漏条件的公认痛点，在现有智能体框架内整合探测与核验，务实扎实但未打破旧范式。",
+      "logic_note": "先跑探测查询看真实值格式再对照可执行约束清单迭代修SQL，精准复刻人类数据分析师工作流，因果直白可信。",
+      "aesthetics_note": "顶部共享白板串起左右对称的探库与验错双闭环，用加州订单实例直白落地，色彩清雅克制，仅白板内示例字略多。",
+      "taste_summary": "贴近人类习惯的务实双闭环方案，架构图清晰讨喜，但属既有框架精修。"
     },
     {
       "rank": 73,
@@ -2894,7 +3686,18 @@
       "aspect_ratio": 2.871,
       "size_kb": 118.5,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "实证诊断",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 4,
+      "taste_total": 10,
+      "taste_tier": "B",
+      "plain_analogy": "团队协作光拉人进群会帮倒忙，需靠共享白板与专人把关。",
+      "motivation_note": "质疑人机团队“多加角色必协同”的朴素假设，实证缺结构反致降效，但结论较近组织常识，未深触底层协作难题。",
+      "logic_note": "迁移现实团队“共享看板+审批门控”思路自然直观，但全靠模拟人类验证真实人机协同存在明显生态效度缺口。",
+      "aesthetics_note": "左任务右双泳道上下同尺度对比，红虚线示失控跑偏、绿实线示把关闭环，留白舒展文字极简，视觉叙事效率很高。",
+      "taste_summary": "泳道对比图极直观，但以模拟人类验证“有审批流程更稳”结论偏常识且效度存疑。"
     },
     {
       "rank": 74,
@@ -2932,7 +3735,18 @@
       "aspect_ratio": 1.485,
       "size_kb": 1404.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "基准评测",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "大而全评测平台拼装：硬塞人格模拟、多指标与六种导出。",
+      "motivation_note": "虽触及脚本评测忽视用户人格与轨迹脆性的局部盲区，却在极小规模任务上堆砌过量评测概念，偏工程平台大杂烩。",
+      "logic_note": "把大五人格、pass^k、双控交接、D-S融合、Shapley归因与六种导出强行捆绑，环节松散无必然性。",
+      "aesthetics_note": "图1视觉严重过载：四巨框塞满密密麻麻小字、演示数值、六类JSON导出及八图标图例，删去大半部件主干仍不受损。",
+      "taste_summary": "应避坑的过度工程化案例：概念堆砌远超验证规模，架构图极度臃肿。"
     },
     {
       "rank": 75,
@@ -2968,7 +3782,18 @@
       "aspect_ratio": 1.76,
       "size_kb": 232.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "评审团意见一致直接给分，吵翻天的疑难题再请大专家裁决。",
+      "motivation_note": "指出在线RLHF全量均匀问裁判浪费预算，将经典集成歧义主动学习与伪标注迁移到上下文分流，属扎实改进。",
+      "logic_note": "迁移集体共识免复核、争议送终审的可靠机制，并用同一集成模型兼做探索与伪标，因果顺畅且设计紧凑。",
+      "aesthetics_note": "图1用简单与复杂两道真题左右分流对比低熵共识与高熵争议，底部完美汇合更新，仅左上纯文字步骤略重复。",
+      "taste_summary": "在线RLHF省裁判预算的干净解法，集成共识分流逻辑与图示俱佳。"
     },
     {
       "rank": 76,
@@ -3005,7 +3830,18 @@
       "aspect_ratio": 2.335,
       "size_kb": 595.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 7,
+      "taste_tier": "C",
+      "plain_analogy": "首诊医生有把握就直接开方，拿不准才拉专科组会诊讨论",
+      "motivation_note": "虽质疑医疗多智能体默认全员会诊的高开销，但按不确定性动态分流早成通用套路，本质属医疗场景嫁接打补丁。",
+      "logic_note": "“不懂再会诊”直觉简单，但落地叠了难度造数、课程GRPO、三维度冻结VLM裁判与多角色对话，偏重型训练拼装。",
+      "aesthetics_note": "单图塞满造数、五项奖励引擎与卡通医生气泡对话，上下两套流程拥挤、文字噪音重，删去多个子块主干仍不受损。",
+      "taste_summary": "朴素分流想法被过度重型训练与花哨多智能体叙事淹没，警惕堆料式包装。"
     },
     {
       "rank": 77,
@@ -3044,7 +3880,18 @@
       "aspect_ratio": 2.039,
       "size_kb": 198.7,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "基准评测",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "先把复杂问题拆成多条推理切面，再按切面配齐互补证据。",
+      "motivation_note": "锐利指出 BRIGHT 等基准金标过窄且仅测静态检索，掩盖了智能体搜索需要拼凑“互补证据组合”的核心能力盲区。",
+      "logic_note": "借“猫盯墙”多维成因将推理拆成带权切面，既用于重标评测又用于合成互补正负例微调检索器，前后呼应因果顺滑。",
+      "aesthetics_note": "Fig.1 左右分栏工整，用具体小猫案例瞬间点透切面权重，评测与训练主线清晰少噪音，仅右框偶有英文断词瑕疵。",
+      "taste_summary": "精准抓出智能体检索“证据组合”痛点，评训一体的切面拆解思路值得借鉴。"
     },
     {
       "rank": 78,
@@ -3081,7 +3928,18 @@
       "aspect_ratio": 1.683,
       "size_kb": 232.6,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 1,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 5,
+      "taste_tier": "C",
+      "plain_analogy": "偏工程拼装：拆摘要抽取推理三角色读文档后再汇总。",
+      "motivation_note": "借单次RAG难处理噪声之名强行引入热门Multi-Agent分工，缺乏独立问题洞见，且回避多倍推理成本代价。",
+      "logic_note": "机械拆出摘要、抽取、推理与综合四环节串联，未证为何必优于单模型或简单投票，属弱耦合多步提示词堆叠。",
+      "aesthetics_note": "Fig.2充斥重复机器人图标，删去可选模块不影响主干暴露拼装感，大标题还将Synthesis误拼为Sythesis。",
+      "taste_summary": "避坑样例：热点多智能体硬套RAG的典型拼装，连主图标题都有拼写硬伤。"
     },
     {
       "rank": 79,
@@ -3118,7 +3976,18 @@
       "aspect_ratio": 0.779,
       "size_kb": 480.0,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 10,
+      "taste_tier": "B",
+      "plain_analogy": "不微调硬背题感，改带错题判卷提纲并打乱候选顺序交叉打分",
+      "motivation_note": "质疑Text-to-SQL列表选择必须昂贵微调的习惯，将其拆解为判据学习与消偏并用免训练策略替代，但属细分支改进。",
+      "logic_note": "把隐式微调权重换成显式可检索判卷记忆，再以多排列聚合消位置偏见并用执行结果剪枝，因果透明且省token。",
+      "aesthetics_note": "Fig.1留白清爽、放大镜意象讨喜，但上半幅仅画通用排序常识，下半幅对三项记忆含义含糊且完全漏画排列消偏。",
+      "taste_summary": "以显式错题记忆替微调、排列聚合消偏思路利落，主图略偏概念化漏画半边机制。"
     },
     {
       "rank": 80,
@@ -3160,7 +4029,18 @@
       "aspect_ratio": 1.847,
       "size_kb": 322.3,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 3,
+      "taste_total": 7,
+      "taste_tier": "C",
+      "plain_analogy": "偏工程流水线：抽画像→拆问题→私公双搜→写定制报告",
+      "motivation_note": "将“用户个性化与私公双路检索”直接套入热门 Deep Research 流程，属典型热点嫁接，缺乏独立反直觉洞察。",
+      "logic_note": "剥去包装即四个提示词 LLM Agent 顺序串联，缺乏可迁移核心算法机制，仅靠把画像喂给各环节生效。",
+      "aesthetics_note": "Fig.2 四色分区与大字号较清爽易读，但多为泛化“LLM Agent”黑盒，且阶段 2 到 3 跨象限走线略显绕路。",
+      "taste_summary": "热点拼装式多阶段 Agent 流水线，图尚工整但缺核心方法壁垒，应避坑。"
     },
     {
       "rank": 81,
@@ -3199,7 +4079,18 @@
       "aspect_ratio": 2.132,
       "size_kb": 581.3,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "基准评测",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "除给解题过程多维打分外，还分级给提示测其潜能底线。",
+      "motivation_note": "针对深度研究评测唯Pass@1的常规痛点引入轨迹效用与脚手架潜能测试，后者有亮点，但整体仍属多维打分扩充。",
+      "logic_note": "按最小提示量测潜能很直观，但主体混杂复杂复合效用公式、七项指标与双裁判加权清单，依赖繁琐启发式打分。",
+      "aesthetics_note": "Fig.2四区塞满数十微缩图标与难辨饼图，甚至有拼写错误，右侧悬空罗列七个未释符号，信息过载、视觉噪点极重。",
+      "taste_summary": "最小提示潜能评测有巧思，但指标堆砌过重且主图严重过载，叙事效率偏低。"
     },
     {
       "rank": 82,
@@ -3236,7 +4127,18 @@
       "aspect_ratio": 3.062,
       "size_kb": 68.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "先找表与文的精准配对边，再按问题顺藤摸瓜扩成小星图",
+      "motivation_note": "针对表文混合检索中早期融合多噪、晚期融合漏联的公认权衡，提出折中两者的三段式管线，属常规框架内扎实改进。",
+      "logic_note": "边级二分图初筛、查询引导束搜索扩边、星图级大模型精炼层层衔接合理，但偏经典多段检索工程技巧，直觉惊艳度一般。",
+      "aesthetics_note": "Fig.3 蓝黄紫矢量块干净克制，但仅画了中段种子节点扩展子流程且全为抽象块缺实例，须细读图注才能领会全貌。",
+      "taste_summary": "中规中矩的表文融合多段管线，设计扎实克制但缺乏范式级突破。"
     },
     {
       "rank": 83,
@@ -3278,7 +4180,18 @@
       "aspect_ratio": 1.893,
       "size_kb": 318.7,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "综述分类",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "将智能体记忆演进理成记原账、写复盘、提经验三阶递进",
+      "motivation_note": "针对智能体记忆研究在OS工程与认知科学间割裂的现状，提出存储-反思-经验三阶段演进框架，属中规中矩的综述视角整合。",
+      "logic_note": "原始轨迹保存、提炼到抽象的演进主线直观易懂，但三阶段下分子类分别按结构、来源与显隐形态切分，分类轴不够正交统一。",
+      "aesthetics_note": "中央三阶段演进主轴配色清楚，但上下右三面环绕塞入九张微缩子图，小机器人图标与极小文字密集，整体信息过载略显拥挤。",
+      "taste_summary": "框架工整的常规记忆综述，三阶主线清楚但子分类轴偏杂、总图过密。"
     },
     {
       "rank": 84,
@@ -3322,7 +4235,18 @@
       "aspect_ratio": 1.844,
       "size_kb": 164.6,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 7,
+      "taste_tier": "C",
+      "plain_analogy": "眼熟的直接查前几条，眼生的拿聚类质心和问题硬混再多搜几轮",
+      "motivation_note": "借认知科学熟悉度与回忆双过程切入个性化检索权衡，立意讨巧，但本质仍是常规置信度分流加查询扩展的旧酒新瓶。",
+      "logic_note": "认知双过程包装下，实际落地为阈值门控配KMeans质心与查询α线性插值，超参繁多且向量硬混合难保真实情景重构。",
+      "aesthetics_note": "左栏塞满三行数学公式与不等式，右下Recollection区堆满重复聚类框、交叉插值线与人物链，符号混杂视觉过载。",
+      "taste_summary": "认知理论包装盖过算法实质，落地沦为多超参启发式扩展且图面拥挤。"
     },
     {
       "rank": 85,
@@ -3360,7 +4284,18 @@
       "aspect_ratio": 2.935,
       "size_kb": 123.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "先借错题本试错破局，再靠混合RL练成不看本的肌肉记忆。",
+      "motivation_note": "针对GRPO训智能体易原地踏步的公认探索难题，结合记忆探索与混合RL更新做改进，仍处既有RL探索框架内。",
+      "logic_note": "借记忆探索新状态再用在线/离线混合策略内化进参数的思路成立，但重度依赖RL训练技巧与超参，因果闭环偏粗糙。",
+      "aesthetics_note": "所见图3仅画两格近乎复读的失败弹窗、卡通哭脸与一条-100平线示基线卡死，全无自身方法结构，信息密度极低。",
+      "taste_summary": "借记忆破RL探索僵局思路务实，但代表图仅画基线卡死、难窥方法核心架构。"
     },
     {
       "rank": 86,
@@ -3398,7 +4333,18 @@
       "aspect_ratio": 2.655,
       "size_kb": 120.3,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "实证诊断",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "拆穿模型背题捷径，训练时先忘掉死记答案再逼它真推理。",
+      "motivation_note": "从大推理模型“答案自相矛盾”反直觉现象切入，揭示RL微调被记忆检索捷径钻空子的新病理，明显跳出常规刷榜。",
+      "logic_note": "将答题拆成推理与记忆两条竞争通道，用对照扰动实证归因后以遗忘加RL堵死捷径，因果流畅可信且贴近解题直觉。",
+      "aesthetics_note": "图1极清爽：以一道选择题例配醒目VS对决，将蓝框CoT推理与橙框记忆检索如何拉扯最终答案一目了然，零视觉噪音。",
+      "taste_summary": "敏锐诊断推理RL的记忆捷径黑洞，对照清晰可鉴，机制图简洁利落。"
     },
     {
       "rank": 87,
@@ -3436,7 +4382,18 @@
       "aspect_ratio": 1.95,
       "size_kb": 179.4,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 4,
+      "score_aesthetics": 5,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "用棱镜拆开神经信号，抓出编造细节的红灯并精准纠错。",
+      "motivation_note": "针对RAG幻觉检测难兼顾轻量与可解释的老痛点，引入热门稀疏自编码器解耦内部激活，属扎实跨技术迁移。",
+      "logic_note": "隐层经SAE解耦、池化、互信息筛选再可加建模，天然打通检测、词元级归因与后验纠偏，因果链严密顺滑。",
+      "aesthetics_note": "图1堪称教科书级设计，上半张量流与下半归因纠偏无缝咬合，真实错例点睛、配色雅致、零多余视觉噪音。",
+      "taste_summary": "SAE检测解释缓解三合一的优雅落地，主架构图视觉叙事堪称典范。"
     },
     {
       "rank": 88,
@@ -3474,7 +4431,18 @@
       "aspect_ratio": 1.721,
       "size_kb": 209.5,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "找某天聚餐先圈定大致日期段，再与按内容搜的结果合并排序",
+      "motivation_note": "准确指出时间错配在检索初筛阶段就淹没目标记忆，但以时间过滤加GRPO路由破题，仍属既有检索框架的常规增量。",
+      "logic_note": "先判是否需时间约束再预测日期窗做双通道融合，因果清楚，但依赖四项复合奖励与难度分层GRPO才训稳，偏工程技巧。",
+      "aesthetics_note": "左例中流右训三栏规整，以聚餐时间轴具象化痛点，但右栏堆砌常规GRPO细节且开关关闭分支略显啰嗦冗余。",
+      "taste_summary": "痛点切口准确的时序双通道检索，但核心靠四项GRPO奖励堆砌，属标准顶会作。"
     },
     {
       "rank": 89,
@@ -3522,7 +4490,18 @@
       "aspect_ratio": 1.982,
       "size_kb": 180.0,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "实证诊断",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 5,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "考砸后分头查笔记记没记、考场翻没翻到、看答案会不会答。",
+      "motivation_note": "打破长期记忆只看端到端准确率黑箱的惯例，通过操作级三路体检定位出“检索而非编码”才是记忆系统最大瓶颈。",
+      "logic_note": "编码、检索、生成三路并行排查极其自然，且用问题加原证据高召回探针防漏判，唯附带的辅助索引 MemWiki 略平淡。",
+      "aesthetics_note": "Fig.2 用公寓搬家单案走完三官并行体检直指缺陷码 RF，右上角再配抽象拓扑缩略图呼应，因果闭环一目了然。",
+      "taste_summary": "操作级分层归因切中记忆黑箱痛点，案例与抽象图双对照的视觉叙事极佳。"
     },
     {
       "rank": 90,
@@ -3567,7 +4546,18 @@
       "aspect_ratio": 2.038,
       "size_kb": 236.5,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 4,
+      "taste_total": 10,
+      "taste_tier": "B",
+      "plain_analogy": "把异构图统一装进四层书架，交图基础模型理清再喂大模型。",
+      "motivation_note": "直面GraphRAG建图碎片化与依赖昂贵Agent的公认痛点，试图以统一四层接口与图基础模型整顿既有框架。",
+      "logic_note": "统一社区、文档、三元组与属性四层抽象并用34M图模型联合推理思路成立，但跨图泛化高度依赖大规模预训练工程。",
+      "aesthetics_note": "Fig.1五列舒展，中央立体四层QuadGraph焦点突出、右配Apple实例；唯首尾领域与应用图标偏装饰。",
+      "taste_summary": "GraphRAG大一统尝试，视觉清晰，但仍属重训练整合而非范式破局。"
     },
     {
       "rank": 91,
@@ -3605,7 +4595,18 @@
       "aspect_ratio": 3.4,
       "size_kb": 221.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 7,
+      "taste_tier": "C",
+      "plain_analogy": "偏工程拼装：只增不删存图账本，查询时调四工具对账",
+      "motivation_note": "仍在长程对话记忆拥挤赛道内堆叠属性图与多工具检索，未提出超越Zep等已有时序图记忆系统的独立洞见。",
+      "logic_note": "只追加不覆盖并在查询期消解冲突符合数据库直觉，但实体消歧与GraphSQL取证全靠常规工程串联，缺乏核心突破。",
+      "aesthetics_note": "Fig.1呈粗糙手绘草图质感，字体极小杂乱且左右2002与2022示例脱节，核心的只增存储与冲突消解均未画出。",
+      "taste_summary": "典型的热门记忆赛道工程拼装，图面粗糙且未直观呈现时序冲突消解核心。"
     },
     {
       "rank": 92,
@@ -3650,7 +4651,18 @@
       "aspect_ratio": 1.795,
       "size_kb": 507.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "前台派小助理速查短中期笔记，后台夜间由大管家整理图谱",
+      "motivation_note": "瞄准在线记忆调用高延迟的现实瓶颈，但仍停留在短中长期记忆分层与小模型降本提速的常规系统优化框架内。",
+      "logic_note": "在线固定预算粗召回加小模型精排、离线整合知识图谱的快慢分离合乎工程常识，但整体属多组件拼接管线。",
+      "aesthetics_note": "Fig.2 堆砌常规粗排小框，且“LLM Response”误接入在线查词、LTM 缺在线读回箭头，因果闭环断裂。",
+      "taste_summary": "务实但常规的小模型记忆工程管线，架构图数据流闭环有疏漏，需引以为戒。"
     },
     {
       "rank": 93,
@@ -3689,7 +4701,18 @@
       "aspect_ratio": 2.605,
       "size_kb": 200.3,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 7,
+      "taste_tier": "C",
+      "plain_analogy": "配齐网页截屏与搜索工具排查可疑链接，并记下历史套路复用。",
+      "motivation_note": "典型的热门技术A（多模态ReAct加情景记忆）套用到垂类场景B（钓鱼检测），工程落地扎实但缺乏科研破局洞察。",
+      "logic_note": "多模态取证工具配ReAct循环再加关键词检索过往案例，逻辑朴素务实、反诈场景合理，但属现成套路常规组装。",
+      "aesthetics_note": "Fig.2上方五图标线性带过，下方四张功能卡片仅列文字要点甚至写Pydantic，彼此无任何箭头连成闭环。",
+      "taste_summary": "务实的垂类工程应用而非方法创新，架构图沦为无连线的四栏产品功能简介。"
     },
     {
       "rank": 94,
@@ -3726,7 +4749,18 @@
       "aspect_ratio": 3.133,
       "size_kb": 201.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "先让助手多轮搜齐工具再调用答题，训强化时两阶段分开打分",
+      "motivation_note": "针对开放世界工具库静态检索不准与参数记忆难泛化的已知痛点，沿用多轮主动检索加 GRPO 强化学习范式做扎实推进。",
+      "logic_note": "将找工具与用工具两阶段解耦并设计分项奖励各自更新，思路顺畅可行，但高度依赖冷启动 SFT 与多目标奖励公式调校。",
+      "aesthetics_note": "Fig.2 上排检索过滤执行与下排解耦 GRPO 分区清晰，唯框体略繁复且底栏现 Seperate Caculation 拼错。",
+      "taste_summary": "检索与执行两段解耦配多目标 GRPO 工程扎实，属标准合格顶会范式。"
     },
     {
       "rank": 95,
@@ -3766,7 +4800,18 @@
       "aspect_ratio": 1.718,
       "size_kb": 667.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "基准评测",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "先编状态演变剧本，再由模拟用户在线对戏考助手记忆读写",
+      "motivation_note": "直击现有长对话记忆基准依赖静态离线语料、无法在线同策略评测与优化的痛点，提出交互式记忆Gym环境，切口非常精准。",
+      "logic_note": "用离线结构化隐状态轨迹锚定在线模拟用户角色扮演，既保留开放交互又实现可诊断的写读用分项评分，有效防止模拟器跑偏。",
+      "aesthetics_note": "左离线数据构造、右在线同策略闭环分区规整，打桥牌实例直白呈现跨期状态演化与对错判定，仅左侧文本块略多稍占篇幅。",
+      "taste_summary": "值得借鉴的评测范式升级：用结构化隐状态锚定在线交互式记忆评测。"
     },
     {
       "rank": 96,
@@ -3805,7 +4850,18 @@
       "aspect_ratio": 1.935,
       "size_kb": 201.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "小门卫扫眼表格分流给文字或看图专家，拿不准再请裁判整合",
+      "motivation_note": "刺破多模态表格理解默认双模态必优的假设，指出静态融合既烧微调成本又引发图文冲突，转而轻量路由复用冻结单模态专家。",
+      "logic_note": "2.59M轻量MLP门控按题分流单模态或双路仲裁，精准避开冗余与冲突，因果顺滑且算力投入产出比极高。",
+      "aesthetics_note": "左至右四大泳道井然有序，雪花与火焰图标一眼标清冻结与可训模块，概率柱图直观落地三路决策，清爽零乱线。",
+      "taste_summary": "反静态融合负迁移的轻量路由佳作，机制省钱顺滑、泳道图表达极佳。"
     },
     {
       "rank": 97,
@@ -3842,7 +4898,18 @@
       "aspect_ratio": 1.944,
       "size_kb": 745.7,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "每轮把有限精算动态投向冲突热点，余部用廉价概算兜底。",
+      "motivation_note": "质疑迭代图求解器全图重算及静态剪枝难抵“支撑漂移”的默认做法，并坚持全额计入路由开销，切口尖锐且诚实。",
+      "logic_note": "迁移多体物理自适应局部精算加全局代理耦合机制，免重训即锁死单步预算，从物理直觉到算法设计自然顺滑。",
+      "aesthetics_note": "顶栏明示预算契约与帕累托收益，主干分流局部精算与全局代理，辅以热点漂移对比静态失配，紧凑严谨、因果闭环。",
+      "taste_summary": "物理直觉与诚实算账兼备：免训练动态路由优雅击穿迭代图求解器显存瓶颈。"
     },
     {
       "rank": 98,
@@ -3878,7 +4945,18 @@
       "aspect_ratio": 2.237,
       "size_kb": 133.6,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 4,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "算答对答错的隐空间差向量，推理时给表征统一硬推一把。",
+      "motivation_note": "属于典型热技术嫁接：将表征引导/激活编辑套进老生常谈的RAG噪声知识冲突场景，未发现新的失效前提或洞察。",
+      "logic_note": "额外嵌套自编码器并在推理期无门控地对所有输入硬加单一偏移向量，冲突方向各异时为何必然纠偏缺乏因果保证。",
+      "aesthetics_note": "图1本身画得颇为清爽：左给电影角色噪声冲突实例，上呈Transformer与AE注入流，下示隐空间分界与+δ平移。",
+      "taste_summary": "图面干净但立意流于激活编辑跟风嫁接，无条件全局平移逻辑偏脆。"
     },
     {
       "rank": 99,
@@ -3914,7 +4992,18 @@
       "aspect_ratio": 2.673,
       "size_kb": 257.4,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 7,
+      "taste_tier": "C",
+      "plain_analogy": "先让基础模型自查缺啥证据，再按多道阈值筛模态后开辩论。",
+      "motivation_note": "注意到多模态辩论纯靠文字转述丢细节且费字，提出按题动态切换含原图切片的模态组合，属细分痛点改良。",
+      "logic_note": "依赖基础模型自省预判未见模态增益，再套人工风险特征、预测器与三道阈值剪枝，规则繁琐且有盲目自信隐患。",
+      "aesthetics_note": "图2纯黑粗框层层嵌套压迫感重，Phase3硬塞四步子框、组合枚举与满屏勾叉不等式，模块堆砌且噪音高。",
+      "taste_summary": "多模态辩论传切片思路可行，但前置自省与多层剪枝过于繁琐僵硬。"
     },
     {
       "rank": 100,
@@ -3956,7 +5045,18 @@
       "aspect_ratio": 2.177,
       "size_kb": 63.5,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "查企业图谱前把Schema说明书塞进提示词，属常规补丁",
+      "motivation_note": "指出现有KG-RAG难适应强Schema企业库，但用Schema约束图谱遍历早成共识，属于给ReAct打行业补丁。",
+      "logic_note": "剥去包装即“无训练的Schema引导规划加迭代查图”，未揭示解决稠密图迷失的实质机制，创新深度与必然性偏弱。",
+      "aesthetics_note": "三栏对比虽配色明快，但SCAIR一栏仅堆叠三个抽象名词框，完全看不出Schema如何注入与约束遍历，过于空洞。",
+      "taste_summary": "把老生常谈的Schema提示工程包装成新框架，图面空洞，缺乏核心方法壁垒。"
     },
     {
       "rank": 101,
@@ -3997,7 +5097,18 @@
       "aspect_ratio": 1.961,
       "size_kb": 339.7,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "偏弱耦合拼装：派多智能体试写特征并塞入四种记忆模块。",
+      "motivation_note": "将热门多智能体路由与多重记忆直接嫁接到表格特征工程，仅泛谈特征空间受限，未见针对表格建模的独立反直觉洞察。",
+      "logic_note": "强行拆分路由、总结代理及程序、反馈、概念、全局四类记忆，各记忆边界模糊且耦合松散，缺乏为何缺一不可的必然性。",
+      "aesthetics_note": "Fig.2 充斥花哨卡通图标与交错连线，更致命的是底部画了 ProcMem 却在回流线与提示清单里消失，因果断裂。",
+      "taste_summary": "典型热门概念往应用任务硬套，多记忆堆砌且架构图存在前后模块脱节。"
     },
     {
       "rank": 102,
@@ -4038,7 +5149,18 @@
       "aspect_ratio": 2.819,
       "size_kb": 233.4,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 10,
+      "taste_tier": "B",
+      "plain_analogy": "把图谱化为矩阵连乘算多跳，大图则按度切块加缓存并行。",
+      "motivation_note": "瞄准十亿边大图多跳检索慢且难解释的已知系统瓶颈，在既有KG-RAG框架内做扎实硬件对齐与分布式扩展。",
+      "logic_note": "迁移成熟线性代数与系统架构机制，用分解矩阵连乘替代指针跳转并辅以按度分区与按需缓存，因果硬核可靠。",
+      "aesthetics_note": "Fig.1上下分展医疗应用与大小图矩阵/分区引擎，公式清晰；但顶部应用图标占比偏大、底部分支线条偏密。",
+      "taste_summary": "硬核务实的KG检索系统加速方案，线性代数加分片机制扎实但图面略密。"
     },
     {
       "rank": 103,
@@ -4077,7 +5199,18 @@
       "aspect_ratio": 1.955,
       "size_kb": 361.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 7,
+      "taste_tier": "C",
+      "plain_analogy": "偏术语包装拼装：切句建三边图、跑扩散剪枝再拼回提示",
+      "motivation_note": "指出三元组GraphRAG损失语境且与纯文本模态失配，诊断切中痛点，但后续仍在常规多跳检索图框架里堆技巧。",
+      "logic_note": "剥去“能量驱动路径搜索”与拓扑外壳，实为MLP切块+三类启发边+扩散剪枝+判别器重查的多段拼装，缺必然因果。",
+      "aesthetics_note": "Fig.2塞满公式、六类图例、四重虚线框与嵌套子循环，视觉噪音极重，拆掉若干辅助模块反倒更易看清主干。",
+      "taste_summary": "痛点诊断尚可，但方法与主图均犯了硬套物理术语和过度堆砌模块的大忌。"
     },
     {
       "rank": 104,
@@ -4114,7 +5247,18 @@
       "aspect_ratio": 2.206,
       "size_kb": 436.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "找线索别死磕相邻书页，先看书架分区目录再进区精读",
+      "motivation_note": "精准捕捉推理检索中文档级局部图扩展易陷窄域漂移的失效模式，提出以语义组作宏观导航单元打破召回瓶颈。",
+      "logic_note": "离线分区写摘要，在线按组先广探后深挖并做同组证据回传，从粗粒度导航到细粒度精排的因果推进自然可信。",
+      "aesthetics_note": "Fig.2 三段结构严密，底部用文档面与组面双层立体投影直观对比早期探索与后期利用，层次佳但中部略显偏密。",
+      "taste_summary": "直击文档级图扩展短视痛点，粗到细组导航直观且立体示意图表达力强。"
     },
     {
       "rank": 105,
@@ -4152,7 +5296,18 @@
       "aspect_ratio": 1.535,
       "size_kb": 319.2,
       "featured_group": "方向1 · 缺口状态机",
-      "akr_takeaway": "将「实体无关的战略推理骨架—动态控制—执行层」三层解耦，防止过早绑定错误表层词导致跨面取证链整体跑偏。"
+      "akr_takeaway": "将「实体无关的战略推理骨架—动态控制—执行层」三层解耦，防止过早绑定错误表层词导致跨面取证链整体跑偏。",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "先拟抽象办事大纲，再按依赖并行派发查询并分工抽推。",
+      "motivation_note": "针对多跳问答过早绑定实体与忽视步骤依赖的已知痛点做分层拆解，仍属Plan-and-Execute既有框架改进。",
+      "logic_note": "分层规划加并行调度直觉清晰，但硬拆四类角色且例中通用策略与具体计划几近重复，整体偏多角色工程编排。",
+      "aesthetics_note": "Fig.2黑白线框清爽易读，借总统立法实例演练三层与并行迭代，但三轮重复绘制相同抽取推理链且策略文字偏冗余。",
+      "taste_summary": "清晰规整的多跳分层管线与示例图，但角色拆得偏细、未跳出既有规划框架。"
     },
     {
       "rank": 106,
@@ -4193,7 +5348,18 @@
       "aspect_ratio": 1.821,
       "size_kb": 90.3,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 5,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "造谣先编一段承接真事的演变史，借图谱主干把假结论洗真",
+      "motivation_note": "敏锐发现 GraphRAG 抽图机制能天然滤掉孤立毒文本，反其道利用图谱演化关联直击其真正隐蔽的安全软肋。",
+      "logic_note": "单条谣言难挂入知识网，便从旧实事伪造因果演变链顺势接入并多点成群互证，机制紧扣图谱结构，因果推演犀利可信。",
+      "aesthetics_note": "Fig.1 四行对比图极简传神：左文、中抽图、右挂网一字排开，红叉与绿勾瞬间讲透前三法为何失效及演化链何以成功。",
+      "taste_summary": "巧借 GraphRAG 抽图特性反制图谱，演化链投毒切口毒辣、对比图极佳。"
     },
     {
       "rank": 107,
@@ -4232,7 +5398,18 @@
       "aspect_ratio": 1.757,
       "size_kb": 495.9,
       "featured_group": "方向3 · 跨面协同与仲裁",
-      "akr_takeaway": "通过反事实提示干预与因果校准指数（CCI）抑制不完整检索下的过度自信，启发 AKR 做跨面取证后的反事实可靠性校准。"
+      "akr_takeaway": "通过反事实提示干预与因果校准指数（CCI）抑制不完整检索下的过度自信，启发 AKR 做跨面取证后的反事实可靠性校准。",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 1,
+      "score_aesthetics": 2,
+      "taste_total": 5,
+      "taste_tier": "C",
+      "plain_analogy": "包装过重：让模型假装答错重答两次，再自评概率选稳妥答案",
+      "motivation_note": "借KG-RAG过度自信问题强行嫁接因果推理概念，但并未真正对检索子图建立因果识别，本质仍是对自洽重答的术语套壳。",
+      "logic_note": "剥去因果外壳，所谓干预只是口头催LLM假装答错重答，再令其自估概率表治过度自信，包装过重且逻辑脱节。",
+      "aesthetics_note": "顶部因果DAG与下方三张绿框卡片全无箭头衔接，中左两栏塞满大段原始提示词与卡通机器人，右栏堆公式，图文叙事割裂。",
+      "taste_summary": "典型伪因果包装避坑样本：无真实图干预却套因果术语，图面割裂堆字。"
     },
     {
       "rank": 108,
@@ -4272,7 +5449,18 @@
       "aspect_ratio": 2.586,
       "size_kb": 97.1,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "事后逐步复盘：搜了的撤资料重考防白搜，没搜的查有否胡说",
+      "motivation_note": "针对Agentic RAG仅用终局奖励导致过搜与欠搜的公认缺陷，引入过程奖励精细化调控，属RL+RAG常规路线改进。",
+      "logic_note": "借反事实无检索重算与外挂裁判判真给每步打分，直觉成立但较依赖额外策略前向与裁判稳定性，偏奖励工程技巧。",
+      "aesthetics_note": "下层推理主链与上方两类步骤检查框分区明确，能看清分层奖励流向，但多条回环虚实线拐角繁琐，属标准训练流程图。",
+      "taste_summary": "标准合格的RL过程奖励改进，治过搜思路成立但训练判别开销不小。"
     },
     {
       "rank": 109,
@@ -4308,7 +5496,18 @@
       "aspect_ratio": 1.875,
       "size_kb": 395.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "偏工程拼装，强行打包三类记忆、盲逛录屏与多阶自训管线。",
+      "motivation_note": "将分层记忆、事后目标改写与自演化等热门范式直接嫁接到GUI智能体常规痛点，概念堆叠重，缺乏独立假设突破。",
+      "logic_note": "拼装TTME、MASE、三类记忆、目标改写、SFT与分层奖励循环等弱耦合环节，盲采脏数据为何不致退化缺乏必然性。",
+      "aesthetics_note": "充斥花哨手机截图、卡通机器人与三张插画，右侧自演化框竟重复标出两处“Group Sampling”，堆砌噪音重。",
+      "taste_summary": "典型热门技术全家桶拼盘：模块冗余、图面花哨且细节粗糙，应警惕此类堆料。"
     },
     {
       "rank": 110,
@@ -4345,7 +5544,18 @@
       "aspect_ratio": 2.003,
       "size_kb": 166.1,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 1,
+      "score_aesthetics": 1,
+      "taste_total": 4,
+      "taste_tier": "C",
+      "plain_analogy": "纯术语拼装流水线：硬把自由能、树搜索与七智能体串一起。",
+      "motivation_note": "虽提及多模态防幻觉“过度干预与放任级联”的常规权衡，却强披流形异常、变分自由能外壳，实质仍是重型多代理打补丁。",
+      "logic_note": "严重过度包装：变分自由能、外观模式封装、MCTS因果图与信息瓶颈强拼七步，剥掉花哨术语完全讲不清为何缺一不可。",
+      "aesthetics_note": "图1七图标横排缺内部连线，堆满缩写且图内竟拼错Casual、MTCS、manenvers，信息传递失效。",
+      "taste_summary": "反面教材：概念缝合与七代理堆砌严重，连主图术语都多处拼写错误。"
     },
     {
       "rank": 111,
@@ -4382,7 +5592,18 @@
       "aspect_ratio": 1.837,
       "size_kb": 361.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 7,
+      "taste_tier": "C",
+      "plain_analogy": "查档案先翻摘要目录，不够再层层挖原聊天记录并理成笔记。",
+      "motivation_note": "在已高度内卷的分层长记忆赛道沿用摘要下钻与工具调用旧套路，换名渐进式披露包装，缺乏突破性问题洞察。",
+      "logic_note": "由粗到细查证合乎直觉，但落地堆叠四层预索引、七工具循环与独立笔记整理器，隐含高额索引与多轮调用成本。",
+      "aesthetics_note": "图1把四层视图、七工具图标、六步超小字日志与占四分之一画幅的纯文字表格硬塞同屏，阅读负担极重。",
+      "taste_summary": "旧瓶装新酒的分层记忆多工具流水线，工程偏重且主图塞满小字。"
     },
     {
       "rank": 112,
@@ -4417,7 +5638,18 @@
       "aspect_ratio": 2.39,
       "size_kb": 221.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "实证诊断",
+      "score_motivation": 4,
+      "score_logic": 5,
+      "score_aesthetics": 4,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "借心理学实验给AI记忆做体检，测它顽固守旧还是轻信乱改",
+      "motivation_note": "打破仅用单一最终准确率评价记忆系统的盲区，揭示同等高分背后潜藏截然不同的稳定性与可塑性行为失衡。",
+      "logic_note": "地道迁移认知心理学AB-AC干扰、假信息、巩固与再巩固四套经典实验，经编码-扰动-探测绘出行为画像，因果极强。",
+      "aesthetics_note": "左列四范式小图示、中置黑底核心系统、右接四维探测与失效归因表，因果脉络清晰克制，仅右下指标卡文字稍密。",
+      "taste_summary": "高质量跨学科诊断范式，把心理学受控实验扎实转化为可复现记忆体检表。"
     },
     {
       "rank": 113,
@@ -4455,7 +5687,18 @@
       "aspect_ratio": 2.481,
       "size_kb": 219.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "长期图谱经质检慢更，近期踩坑记入小本本快速提醒重排。",
+      "motivation_note": "指出传统知识图谱推荐将图视作静态只读底座难应对意图漂移，但整体仍是快慢双记忆范式在推荐领域的常规迁移。",
+      "logic_note": "冻结参数、以门控语义图配快写情景教训的直觉成立，但落地依赖提示分析器生成 JSON 编辑与规则门控，偏工程管线。",
+      "aesthetics_note": "Fig.2 准备、在线重排与更新三区条理清晰，但绿框中并排重复画了两个 Update ELM 框，精简严谨度不足。",
+      "taste_summary": "冻结参数读写双图记忆思路务实，但创新力度常规且主图有模块重复疏漏。"
     },
     {
       "rank": 114,
@@ -4490,7 +5733,18 @@
       "aspect_ratio": 1.982,
       "size_kb": 64.6,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 1,
+      "taste_total": 5,
+      "taste_tier": "C",
+      "plain_analogy": "偏工具拼装：读屏结合背景记忆，自动猜问题本地搜论文弹窗。",
+      "motivation_note": "围绕读论文手动检索打断思路这一常规应用痛点，将分层记忆、主动触发与本地RAG拼成助手Demo，欠独立洞见。",
+      "logic_note": "按读者画像主动生题再检索的大方向虽好懂，但核心三层记忆演化与防误打扰触发机制全被黑盒化，偏向工程拼装。",
+      "aesthetics_note": "Fig.1仅用五个单调灰蓝方框加光秃圆柱体连成软件壳子，连卖点“三层记忆”都未画出，空洞抽象、信息传递失效。",
+      "taste_summary": "避坑警示：功能级工具集成且主图沦为空洞黑盒框图，看不到核心方法。"
     },
     {
       "rank": 115,
@@ -4532,7 +5786,18 @@
       "aspect_ratio": 1.749,
       "size_kb": 133.0,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "实证诊断",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "几家工具功能等价就别让偏心模型硬选，先筛合格池再抽签",
+      "motivation_note": "跳出工具调用只看正确率的惯性，犀利揭露功能等价工具市场中模型偏袒单一厂商与前排位置的公平性盲区。",
+      "logic_note": "控制变量拆解元数据、微扰与预训练曝光三成因，再以“先筛相关子集后均匀采样”极简去偏，因果干净无过度设计。",
+      "aesthetics_note": "Fig.1三组天气示例加红标出厂商固化，三秒即可读懂现象，但通篇重复同一举例，未呈现三大成因实验与去偏方案。",
+      "taste_summary": "工具生态公平性切口稀缺敏锐、诊断与去偏克制干脆，主图信息密度略单薄。"
     },
     {
       "rank": 116,
@@ -4569,7 +5834,18 @@
       "aspect_ratio": 2.046,
       "size_kb": 290.4,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "基准评测",
+      "score_motivation": 2,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 7,
+      "taste_tier": "C",
+      "plain_analogy": "把长对话记忆五项常规考题搬进长期情感陪聊场景",
+      "motivation_note": "以隐式情感演变切入情感支持领域，但五大能力维度几乎照搬既有长记忆基准，整体仍偏场景迁移而非评测范式创新。",
+      "logic_note": "问答、摘要、对话三任务覆盖较全，但图示样题多为显式人名抽取与简单日期减法，与“隐式碎片演变”主张有落差。",
+      "aesthetics_note": "Fig.2 纯粹将七段文字样题按三栏卡片平铺，虽对齐尚可，但毫无数据构建流或能力结构可视化，视觉叙事退化。",
+      "taste_summary": "情感支持垂域迁移型基准，样题深度不及宣称且主图退化为纯文本表。"
     },
     {
       "rank": 117,
@@ -4612,7 +5888,18 @@
       "aspect_ratio": 2.961,
       "size_kb": 230.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 5,
+      "score_aesthetics": 4,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "按问句语义加宽相关边、堵死歧义桥，让水流只漫灌目标子图。",
+      "motivation_note": "精准刺破GraphRAG社区漫灌与LightRAG静态一跳的共性盲区，直指图检索忽视问句整体语义且缺理论保证。",
+      "logic_note": "迁移经典图局部流扩散机制，按问句动态重赋边权即可免训练指数收敛并获统计恢复保证，极简优雅令人拍案。",
+      "aesthetics_note": "Fig.1用苹果与亚马逊歧义图三栏直显子图聚焦差异，视觉冲击力强、零框堆砌，唯右图节点文字略叠且未标问句。",
+      "taste_summary": "免训练又有恢复保证的动态流扩散机制极为优雅，三栏图对比直观有力。"
     },
     {
       "rank": 118,
@@ -4649,7 +5936,18 @@
       "aspect_ratio": 1.877,
       "size_kb": 182.0,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 4,
+      "taste_total": 10,
+      "taste_tier": "B",
+      "plain_analogy": "先看图翻旧账把模糊需求写清，再给商品补属性交双塔快排",
+      "motivation_note": "切入带图加模糊口语的真实推荐交互痛点，但解法仍是工具增强 MLLM 改写加双塔排序，属典型场景化能力组合。",
+      "logic_note": "用多模态模型解耦规划用户端与商品端工具，把昂贵推理与轻量双塔打分分离兼顾效率，合理但依赖多工具与缓存工程。",
+      "aesthetics_note": "Fig.2 按 (a)-(d) 分区，借海景度假村实例清晰呈现查图锚定与候选补全双路汇入双塔，配色清爽、层次分明。",
+      "taste_summary": "解耦意图锚定与双塔快排工程巧妙且配图精致，但动机偏常规组合。"
     },
     {
       "rank": 119,
@@ -4688,7 +5986,18 @@
       "aspect_ratio": 1.149,
       "size_kb": 82.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "新闻交叉核验：只信多方互证论断，冲突过多就弃检索直答",
+      "motivation_note": "针对长文RAG易受语义相关虚假信息污染的已知痛点，在免训练鲁棒RAG框架内结合声明图校验与回退门控，属扎实改进。",
+      "logic_note": "抽句级论断构跨源NLI支持冲突图并剪枝，可靠则仅喂核验论断，否则熔断检索转参数作答，迁移多源交叉核验机制自然直观。",
+      "aesthetics_note": "左检索污染示意、右三步校验接醒目门控菱形，绿PASS与红BLOCK分流清晰，构图清爽且每步缺一不可。",
+      "taste_summary": "干净克制的免训练防御管线，交叉核验加拒检回退的逻辑与画风皆佳。"
     },
     {
       "rank": 120,
@@ -4727,7 +6036,18 @@
       "aspect_ratio": 1.378,
       "size_kb": 245.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "综述分类",
+      "score_motivation": 5,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "评防盗门别听口号或锁型，按实际考卷测哪项风险重新归档",
+      "motivation_note": "颠覆RAG安全按口号或机制混谈的惯性，以实测终点重划版图，实证揭穿复制率为零仍泄48.3%隐私的假象。",
+      "logic_note": "借鉴临床区分真实终点与替代终点的严谨思路，经32人双盲编码118篇论文加反例实测，系统性拆穿防御名实错位。",
+      "aesthetics_note": "四色顶层树展开A-F家族与17子卡片，附双盲计数、代表文献及读图说明，网格规整高级，仅高密文献字需细读。",
+      "taste_summary": "重塑RAG安全评测坐标系的锐利综述，分类严密且实证反例直击要害。"
     },
     {
       "rank": 121,
@@ -4765,7 +6085,18 @@
       "aspect_ratio": 1.971,
       "size_kb": 262.5,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 7,
+      "taste_tier": "C",
+      "plain_analogy": "算多组实体证据匹配分，再涂改证据测波动，汇总喂分类器。",
+      "motivation_note": "针对参数幻觉检测过时与伪对齐的常规痛点，以“RHD”重新包装既有检索事实核查任务，仍在特征打补丁框架内卷。",
+      "logic_note": "三维匹配加扰动测稳听似合理，但落地为繁琐手工指标公式与多重缩写特征堆叠，剥去符号后缺乏简洁必然的因果。",
+      "aesthetics_note": "全图无一句自然语言实例，塞满抽象方块纹理与十余个生造符号公式，黑折线纵横交错，不翻正文查定义根本看不懂。",
+      "taste_summary": "过度符号化与手工特征堆砌的典型：概念包装重、架构图晦涩，因果简明度不足。"
     },
     {
       "rank": 122,
@@ -4811,7 +6142,18 @@
       "aspect_ratio": 1.415,
       "size_kb": 250.4,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "综述分类",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 4,
+      "taste_total": 10,
+      "taste_tier": "B",
+      "plain_analogy": "按准确、隐私、公平三类威胁归档RAG攻击，沿流程布防。",
+      "motivation_note": "针对现有RAG安全综述视角割裂的问题，给出覆盖全流水线与三类攻击目标的统一整理，属扎实但常规的综述切入。",
+      "logic_note": "按攻击目标三分类并映射至检索、重排、生成与溯源各阶段防御，框架正交清楚、好理解，但无颠覆性的新理论视角。",
+      "aesthetics_note": "图2视觉叙事极佳：绿蓝橙三栏对称呈现准确、隐私与公平攻击，配抗生素治流感等生动用例串起投毒到危害闭环。",
+      "taste_summary": "脉络清楚的RAG安全分类综述，三栏攻击用例图直观好读，创新性常规。"
     },
     {
       "rank": 123,
@@ -4851,7 +6193,18 @@
       "aspect_ratio": 3.212,
       "size_kb": 146.6,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "实证诊断",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "把套库拆成检索覆盖与诱导照搬两步，做控制变量评测。",
+      "motivation_note": "围绕RAG隐私泄露构建可控评测套件，揭示忠实度提升反增泄露风险等实用规律，属扎实但常规的安全诊断。",
+      "logic_note": "将攻击因式分解为查询扩展与对抗指令两维度，并模块化配置攻防管线验证乘性关系，控制变量思路直白稳妥。",
+      "aesthetics_note": "图3上下两排高度重复割裂，且摘要强调的输入输出防御检测模块在下半详图中直接画漏，攻防闭环脱节。",
+      "taste_summary": "忠实度与泄露权衡的实证发现有价值，但架构图冗余且漏画防御模块。"
     },
     {
       "rank": 124,
@@ -4892,7 +6245,18 @@
       "aspect_ratio": 1.741,
       "size_kb": 326.3,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 5,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "把长日记印成缩略图扫一眼报页码，再按号精准调取原文字",
+      "motivation_note": "打破文本记忆只在原句烧token与摘要丢信息间妥协的假设，巧用视觉高密度索引切入长程记忆，敏锐跳出常规赛道。",
+      "logic_note": "“视觉SoM锚点指认编号+后台确定性拉原文”一举规避VLM读图幻觉，因果清晰直观，仅图像渲染与视觉推理开销需权衡。",
+      "aesthetics_note": "左图库、中红框[2]视觉定位、右[2]号钥匙确定性取文，三栏视觉锚点一脉贯通、清爽克制、零冗余，看图即懂全文。",
+      "taste_summary": "兼具巧思与极简美感的跨模态记忆检索，用“视觉定位+确定性取文”化解幻觉。"
     },
     {
       "rank": 125,
@@ -4932,7 +6296,18 @@
       "aspect_ratio": 1.331,
       "size_kb": 541.1,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "偏套路嫁接：用历史经验库配强化学习挑时机篡改工具返回。",
+      "motivation_note": "以动态攻击替代静态模板攻破多智能体工具链，实则把记忆增强代理与 GRPO 热门范式嫁接到安全攻击，洞察偏薄。",
+      "logic_note": "查攻击记忆做反思修改再用终局 GRPO 归因步骤，但外挂记忆与 RL 策略弱耦合拼装，高度依赖复杂轨迹奖励塑造。",
+      "aesthetics_note": "Fig.1 塞满四轮网络圆圈、满屏小恶魔、多套子框及整排 GRPO 符号矩阵，构图拥挤、焦点四散，视觉噪音极重。",
+      "taste_summary": "记忆与 GRPO 拼装做工具攻击的跟风之作，架构图堆砌符号与装饰负担过重。"
     },
     {
       "rank": 126,
@@ -4970,7 +6345,18 @@
       "aspect_ratio": 1.935,
       "size_kb": 458.6,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 1,
+      "taste_total": 5,
+      "taste_tier": "C",
+      "plain_analogy": "偏热点拼装：借工具锚点加密强化奖励，并把工具建图复用。",
+      "motivation_note": "虽触及RLVR多步稀疏奖励痛点，但把步级分组、DAG规划、MCP工具图与自演化记忆一锅乱炖，属典型跟风叠加。",
+      "logic_note": "工具锚点加密奖励与工具图聚类更新耦合松散，叠入多种启发式依赖规则与三项奖励，缺乏必然联合有效的直觉支撑。",
+      "aesthetics_note": "Fig.2极度拥挤杂乱，塞满十余松散子模块与公式，且现dependcy、fucntion两处拼写硬伤，视觉压迫重。",
+      "taste_summary": "反面教材：热点概念全锅乱炖，架构图极度堆砌且存在多处英文拼写硬伤。"
     },
     {
       "rank": 127,
@@ -5008,7 +6394,18 @@
       "aspect_ratio": 2.732,
       "size_kb": 358.1,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 7,
+      "taste_tier": "C",
+      "plain_analogy": "把搜索RL移植到图上：先奖多搜学工具，再换奖励刹过搜",
+      "motivation_note": "将静态图学习转为多轮主动导航想法尚可，但实质明显是将Search-R1范式嫁接到文本属性图，独立洞察偏弱。",
+      "logic_note": "配四类图搜索工具做RL探索思路成立，但阶段一覆盖奖励诱发过搜后再靠阶段二换奖励和课程打补丁，偏重调参配方。",
+      "aesthetics_note": "Fig.1把四工具、课程分布、两阶段奖励、双曲线与大段微缩对话硬塞一屏，满眼蚂蚁字与虚线盒，视觉严重过载。",
+      "taste_summary": "典型的热门搜索RL嫁接图场景加两阶段补丁调参，主图严重堆砌不可直读。"
     },
     {
       "rank": 128,
@@ -5046,7 +6443,18 @@
       "aspect_ratio": 2.076,
       "size_kb": 209.5,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "实证诊断",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "审问证人：直问与拆细追问口径对不上就存疑拒答",
+      "motivation_note": "反直觉地指出分解提示在前沿模型上已难补知识缺口，顺势反转其用途为免训练幻觉与拒答探针，切口极具巧思。",
+      "logic_note": "真知跨等价问法稳定而幻觉随机波动，故直接答与拆解答分歧即拒答，逻辑清爽；但难防一致误答且需额外裁判。",
+      "aesthetics_note": "Fig.3 用奥本海默例串起三路作答与裁判拒答分支，流向明晰；但例题文字较密，且右下角错把第三步标作 LM Call 1。",
+      "taste_summary": "旧招新用的高品味诊断研究，把失效提分术转化为免训练拒答探针很巧妙。"
     },
     {
       "rank": 129,
@@ -5085,7 +6493,18 @@
       "aspect_ratio": 2.505,
       "size_kb": 851.1,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "偏工程拼装，拆出改写裁判作答三模型各写奖励分别微调。",
+      "motivation_note": "仅泛泛称RAG检索不足与易幻觉，未触及任何深层假设，本质是在三阶段多智能体旧壳里叠加各自微调奖励。",
+      "logic_note": "为三个强耦合角色分设F1增量、全票伪标与课程混合奖励，规则繁琐且需维护三模型，缺必然优于端到端的逻辑。",
+      "aesthetics_note": "Fig.2堆满卡通机器人、火焰与红绿贴纸，右侧三公式悬空且未连回对应优化模块，视觉噪音重、训推关系模糊。",
+      "taste_summary": "泛泛动机配三模型分治拼装，卡通化图面与脱节奖励设计是典型反面教材。"
     },
     {
       "rank": 130,
@@ -5125,7 +6544,18 @@
       "aspect_ratio": 2.213,
       "size_kb": 150.1,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "把旧工单拆成步骤链，按当前卡壳状态对号并顺锚点看后续",
+      "motivation_note": "打破工单检索把历史案例当静态整篇文档的默认假设，直指排障是有阶段状态迁移的过程，需按中间态精准锚定续查。",
+      "logic_note": "离线将工单抽成状态时间链并滤除无效单，在线按当前进展条目检索再回溯父轨迹后续解法，贴合真实排障直觉且轻巧。",
+      "aesthetics_note": "Fig.1 左右划分离线建链与在线检索，因果完整，但盒内字号偏小密挤、缺具体工单实例且左下案例图留白略显失衡。",
+      "taste_summary": "状态时间链替代静态工单检索切口精准自然，极具企业排障迁移价值。"
     },
     {
       "rank": 131,
@@ -5162,7 +6592,18 @@
       "aspect_ratio": 2.182,
       "size_kb": 264.1,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 3,
+      "score_aesthetics": 4,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "看草稿涂改轨迹：定稿简单题早停，摇摆难题给足推理步数",
+      "motivation_note": "反直觉指出扩散VLM统一解码长度会双向受损：视觉封闭题多改反而变错、推理题早停又欠思考，提炼出推理预算错配痛点。",
+      "logic_note": "依答案收敛、视觉落地与跨层修改压力三信号分流早停/维持/助推，因果顺畅但较依赖启发式指标与参数调控。",
+      "aesthetics_note": "郁金香案例串联左掩码去噪轨迹、中三项量化信号图示与右三条彩色路由轨道，构图工整直观，唯中栏信号小字稍显紧凑。",
+      "taste_summary": "针对扩散VLM过修与早停矛盾的敏锐切口，视觉呈现佳但控制器偏启发式。"
     },
     {
       "rank": 132,
@@ -5201,7 +6642,18 @@
       "aspect_ratio": 1.887,
       "size_kb": 287.1,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "不写中间草稿，顺编码器注意力抓线索并扣掉已找信息导向下跳",
+      "motivation_note": "质疑多跳检索必须反复调用LLM生成推理文本的默认做法，探索仅凭嵌入模型内在注意力实现零生成、免训练多跳导航。",
+      "logic_note": "用注意力抓桥接词、查询残差剥离已获线索的想法灵巧，但强绑特定层L=23配优先队列折扣束搜索，偏启发式技巧拼装。",
+      "aesthetics_note": "三大虚线区硬塞进特定模型版本号、23层注意力圆点、几何投影图、优先队列元组与公式，箭头乱绕，视觉噪音极重。",
+      "taste_summary": "非生成多跳导航脑洞可贵，但落地落入特定层启发式搜索且图面杂乱。"
     },
     {
       "rank": 133,
@@ -5238,7 +6690,18 @@
       "aspect_ratio": 2.668,
       "size_kb": 425.0,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 1,
+      "taste_total": 5,
+      "taste_tier": "C",
+      "plain_analogy": "纯角色拼装，让十余智能体分工拆文建图、模拟开会写稿互审。",
+      "motivation_note": "将章节级图检索、多智能体会议辩论与反思演化套壳嫁接到商科研究写作，属典型热门组件跟风拼盘，无独立洞察。",
+      "logic_note": "机械罗列七类以上专职角色与PPR建图、审稿总结等弱耦合步骤，角色间缺不可替代的必然因果，偏剧本式流程堆砌。",
+      "aesthetics_note": "全图挤进十余只卡通熊猫与两行广告标语，剪贴画、碎字与红紫箭头杂乱拥挤，视觉噪音爆表，堪称学术配图反面教材。",
+      "taste_summary": "严重避坑样本：热门技术套壳商科叠加满屏熊猫口号杂乱配图，审美与逻辑双失。"
     },
     {
       "rank": 134,
@@ -5281,7 +6744,18 @@
       "aspect_ratio": 2.079,
       "size_kb": 264.7,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 3,
+      "score_aesthetics": 4,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "多路查案，凡总助破案的共同线索定高价，挖到就实时发奖。",
+      "motivation_note": "直击搜索智能体RL稀疏结果奖励难归因的痛点，巧妙绕开昂贵外置过程奖励模型，改由群组轨迹中的离散事实反推效用。",
+      "logic_note": "用群组贝叶斯后验给证据聚类定价很巧，但落地仍依赖三元组格式、tanh势能与80%/20%启发式分账。",
+      "aesthetics_note": "图1三区紧凑闭环：上示GRPO采样轨迹，左下磁铁聚三元组与简洁公式算价值，右下势能阶跃曲线直观呈现归因拆分。",
+      "taste_summary": "巧借群组采样统计事实效用替代外置PRM，构思聪明但分账设计略显启发。"
     },
     {
       "rank": 135,
@@ -5321,7 +6795,18 @@
       "aspect_ratio": 1.812,
       "size_kb": 506.5,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "偏工程拼装：四模态智能体训GRPO后互相辩论猜GDP。",
+      "motivation_note": "把热门的多模态智能体、合成轨迹与GRPO辩论大杂烩硬套城市数值回归任务，属典型跨界跟风嫁接。",
+      "logic_note": "强拼四模态代理、SFT、GRPO与三种自造协同边，两阶段弱耦合，难证写定性小作文必比数值回归更准。",
+      "aesthetics_note": "图2左右画风割裂，竟直接糊进大段密密麻麻的Prompt与XML截图、街景照及卡通气泡，视觉噪音极重。",
+      "taste_summary": "热门智能体与GRPO硬套城市回归的堆料文，因果薄弱且主图杂乱。"
     },
     {
       "rank": 136,
@@ -5360,7 +6845,18 @@
       "aspect_ratio": 1.918,
       "size_kb": 188.0,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "偏工程拼装，缺乏直观类比：实体图与块图硬拼再套聚类摘要",
+      "motivation_note": "以“实体图缺语境、文本块缺关系”为由做统一混合图，实为GraphRAG与层次摘要赛道内常见的“既要又要”式缝合。",
+      "logic_note": "剥去“涌现理解”包装，实为NER/OpenIE建混图叠Cleora+LSH聚类摘要与双路过滤，多段工具拼装直觉弱。",
+      "aesthetics_note": "图面堆砌十余个松散组件与多类边线，且“Hierarchical”与“Retrieval”连错三处，尽显拼装感与粗糙。",
+      "taste_summary": "典型“既要又要”式GraphRAG多组件缝合怪，逻辑拼凑且主图细节粗糙。"
     },
     {
       "rank": 137,
@@ -5397,7 +6893,18 @@
       "aspect_ratio": 2.024,
       "size_kb": 339.6,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "往公开知识库藏绕弯或矛盾诱饵，偷耗模型算力却不改对错。",
+      "motivation_note": "打破成本攻击必改用户提示的苛刻假设，敏锐切入 RAG 公开知识库投毒面，在不改答案前提下暴增推理开销，洞察锐利。",
+      "logic_note": "用矛盾线索诱发长思考直觉清晰，但方法层又套上双攻击代理、记忆库与四因子连乘奖励的 MA-GRPO，偏重复杂训练。",
+      "aesthetics_note": "Fig.2 将三类策略、上下对比带、记忆库、大段公式、柱状图与笑脸恶魔全塞一图，连线密布、色彩混杂，视觉过载。",
+      "taste_summary": "外部语料投毒耗费算力的威胁视角极佳，但方法包装繁复且主图严重过载。"
     },
     {
       "rank": 138,
@@ -5435,7 +6942,18 @@
       "aspect_ratio": 1.822,
       "size_kb": 78.5,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 5,
+      "score_logic": 5,
+      "score_aesthetics": 5,
+      "taste_total": 15,
+      "taste_tier": "S",
+      "plain_analogy": "预制活字入库不刻死页码，临到上屏渲染时再动态贴位置。",
+      "motivation_note": "直击KV缓存领域习以为常的“先加位置编码再缓存”默认前提，仅颠倒顺序即根治RAG文档缓存无法零拷贝共享死结。",
+      "logic_note": "迁移计算机经典的惰性求值与物理/逻辑解耦机制，在融合算子内即时补位置编码，一秒听懂为何必能零拷贝提速。",
+      "aesthetics_note": "Fig.1堪称极简神图：左右对称仅五框，全靠蓝黄两框上下互换与融合大括号瞬间道破全文精髓，零冗余无可挑剔。",
+      "taste_summary": "满分标杆：质疑默认顺序的极简大洞见，配教科书级架构图，令人拍案叫绝。"
     },
     {
       "rank": 139,
@@ -5474,7 +6992,18 @@
       "aspect_ratio": 0.862,
       "size_kb": 528.4,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "实证诊断",
+      "score_motivation": 5,
+      "score_logic": 5,
+      "score_aesthetics": 4,
+      "taste_total": 14,
+      "taste_tier": "S",
+      "plain_analogy": "把AI关进楚门的世界：假新闻骗信念，死链迷宫耗死行动",
+      "motivation_note": "直击全领域默认“外部工具即客观真值”的信任盲区，反问“若工具撒谎怎么办”，开创性提出信任缺口与环境欺骗威胁。",
+      "logic_note": "用楚门的世界将欺骗正交拆为广度幻觉与深度迷宫，直观揭示“越质疑核查越易陷循环”的抗噪跷跷板，令人拍案。",
+      "aesthetics_note": "Fig.1四卡递进串起幻觉、迷宫、MitT代理与<5%重叠韦恩图，核心发现与数据一目了然，仅装饰图标略信息图化。",
+      "taste_summary": "本批最具洞见的范式追问，正交双陷阱与鲁棒性撕裂发现堪称实证诊断标杆。"
     },
     {
       "rank": 140,
@@ -5516,7 +7045,18 @@
       "aspect_ratio": 2.097,
       "size_kb": 279.1,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "像电商商品编目线：定类目表头、抽图文值、总编归一入库",
+      "motivation_note": "直面电商商品本体残缺与维护高成本的产业真痛点，但在既有“多智能体构图+中心归一”范式内做垂直落地改进。",
+      "logic_note": "从空图起步依次归纳类目键、抽图文属性值并由决策体消歧合并，流程务实合理，但偏业务工程编排、缺新颖机制。",
+      "aesthetics_note": "Fig.1 硬塞演化时间轴、增删改日志、局部子图与实体消歧，字号微缩且上下往返箭头与文字框交错，视觉噪音重。",
+      "taste_summary": "线上商业收益扎实的应用系统，但科学新意有限且架构图过载拥挤。"
     },
     {
       "rank": 141,
@@ -5560,7 +7100,18 @@
       "aspect_ratio": 1.912,
       "size_kb": 274.0,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 7,
+      "taste_tier": "C",
+      "plain_analogy": "偏工程拼装，捆绑本地多模态超图、缓存截断与GRPO路由。",
+      "motivation_note": "瞄准多模态RAG建图贵、窗口长、离在线割裂三个公认系统痛点，属典型的多痛点并列清单，未提出破局核心假设。",
+      "logic_note": "本地spaCy加CLIP建超图、会话缓冲配Top-C截断包成双层缓存再挂GRPO搜网，三段弱耦合且概念包装过重。",
+      "aesthetics_note": "Fig.3虽配色工整但三栏塞入二十余细碎子框、微缩公式与重叠超边，去掉缓存或截断框主干不崩，堆砌感极强。",
+      "taste_summary": "顶会主会但仍属热门模块大拼盘，图面元素过度拥挤且组件间缺乏因果紧耦合。"
     },
     {
       "rank": 142,
@@ -5597,7 +7148,18 @@
       "aspect_ratio": 1.987,
       "size_kb": 446.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 1,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 5,
+      "taste_tier": "C",
+      "plain_analogy": "纯模块堆叠：找示例、三角色分析、辩论吵架再自我反思",
+      "motivation_note": "全无独立问题洞察，仅复述跨模态歧义与单轮脆弱等套话，便将检索、多专家、辩论与反思四大热门积木直接拼上立场检测。",
+      "logic_note": "四阶段松散串联、多次调用模型各说各话再辩论反思，既无收敛保证也难防错误放大，剥离术语后看不出必然有效的机制。",
+      "aesthetics_note": "Fig.1 下排竟按 Stage 2→3→4 反向蛇形排布，塞满密密麻麻长段文字与混杂游行照片、卡通小人，视觉负担极重。",
+      "taste_summary": "典型四大流行提示词积木生硬堆叠，蛇形文字墙架构图更应引以为戒。"
     },
     {
       "rank": 143,
@@ -5637,7 +7199,18 @@
       "aspect_ratio": 1.614,
       "size_kb": 335.6,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "综述分类",
+      "score_motivation": 4,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "搜给人看重查全，喂模型看怕分心，全链路改以去噪为核心",
+      "motivation_note": "跳出以人类浏览为中心的传统IR范式，鲜明提出消费主体转为注意力受限的LLM后，去噪与证据密度成为全链路首要瓶颈。",
+      "logic_note": "由LLM注意力受限推出去噪优先很直观，但分类将记忆演进与通用编排全塞进去噪伞下，概念边界明显过宽。",
+      "aesthetics_note": "仅用黑白纯文字树状列表堆砌大量文献编号，毫无视觉层次与去噪直觉图示，且图注称含§3.1索引层但图中实际缺失。",
+      "taste_summary": "立场鲜明的IR转型观点文，可惜分类边界泛化且主图退化为黑白文献表。"
     },
     {
       "rank": 144,
@@ -5675,7 +7248,18 @@
       "aspect_ratio": 3.558,
       "size_kb": 160.9,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "别硬把整本书微缩塞盒，带着考题只挑答题干货浓缩成几枚暗号",
+      "motivation_note": "直击RAG软压缩打不过无压缩的症结，证伪无关查询的全量自编码压缩范式，重新将编码器定位为查询条件信息选择器。",
+      "logic_note": "带着问题挑重点再压缩成少量特殊向量，避开信息稀释因果顺滑，但放弃了离线预压缩缓存且依赖海量合成数据课程训练。",
+      "aesthetics_note": "左管线右选择器放大结构尚清晰，但左侧多层绿色虚线提示框重叠拥挤、标注偏小、配色杂乱，还夹带多余会议页眉。",
+      "taste_summary": "对软压缩症结诊断犀利、选择器视角自然，但在线重算与训练代价偏重。"
     },
     {
       "rank": 145,
@@ -5715,7 +7299,18 @@
       "aspect_ratio": 2.064,
       "size_kb": 341.7,
       "featured_group": "方向2 · 轨迹成本与效用",
-      "akr_takeaway": "以有限无环图上的贝尔曼期望轨迹成本决策“提交答案 vs 升级调用”，带有限样本保证；可直接迁移到 {STOP, RAG, SQL, GRAPH} 决策。"
+      "akr_takeaway": "以有限无环图上的贝尔曼期望轨迹成本决策“提交答案 vs 升级调用”，带有限样本保证；可直接迁移到 {STOP, RAG, SQL, GRAPH} 决策。",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "每步兼算交卷风险与续查收益，并严拆独立数据集验收发证。",
+      "motivation_note": "戳破级联路由“只看当前风险盲目升档”与“控成本缺部署保证、控风险不管花销”的双重割裂，切口深刻且具实战价值。",
+      "logic_note": "迁移逆向动态规划算续期价值与严格分集统计认证机制，从“值不值继续查”到有限样本发证因果严密、推演顺畅。",
+      "aesthetics_note": "以四色独立数据切分串联a至d四阶段，防泄漏与认证闭环严谨明确，但框内嵌套密集数学符号，需细读方能消化。",
+      "taste_summary": "硬核严谨的理论系统佳作：打通续查效用规划与有限样本认证，仅配图公式偏密。"
     },
     {
       "rank": 146,
@@ -5756,7 +7351,18 @@
       "aspect_ratio": 1.155,
       "size_kb": 119.4,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "基准评测",
+      "score_motivation": 3,
+      "score_logic": 2,
+      "score_aesthetics": 1,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "多人标注测分歧配多代理改提示词，方法偏通用提示工程拼装。",
+      "motivation_note": "指出真实标注含长指南与合理人类分歧，建五人标注评测集具实用意义，但该议题及多代理改提示词整体仍属常规补齐。",
+      "logic_note": "基准构造直白，但配套ANT-OR仅靠多代理正负反馈改写提示词，缺乏为何能拟合复杂人类分歧分布的清晰因果必然。",
+      "aesthetics_note": "图1沦为空洞PPT剪贴画：五个彩色小人加四个机器人绕原子图标转圈，完全看不出对比规则提炼与多智能体协同机制。",
+      "taste_summary": "多人分歧标注基准有一定价值，但配套多代理方法空泛且主图毫无干货。"
     },
     {
       "rank": 147,
@@ -5792,7 +7398,18 @@
       "aspect_ratio": 2.102,
       "size_kb": 102.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 5,
+      "score_aesthetics": 5,
+      "taste_total": 14,
+      "taste_tier": "S",
+      "plain_analogy": "有对有错自学，全错师在草稿示范，全对跳过，锚定防忘。",
+      "motivation_note": "直击扩散语言模型双向去噪致策略似然不可靠的底层瓶颈，抛弃概率比思路，统一结果路由强化学习与画布蒸馏。",
+      "logic_note": "按组验证结果精准分流：混合组自强、全败组借教师补盲、冗余组跳过并锚定梯度比防偏，每支互为闭环无赘肉。",
+      "aesthetics_note": "图1极简克制堪称典范，仅六框清晰呈现全流程无似然三路分流与金色锚定汇合，零装饰冗余，看图即懂全文。",
+      "taste_summary": "直击底层数学痛点的极简优雅范式，全流程无似然分流与绘图皆顶级。"
     },
     {
       "rank": 148,
@@ -5837,7 +7454,18 @@
       "aspect_ratio": 1.469,
       "size_kb": 442.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 1,
+      "taste_total": 5,
+      "taste_tier": "C",
+      "plain_analogy": "纯工程重度堆料：本是检索后标重点，硬叠图传播与反思RL",
+      "motivation_note": "针对长对话碎片化与长文噪音老痛点，但在既有管线上层层叠加多粒度图路由与RL打补丁，缺乏独立破局洞察。",
+      "logic_note": "简单“先搜后挑句”被膨胀成六粒度熵路由、PPR、重排与生造SHPO强化学习，弱耦合组件堆砌缺乏必然因果。",
+      "aesthetics_note": "全图强塞推理四阶与训练两阶共十余子框及海量微型文字图标，视觉严重过载，删去大半花哨组件主干依然成立。",
+      "taste_summary": "典型“大水漫灌式”过度工程反例：用极端繁复的图传播与RL堆砌简单思路。"
     },
     {
       "rank": 149,
@@ -5876,7 +7504,18 @@
       "aspect_ratio": 3.164,
       "size_kb": 244.2,
       "featured_group": "方向3 · 跨面协同与仲裁",
-      "akr_takeaway": "规划-探索-反思循环 + 图与文本双向协同（而非并行各查各的），启发 AKR 做“先查约束面→抽条件/实体键→注入下一面查询”。"
+      "akr_takeaway": "规划-探索-反思循环 + 图与文本双向协同（而非并行各查各的），启发 AKR 做“先查约束面→抽条件/实体键→注入下一面查询”。",
+      "paper_type": "方法创新",
+      "score_motivation": 2,
+      "score_logic": 3,
+      "score_aesthetics": 1,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "拟计划同步查图谱和文本，不够就记笔记换词再查下一轮。",
+      "motivation_note": "仍困在图文多跳检索既有内卷框架，高举“图上认知循环”旗号包装已成通识的规划-探索-反思流程，缺破局洞察。",
+      "logic_note": "文本抽实体反哺图检索并循环反思在流程上自然成立，但剥离宏大认知术语后实为常规多轮提示与笔记本拼装，无惊喜感。",
+      "aesthetics_note": "Fig.2 沦为密不透风的英文案例文字墙，三轮检索日志淹没所有框线，几乎零留白且看不出图文双向因果流，传递失效。",
+      "taste_summary": "宏大命名包装常规提示循环，主图堆满案例文字墙成信息传递灾难，应避坑。"
     },
     {
       "rank": 150,
@@ -5914,7 +7553,18 @@
       "aspect_ratio": 1.168,
       "size_kb": 194.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 5,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "几十条线索不逐一发散瞎查，而是同时撒网寻共同交汇点。",
+      "motivation_note": "打破KG-RAG默认单查询仅含少量实体、必须逐点发散探索的隐含假设，提出超实体查询并完成发散向收敛的范式反转。",
+      "logic_note": "多基因单独无决定性而共现定细胞，用全局多源遍历找拓扑收敛点压缩协同信号且检索期零LLM调用，因果极其自然。",
+      "aesthetics_note": "Fig.1上定义少实体vs超实体任务，下直比发散探索与收敛聚合，因果对比一眼看穿；唯中部通用头像图标略显突兀。",
+      "taste_summary": "惊艳的“发散转收敛”范式反转，极省LLM调用，抽象洞察具跨领域迁移价值。"
     },
     {
       "rank": 151,
@@ -5953,7 +7603,18 @@
       "aspect_ratio": 1.581,
       "size_kb": 425.4,
       "featured_group": "方向3 · 跨面协同与仲裁",
-      "akr_takeaway": "专门研究文本与知识图谱等外部异构知识源之间发生冲突时的忠实推理问题，对应 AKR 跨面证据口径不一致的仲裁需求。"
+      "akr_takeaway": "专门研究文本与知识图谱等外部异构知识源之间发生冲突时的忠实推理问题，对应 AKR 跨面证据口径不一致的仲裁需求。",
+      "paper_type": "基准评测",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "把文本或图谱一方改错造冲突题，让模型两步解释答题",
+      "motivation_note": "从参数-外部冲突拓展到文本与图谱跨源外部冲突切题务实，但构造方式与两步解释提示仍属既有冲突基准的增量延伸。",
+      "logic_note": "探测模态偏好逻辑成立，但人工造假且无来源时间戳时模型难凭外部线索辨真伪，易退化为参数记忆，XoT亦偏常规。",
+      "aesthetics_note": "Fig.2塞满冗长文本框，Roma样例重复四遍且图内惊现birthpalce、Negatvie等五处拼写错，视觉粗糙。",
+      "taste_summary": "跨源知识冲突方向切题，但合成无溯源冲突略显理想化且主图冗长多拼写错。"
     },
     {
       "rank": 152,
@@ -5992,7 +7653,18 @@
       "aspect_ratio": 1.14,
       "size_kb": 135.1,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 2,
+      "taste_total": 8,
+      "taste_tier": "C",
+      "plain_analogy": "把多跳难题拆成原子小题各自精排证据，防漏线索防引错图",
+      "motivation_note": "指出多跳引用在粗召回噪音与精排漏证据间的两难并发现微调拆题泛化更佳，但查询分解本身属高度常规套路。",
+      "logic_note": "拆子题分路精排去噪思路直白，但单步并行拆解如何稳定显化隐式桥接实体仍依赖额外提示或奖励，原创深度一般。",
+      "aesthetics_note": "Fig.1 三行对比虽易看懂，但排版失控——右侧文字直接溢出虚线框外，夹杂简陋表情图标、拼写错词且黑盒化拆解。",
+      "taste_summary": "中规中矩的分解重排改进，微调拆题泛化发现可取，但主图制作粗糙。"
     },
     {
       "rank": 153,
@@ -6033,7 +7705,18 @@
       "aspect_ratio": 2.332,
       "size_kb": 95.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 5,
+      "score_logic": 5,
+      "score_aesthetics": 4,
+      "taste_total": 14,
+      "taste_tier": "S",
+      "plain_analogy": "只按终局对错发奖，让模型在查网试错中自学会边想边搜。",
+      "motivation_note": "彻底打破多跳RAG靠繁琐提示词与多智能体编排的旧范式，直接用结果导向RL让单模型自主内化搜索与推理协同。",
+      "logic_note": "仅凭“多轮搜网采样+检索token梯度掩码+终局结果奖”极简闭环即奏效，零多余模块，直击试错学习本质。",
+      "aesthetics_note": "Fig.1分列PPO与GRPO搜网流程，排版极清爽克制，唯沿用标准RL框图、未直观画出检索token掩码。",
+      "taste_summary": "用极简RL闭环一举掀翻复杂多智能体RAG范式，唯主图略省去掩码与多轮细节。"
     },
     {
       "rank": 154,
@@ -6071,7 +7754,18 @@
       "aspect_ratio": 0.684,
       "size_kb": 158.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 5,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "写作时只对心里没底且后文紧盯的实词停笔查证，按注意词搜",
+      "motivation_note": "跳出动态 RAG 仅靠静态阈值与末尾句构词的局限，尖锐指出模型实时信息需求应由跨上下文注意力与不确定性共同界定。",
+      "logic_note": "将生成熵、后文最大注意力与实词掩码相乘触发检索，并直接抽取高注意词拼查询，无需额外训练即可实时纠错，顺滑可信。",
+      "aesthetics_note": "Fig.1 用单个爱因斯坦纠错实例配 RIND 实测算式与高亮注意词，双分支闭环严丝合缝、零冗余装饰，看图即懂全文。",
+      "taste_summary": "免训练白盒动态检索经典：注意力定义信息需求直观，单实例闭环图封神。"
     },
     {
       "rank": 155,
@@ -6111,7 +7805,18 @@
       "aspect_ratio": 2.617,
       "size_kb": 84.7,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 5,
+      "score_aesthetics": 4,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "开卷考试备考法：平时把真资料混在干扰项里练引用作答",
+      "motivation_note": "打破领域适配“微调死记vs零样本RAG”二元对立及只用金标准训练的惯性，直指训测分布错配，奠定开卷微调经典范式。",
+      "logic_note": "精准迁移“备考开卷考”直觉，训时混入干扰文档并练原句引用与推理，剥去术语即令人感叹简单却必然有效。",
+      "aesthetics_note": "左栏对比混负样本与仅金标训练，右栏映照Top-k测试，红叉绿勾问号两秒看懂，唯未画出引用与思维链环节。",
+      "taste_summary": "经典范式之作：用极朴素的开卷考逻辑打通领域微调与抗噪RAG。"
     },
     {
       "rank": 156,
@@ -6149,7 +7854,18 @@
       "aspect_ratio": 2.245,
       "size_kb": 45.4,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 5,
+      "score_aesthetics": 4,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "看哪句话让答题把握暴涨，专挑高贡献句训小助手考前划重点",
+      "motivation_note": "打破检索相关性等同于生成有用性的隐含假设，用生成器自身输出概率增益反推上下文真价值，切口精准且前瞻。",
+      "logic_note": "以条件互信息似然比p_ctx/p直接定量每句对答对的真实贡献，再蒸馏训练测试期过滤器，数学纯粹、直觉无懈可击。",
+      "aesthetics_note": "以放大镜展开似然比计算，极简克制零冗余、三秒看懂CXMI原理，惜仅绘单步打分且右上留有截断线、缺完整闭环。",
+      "taste_summary": "用生成概率增益定义上下文价值的优雅经典，逻辑极简、美中不足图略残。"
     },
     {
       "rank": 157,
@@ -6188,7 +7904,18 @@
       "aspect_ratio": 1.872,
       "size_kb": 216.7,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "综述分类",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "按知识深度分四阶：找事实、串线索、照规程、看例题悟规律。",
+      "motivation_note": "跳出按“检索—生成组件”机械罗列论文的综述惯性，改从任务所需外部知识的显隐深度切入，直指一刀切用RAG误区。",
+      "logic_note": "显性事实、隐性事实、显性规程到隐蔽规律的四级递进贴合认知梯度，剥去术语即四类查资料方式，直观且具选型指导力。",
+      "aesthetics_note": "一道蓝色上扬斜坡串联四级查询，配微型图示与四句精准提问，留白舒展叙事极佳，仅第三级流程图缩略字过小模糊。",
+      "taste_summary": "视角清透的高品味综述：以四层知识深度重划RAG边界，阶梯分类图极富洞察力。"
     },
     {
       "rank": 158,
@@ -6227,7 +7954,18 @@
       "aspect_ratio": 1.818,
       "size_kb": 155.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 5,
+      "score_logic": 5,
+      "score_aesthetics": 5,
+      "taste_total": 15,
+      "taste_tier": "S",
+      "plain_analogy": "把文档分组隔离各答再投票聚合，毒文档最多污染自己那组。",
+      "motivation_note": "直接推翻RAG“把全部检索文档拼进同一上下文”的默认前提，指出其单点劫持隐患，首创可证明鲁棒防投毒范式。",
+      "logic_note": "完美迁移独立分审与容错投票的经典机制：先物理隔离再安全聚合，因果严密到能给出自适应攻击下的形式化下界证明。",
+      "aesthetics_note": "图1教科书级对照：上方红标毒文档p3直接劫持输出富士山，下方分组隔离加锁安全聚合稳答珠峰，零赘余一眼看穿。",
+      "taste_summary": "顶会品味标杆：以极简“隔离再聚合”打破拼接默认，兼具直觉与可证性。"
     },
     {
       "rank": 159,
@@ -6265,7 +8003,18 @@
       "aspect_ratio": 1.262,
       "size_kb": 185.3,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "综述分类",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 1,
+      "taste_total": 5,
+      "taste_tier": "C",
+      "plain_analogy": "偏概念清单拼盘，将热门代理模式与开源框架罗列汇总。",
+      "motivation_note": "抢占Agentic RAG风口词的常规盘点综述，主要是汇编既有代理模式与商业框架，未提出重构认知的新框架。",
+      "logic_note": "分类维度重叠错位，多栏重复罗列工具与规划，更把抽象范式与具体模型名混排，缺乏正交逻辑。",
+      "aesthetics_note": "图1全无箭头仅是孤立词条盒拼贴，竟含Adaptibility与Mutli-Agents错拼，信息传递失效。",
+      "taste_summary": "抢风口的概念词条大拼盘，分类自相重叠且主图零因果还带错别字。"
     },
     {
       "rank": 160,
@@ -6303,7 +8052,18 @@
       "aspect_ratio": 2.382,
       "size_kb": 119.1,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "像秘书记客户档案：聊完摘新事，比对旧记录再做增删改",
+      "motivation_note": "直击生产环境长对话窗口受限与高延迟痛点，但以“摘取-落库-检索”破题属工程实用化，未打破既有记忆框架假设。",
+      "logic_note": "将对话记忆自然抽象为“事实抽取+检索旧记+Tool Call执行增删改留”，复用成熟CRUD机制，朴素直观可靠。",
+      "aesthetics_note": "以中央数据库串起左抽取、右更新闭环，四色增删改操作标签一目了然、克制清爽，仅未体现摘要所述的图记忆变体。",
+      "taste_summary": "极佳的工业工程品味：机制克制清晰、易于落地，但学术范式创新度中等。"
     },
     {
       "rank": 161,
@@ -6346,7 +8106,18 @@
       "aspect_ratio": 1.586,
       "size_kb": 94.5,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 5,
+      "score_logic": 5,
+      "score_aesthetics": 5,
+      "taste_total": 15,
+      "taste_tier": "S",
+      "plain_analogy": "先按实体关系分卷编提要，提问时各卷汇报再由总编汇总。",
+      "motivation_note": "彻底打破“全库问答皆靠 Top-K 局部检索”的默认前提，精准界定面向百万级语料的全局查询聚焦摘要新问题。",
+      "logic_note": "离线建图聚类写社区摘要、在线分治作答再总汇，完美迁移人类文献编目与 Map-Reduce 分治机制，简明必然。",
+      "aesthetics_note": "Fig.1 仅用 8 个极简方块与 7 根箭头勾勒 U 形流，紫绿严分离线与在线阶段，零装饰噪音、删任一块因果即断。",
+      "taste_summary": "破局问题定义、极简分治机制与教科书级 U 形架构图三位一体的满分标杆。"
     },
     {
       "rank": 162,
@@ -6386,7 +8157,18 @@
       "aspect_ratio": 2.47,
       "size_kb": 105.7,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 5,
+      "score_logic": 5,
+      "score_aesthetics": 4,
+      "taste_total": 14,
+      "taste_tier": "S",
+      "plain_analogy": "把有限上下文当电脑内存，外接库当硬盘让模型自主换页。",
+      "motivation_note": "跳出硬卷拉长注意力窗口的模型架构内卷，重构前提将LLM视为操作系统内核，以虚拟上下文突破物理窗口限制。",
+      "logic_note": "直接迁移操作系统经数十年验证的分层虚拟内存与中断控制流机制，由函数调用自主读写外存，外行都能一语道破。",
+      "aesthetics_note": "Fig.3上下分展主存与外存控制器，色块权限清晰零噪音；唯Output Buffer缺回连执行器的闭环与心跳标注。",
+      "taste_summary": "跨学科迁移教科书：用OS虚拟内存破局上下文局限，动机与直觉皆为顶级。"
     },
     {
       "rank": 163,
@@ -6429,7 +8211,18 @@
       "aspect_ratio": 1.629,
       "size_kb": 209.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "综述分类",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 5,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "把RAG演进归为固定流水线、加前后补丁、自由拼乐高三代",
+      "motivation_note": "在早期RAG技巧爆发混乱之际，跳出零散罗列，提炼出朴素、进阶、模块化三代范式框架，奠定了全领域通用语汇。",
+      "logic_note": "由线性串联到前后补丁再到可插拔乐高模块的演进脉络清晰自然，并用DSP、ITER-RETGEN等实例印证分类自洽。",
+      "aesthetics_note": "Fig.3堪称教科书级分类图：三栏同构方便秒速对照，蓝橙配色克制、留白充裕，右下模式拼块彻底闭合抽象与实例。",
+      "taste_summary": "综述分类与视觉叙事双典范，三代范式图以极简克制定义了一整个领域的认知。"
     },
     {
       "rank": 164,
@@ -6480,7 +8273,18 @@
       "aspect_ratio": 1.736,
       "size_kb": 475.7,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 4,
+      "score_aesthetics": 2,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "建跨团队错题排雷本，开干前查流程、出错查修法、冲突拒用",
+      "motivation_note": "击中不同智能体框架经验孤岛与负迁移干扰的实用痛点，但在既有外部经验库与轨迹复用范式上做跨框架工程扩展。",
+      "logic_note": "分离规划期流程检索与反馈期故障修复，并加分歧门控防经验干扰，剥离术语后即成熟团队排雷手册，直观可信。",
+      "aesthetics_note": "Fig.1 堆满墨镜哭脸表情包、工具标志与密集原始坐标，且仅展示单案纠错并含拼错词，完全缺失检索与门控架构。",
+      "taste_summary": "跨框架经验复用与分歧门控思路实用，但主图过于花哨且未能画清架构。"
     },
     {
       "rank": 165,
@@ -6531,7 +8335,18 @@
       "aspect_ratio": 2.855,
       "size_kb": 191.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 12,
+      "taste_tier": "A",
+      "plain_analogy": "极简轻装上阵，缺工具就现查开源写脚本跑通再入箱复用。",
+      "motivation_note": "反击通用智能体动辄预定义海量工具与复杂工作流的臃肿趋势，主张极简预定义加运行时自造MCP工具演化。",
+      "logic_note": "模拟工程师遇缺先查开源、沙盒写测脚本再封装复用的真实闭环，因果自然可信，唯实际稳定性依赖代码执行环境。",
+      "aesthetics_note": "Fig.3以单一CodeReAct环串起管理、搜索、MCP生成与入箱自演化闭环，因果紧扣零冗余，仅云朵图标略花哨。",
+      "taste_summary": "以少胜多的自演化工具箱设计切中智能体臃肿痛点，逻辑与主图闭环俱佳。"
     },
     {
       "rank": 166,
@@ -6570,7 +8385,18 @@
       "aspect_ratio": 2.119,
       "size_kb": 245.3,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 10,
+      "taste_tier": "B",
+      "plain_analogy": "大模型只做摘要树管全局，轻量工具抽实体加双向索引提速",
+      "motivation_note": "针对 GraphRAG 靠大模型抽图过慢过贵的公认瓶颈，在既有图加摘要树框架内追求效率与效果折中，未打破检索范式。",
+      "logic_note": "把粗粒度摘要留给大模型，细粒度实体构图换轻量 SpaCy 并配双向倒排映射原文块，省算力十倍的因果直观可信。",
+      "aesthetics_note": "Fig.1 三栏配色清爽，但仅涵盖建索引未画自适应检索，且右栏用两大块篇幅重复画普通双向连线表，信息密度偏低。",
+      "taste_summary": "以轻量 NLP 替换重型 LLM 抽图思路朴素管用，但偏工程减负而非范式创新。"
     },
     {
       "rank": 167,
@@ -6610,7 +8436,18 @@
       "aspect_ratio": 2.317,
       "size_kb": 211.5,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 3,
+      "score_aesthetics": 3,
+      "taste_total": 9,
+      "taste_tier": "B",
+      "plain_analogy": "聊完记下心得归档，下次直接翻笔记省去重读对话再推理",
+      "motivation_note": "指出长对话反复检索原文重推理易致结论前后矛盾，主张存储后思考归纳的心得记忆，属早期反思记忆浪潮中的扎实跟进。",
+      "logic_note": "答前回忆、答后记心得贴合人脑直觉，但靠LSH分桶与启发提示做增删合并较粗糙，且有自生回复回写隐患。",
+      "aesthetics_note": "左历史、中回忆后思考流、右双表更新配流浪地球实例较易懂，但大段提示模板直贴、图标平庸，且增删合并箭头只画了追加。",
+      "taste_summary": "早期“存思考而非存原话”的朴素尝试，思路直观但维护机制与图示偏粗糙。"
     },
     {
       "rank": 168,
@@ -6648,7 +8485,18 @@
       "aspect_ratio": 2.638,
       "size_kb": 123.3,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 10,
+      "taste_tier": "B",
+      "plain_analogy": "离线只留薄目录和无损原稿，遇题时按目录去原件现查现拼",
+      "motivation_note": "借JIT反思离线预压缩丢信息痛点，思路清醒，但目录加回翻原页已有先声，带明显追Deep Research热点色彩。",
+      "logic_note": "离线留轻量目录与无损页库，在线按需规划检索反思，因果顺畅直观，但牺牲了在线延迟与推理成本。",
+      "aesthetics_note": "左右虚线分区与极简黑灰节点本很清爽，但说明框压断边界线，且惊现desecrating(亵渎)拼写乌龙与图注病句。",
+      "taste_summary": "JIT式检索记忆思路顺畅，但原创度不及先驱且主图出现离谱英文错词。"
     },
     {
       "rank": 169,
@@ -6685,7 +8533,18 @@
       "aspect_ratio": 1.209,
       "size_kb": 113.0,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 5,
+      "taste_total": 13,
+      "taste_tier": "A",
+      "plain_analogy": "先给厚书编多级目录树，答题时逐层翻找，走错还能退回重选。",
+      "motivation_note": "在早期即跳出扩位置编码与向量检索的默认范式，将长文本理解转化为树状摘要上的LLM交互式导航，颇具开创视野。",
+      "logic_note": "直接迁移查多级书目与走错回溯的树形检索直觉，分层摘要导航加回退动作因果自然透明，顺带提供可解释阅读轨迹。",
+      "aesthetics_note": "上下两区极简呈现建树与寻路，冷暖色区隔树构与命中路径、非路径节点自动淡化，零冗余图标，仅回退虚线可补标注。",
+      "taste_summary": "先驱级树形交互阅读设计，思路直觉明快，极简两阶段架构图堪称典范。"
     },
     {
       "rank": 170,
@@ -6725,7 +8584,18 @@
       "aspect_ratio": 1.829,
       "size_kb": 130.8,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 4,
+      "score_logic": 4,
+      "score_aesthetics": 3,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "别在静态题库练兵，放进真互联网强化学习并配助手摘网页。",
+      "motivation_note": "打破既有搜索RL困于静态闭源语料沙盒的默认假设，直面真实开放网页的噪音与动态交互并验证端到端训练的必要性。",
+      "logic_note": "真实环境端到端试错配合独立浏览助手压缩长网页、仅对模型决策词算损失，剥掉工程外衣后因果顺滑直接、可信度高。",
+      "aesthetics_note": "图3右侧浏览循环与底部绿白token损失掩码条十分清楚，但左侧大面积平铺256题并发采样框略偏常规系统工程图。",
+      "taste_summary": "打破静态沙盒假设的真实网页RL先行之作，思路直接有力但图面略偏系统。"
     },
     {
       "rank": 171,
@@ -6766,7 +8636,18 @@
       "aspect_ratio": 2.909,
       "size_kb": 145.2,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "综述分类",
+      "score_motivation": 3,
+      "score_logic": 4,
+      "score_aesthetics": 4,
+      "taste_total": 11,
+      "taste_tier": "B",
+      "plain_analogy": "把图谱RAG梳成建图、分级查图、转格式再生成三阶段。",
+      "motivation_note": "在GraphRAG兴起初期及时提出三阶段统一形式化框架，点明图结构需转译方能喂给生成器的关键差异，定位扎实。",
+      "logic_note": "按数据源、检索增强、图元粒度递进、六类格式接口与前中后生成介入层层正交展开，知识地图清晰严密。",
+      "aesthetics_note": "图2左到右流水线明快，用直观图元点线与格式小图标精准传达三阶段骨架，冗余极少，查阅效率极高。",
+      "taste_summary": "结构正交、图元清晰的教科书式早期综述，主图极具分类导航价值。"
     },
     {
       "rank": 172,
@@ -6803,7 +8684,18 @@
       "aspect_ratio": 2.143,
       "size_kb": 41.6,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 3,
+      "score_logic": 2,
+      "score_aesthetics": 1,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "给模型外挂三元组记事本，收到陈述就写入、遇提问就翻查",
+      "motivation_note": "2023年早期即提出为LLM外挂通用读写记忆，切入点朴素合理，但仍属参数外置记忆的常规设想且仅靠定性展示。",
+      "logic_note": "借Davidsonian语义学包装常规三元组读写库，面对复杂语境与记忆更新冲突缺乏可靠保障，机制论证偏单薄。",
+      "aesthetics_note": "全图仅摆出Controller、配羊驼的LLM与Memory三大黑盒，核心的三元组抽取读写与时序机制全无呈现，过于空洞。",
+      "taste_summary": "早期概念探索但包装大于实质，图面沦为三盒黑箱，缺乏严谨机制与实证支撑。"
     },
     {
       "rank": 173,
@@ -6849,7 +8741,18 @@
       "aspect_ratio": 1.864,
       "size_kb": 101.6,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "方法创新",
+      "score_motivation": 1,
+      "score_logic": 2,
+      "score_aesthetics": 4,
+      "taste_total": 7,
+      "taste_tier": "C",
+      "plain_analogy": "纯工程库封装：统一单代理四件套，再由经理打包派子任务。",
+      "motivation_note": "动机仅停留在“现有智能体开源库太繁重、需要轻量替代品”，属于纯粹工程工具开发与既有概念复述，无科学问题洞察。",
+      "logic_note": "虽把单代理循环与经理派单抽象讲得通俗，但仅是对既有通用范式的软件接口复用，缺乏解决推理难题的新机制因果。",
+      "aesthetics_note": "Fig.1 左右两幅对象调用图极其干净，四模块闭环与任务包收发接口一眼看清、零冗余噪音，但所绘机制本身较基础。",
+      "taste_summary": "架构图绘制清爽克制，但全文本质是轻量工程库说明，缺乏科研方法创新。"
     },
     {
       "rank": 174,
@@ -6889,8 +8792,57 @@
       "aspect_ratio": 1.893,
       "size_kb": 82.0,
       "featured_group": "",
-      "akr_takeaway": ""
+      "akr_takeaway": "",
+      "paper_type": "基准评测",
+      "score_motivation": 2,
+      "score_logic": 2,
+      "score_aesthetics": 2,
+      "taste_total": 6,
+      "taste_tier": "C",
+      "plain_analogy": "偏GPT套娃造数：先编人设场景写死问句，再润色去生硬。",
+      "motivation_note": "以“终身个性化”宏大口号切入，但仍是老生常谈的宽泛愿景，摘要空泛修饰词多、未提出锐利的失效诊断或底层破局。",
+      "logic_note": "剥离终身演化包装后，本质是四连LLM提示词捏造静态人设问答再润色过滤，与真实长期动态个性化存在明显脱节。",
+      "aesthetics_note": "Fig.1虽借Bob例子讲清五步流程，但充斥大量花哨卡通小人与重复GPT图标，且暴露各步高度同质化调API的平庸感。",
+      "taste_summary": "避坑样例：宏大叙事大于实质创新，主图暴露为卡通堆砌的GPT连环造数流。"
     }
   ],
-  "featured_count": 18
+  "featured_count": 18,
+  "taste_evaluated_at": "2026-12-08 12:55",
+  "taste_rubric": {
+    "scale": "每维 1–5 整数分，总分 3–15 分（S: 14–15 / A: 12–13 / B: 9–11 / C: ≤8）",
+    "dimensions": [
+      {
+        "key": "score_motivation",
+        "name": "动机检视（破框洞察）",
+        "question": "是在前人设定的框架里硬卷技巧，还是发现了某个“理所当然却其实不合理”的默认假设？"
+      },
+      {
+        "key": "score_logic",
+        "name": "逻辑检视（直觉迁移）",
+        "question": "拿掉所有花哨术语，能不能用一句大白话或一个生活例子讲清“为什么这个方法一定该有效”？"
+      },
+      {
+        "key": "score_aesthetics",
+        "name": "审美检视（主图极简）",
+        "question": "把所有模块放进一张架构图里，去掉任何一个，整套因果链会不会立刻断掉？"
+      }
+    ]
+  },
+  "taste_stats": {
+    "mean_total": 9.84,
+    "sd_total": 2.9,
+    "mean_motivation": 3.3,
+    "mean_logic": 3.39,
+    "mean_aesthetics": 3.16,
+    "tier_counts": {
+      "S": 21,
+      "A": 35,
+      "B": 56,
+      "C": 62
+    },
+    "batch_mean_range": [
+      9.33,
+      10.53
+    ]
+  }
 }

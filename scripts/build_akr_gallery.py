@@ -487,6 +487,196 @@ a {{ color: inherit; }}
   color: var(--amber);
   margin-bottom: 3px;
 }}
+
+/* 三维科研 Taste 量化评分样式 */
+.b-taste-S {{ background: linear-gradient(135deg, #059669 0%, #0d9488 100%); color: #ffffff; font-weight: 800; }}
+.b-taste-A {{ background: #4f46e5; color: #ffffff; font-weight: 750; }}
+.b-taste-B {{ background: var(--surface-2); color: var(--text-2); border: 1px solid var(--border-strong); }}
+.b-taste-C {{ background: var(--rose-soft); color: var(--rose); border: 1px solid rgba(190, 18, 60, 0.28); font-weight: 750; }}
+.b-taste-mla {{
+  background: var(--surface-2);
+  color: var(--text-2);
+  font-variant-numeric: tabular-nums;
+  font-size: 10.8px;
+  font-weight: 650;
+}}
+.card.is-tier-S {{
+  border-color: rgba(5, 150, 105, 0.42);
+  box-shadow: 0 2px 10px rgba(5, 150, 105, 0.08);
+}}
+.card.is-tier-S:hover {{ border-color: #059669; }}
+.card-taste-line {{
+  margin: 1px 0 0;
+  padding: 5px 8px;
+  border-radius: 7px;
+  background: var(--surface-2);
+  border-left: 3px solid var(--teal);
+  font-size: 11.6px;
+  line-height: 1.44;
+  color: var(--text-2);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}}
+.card-taste-line.is-warn {{
+  background: var(--rose-soft);
+  border-left-color: var(--rose);
+  color: var(--text);
+}}
+.facet-tag.taste {{
+  background: linear-gradient(135deg, #d1fae5 0%, #ccfbf1 100%);
+  color: #065f46;
+  border: 1px solid rgba(5, 150, 105, 0.25);
+}}
+[data-theme="dark"] .facet-tag.taste {{
+  background: rgba(16, 185, 129, 0.2);
+  color: #6ee7b7;
+}}
+.pill.active-emerald {{
+  background: linear-gradient(135deg, #059669 0%, #0d9488 100%);
+  border-color: #059669;
+  color: #ffffff;
+  font-weight: 650;
+}}
+.pill.active-emerald .cnt {{ opacity: 0.9; }}
+.pill.active-rose {{
+  background: #be123c;
+  border-color: #be123c;
+  color: #ffffff;
+  font-weight: 650;
+}}
+.pill.active-rose .cnt {{ opacity: 0.9; }}
+.stat-pill.taste-s-stat {{
+  background: linear-gradient(135deg, #d1fae5 0%, #ccfbf1 100%);
+  border: 1px solid rgba(5, 150, 105, 0.35);
+  color: #065f46;
+  cursor: pointer;
+}}
+[data-theme="dark"] .stat-pill.taste-s-stat {{
+  background: rgba(16, 185, 129, 0.18);
+  color: #6ee7b7;
+}}
+
+/* 灯箱三维 Taste 评估卡片（默认单行收起，零挤压摘要完整阅读） */
+.lb-taste-card {{
+  padding: 5px 10px;
+  border-radius: 9px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-left: 4px solid #0d9488;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  font-size: 12px;
+  line-height: 1.46;
+}}
+.lb-taste-card.is-open {{
+  padding: 8px 11px;
+  gap: 6px;
+}}
+.lb-taste-card.tier-S {{ border-left-color: #059669; background: rgba(16, 185, 129, 0.07); }}
+.lb-taste-card.tier-A {{ border-left-color: #4f46e5; background: rgba(79, 70, 229, 0.06); }}
+.lb-taste-card.tier-C {{ border-left-color: #be123c; background: rgba(190, 18, 60, 0.06); }}
+.lb-taste-head {{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+  cursor: pointer;
+  user-select: none;
+}}
+.lb-taste-title {{
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  font-weight: 800;
+  color: var(--text);
+  font-size: 12.2px;
+}}
+.lb-taste-body {{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 6px;
+  margin-top: 2px;
+  border-top: 1px dashed var(--border-strong);
+}}
+.lb-taste-body.collapsed {{ display: none; }}
+.lb-taste-bars {{
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}}
+.taste-bar-item {{
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 4px 7px;
+}}
+.taste-bar-top {{
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-2);
+  margin-bottom: 3px;
+}}
+.taste-bar-track {{
+  height: 5px;
+  border-radius: 999px;
+  background: var(--border);
+  overflow: hidden;
+}}
+.taste-bar-fill {{ height: 100%; border-radius: 999px; }}
+.tb-m {{ background: #4f46e5; }}
+.tb-l {{ background: #0d9488; }}
+.tb-a {{ background: #d97706; }}
+.lb-taste-analogy {{
+  color: var(--text);
+  font-size: 12.2px;
+}}
+.lb-taste-notes {{
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding-top: 4px;
+  border-top: 1px dashed var(--border-strong);
+  color: var(--text-2);
+  font-size: 11.8px;
+}}
+.lb-taste-notes.collapsed {{ display: none; }}
+.lb-taste-notes strong {{ color: var(--text); }}
+.btn-taste-toggle {{
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text-2);
+  border-radius: 999px;
+  padding: 2px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}}
+.btn-taste-toggle:hover {{ border-color: var(--accent); color: var(--accent); }}
+
+/* 量表弹窗 */
+.rubric-dialog {{
+  width: min(860px, 94vw);
+  max-height: 88vh;
+  overflow-y: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 20px 24px;
+  box-shadow: var(--shadow-lg);
+  color: var(--text);
+}}
+.rubric-dialog h3 {{ margin: 0 0 10px; font-size: 18px; }}
+.rubric-dialog table {{ width: 100%; border-collapse: collapse; font-size: 12.8px; margin: 10px 0 14px; }}
+.rubric-dialog th, .rubric-dialog td {{ border: 1px solid var(--border); padding: 7px 9px; text-align: left; vertical-align: top; }}
+.rubric-dialog th {{ background: var(--surface-2); font-weight: 700; }}
 .card-foot {{
   margin-top: 2px; padding-top: 7px; border-top: 1px dashed var(--border);
   display: flex; align-items: center; justify-content: space-between;
@@ -680,7 +870,9 @@ a {{ color: inherit; }}
       </div>
     </div>
     <div class="brand-actions">
+      <button class="btn-util" id="btn-taste-s" title="一键筛选 S 级（14–15分）科研品味典范论文">🏆 S级典范 (<span id="taste-s-btn">0</span>)</button>
       <button class="btn-util" id="btn-pick-all" title="一键筛选 18 篇 AKR 重点借鉴论文">⭐ 重点借鉴 (<span id="pick-count-btn">0</span>)</button>
+      <button class="btn-util" id="btn-rubric" title="查看三维科研 Taste 量化评分规则与全库统计">📐 评分量表</button>
       <button class="btn-util" id="btn-fav-only" title="仅查看已收藏的主架构图">☆ 仅看收藏 (<span id="fav-count-btn">0</span>)</button>
       <button class="btn-util" id="btn-export-md" title="导出当前筛选结果为 Markdown 灵感笔记">导出 Markdown</button>
       <button class="btn-util" id="btn-export-csv" title="导出当前筛选结果为 CSV 表格">导出 CSV</button>
@@ -703,6 +895,11 @@ a {{ color: inherit; }}
         <span class="sort-label">排序</span>
         <select class="sort-select" id="sort-select">
           <option value="rank">综合推荐（顶会+AKR 相关性）</option>
+          <option value="taste_desc">🏆 科研 Taste 总分降序 (15→3)</option>
+          <option value="taste_m">动机破框分降序 (M)</option>
+          <option value="taste_l">逻辑直觉分降序 (L)</option>
+          <option value="taste_a">架构审美分降序 (A)</option>
+          <option value="taste_asc">⚠️ 避坑警示优先 (低分→高分)</option>
           <option value="year">年份最新优先</option>
           <option value="cite">学术引用量降序</option>
           <option value="venue">按顶会分组</option>
@@ -713,6 +910,7 @@ a {{ color: inherit; }}
     </div>
 
     <div class="filter-rows">
+      <div class="filter-line" id="row-taste"></div>
       <div class="filter-line" id="row-pick"></div>
       <div class="filter-line" id="row-venue"></div>
       <div class="filter-line">
@@ -776,6 +974,7 @@ a {{ color: inherit; }}
       <p class="lb-authors" id="lb-authors"></p>
 
       <div class="lb-takeaway-box" id="lb-takeaway" style="display:none;"></div>
+      <div class="lb-taste-card" id="lb-taste" style="display:none;"></div>
 
       <section class="abstract-box">
         <div class="abstract-head">
@@ -802,6 +1001,59 @@ a {{ color: inherit; }}
   </div>
 </div>
 
+<div class="lightbox-backdrop" id="rubric-modal" role="dialog" aria-modal="true" aria-label="三维科研 Taste 量化评分量表">
+  <div class="rubric-dialog">
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+      <h3>📐 三维科研 Taste 量化评分量表（3 维 × 1–5 分 = 15 分）</h3>
+      <button class="lb-close" id="rubric-close" title="关闭">×</button>
+    </div>
+    <p style="margin:0 0 8px;font-size:13px;color:var(--text-2);">
+      全部 174 篇论文均结合<strong>中英文完整摘要、图注与 216-DPI 真实主架构图</strong>逐篇评审，采用 12 批轮转分层同分布抽样消除批次偏移（12 批均值收敛于 9.33–10.53，全库均值 9.84/15，SD=2.90）。
+    </p>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:15%;">检视维度</th>
+          <th style="width:27%;">核心拷问</th>
+          <th style="width:20%;">5 分（典范）</th>
+          <th style="width:19%;">3 分（顶会基准线）</th>
+          <th style="width:19%;">1–2 分（避坑警示）</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>动机检视 (M)</strong><br/>破框洞察</td>
+          <td>在既有框架内硬卷技巧，还是发现“理所当然却不合理”的默认假设？</td>
+          <td>质疑人为研究框架或盲区，提出全新问题定义/视角</td>
+          <td>针对公认已知痛点在旧框架内做扎实优化</td>
+          <td>跟风嫁接热门技术、打补丁或纯概念拼贴</td>
+        </tr>
+        <tr>
+          <td><strong>逻辑检视 (L)</strong><br/>直觉迁移</td>
+          <td>拿掉花哨术语，能否用大白话或朴素生活例子讲清为何必然有效？</td>
+          <td>迁移现实/跨学科已被反复验证的高置信机制，极自然</td>
+          <td>逻辑合理但依赖复杂训练技巧、启发式阈值或公式</td>
+          <td>术语包装重、生造多步规则、去名词后因果牵强</td>
+        </tr>
+        <tr>
+          <td><strong>审美检视 (A)</strong><br/>主图极简</td>
+          <td>把所有模块放进主图，去掉任一个因果链会不会立刻断掉？</td>
+          <td>构图极简克制、因果流向一眼看穿、零冗余模块</td>
+          <td>标准顶会流程/管线图，文字略密或含次要辅助框</td>
+          <td>堆满松散模块/文字墙/无关卡通，甚至图内错拼</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="margin:0;font-size:12.5px;color:var(--text-2);">
+      <strong>评级划分：</strong>
+      🏆 <strong>S 级典范（14–15 分）</strong> ·
+      ✨ <strong>A 级佳作（12–13 分）</strong> ·
+      📘 <strong>B 级扎实（9–11 分）</strong> ·
+      ⚠️ <strong>C 级警示（≤8 分）</strong>。可在主界面顶部直接按评级筛选或按总分 / 单维分数排序。
+    </p>
+  </div>
+</div>
+
 <div class="toast" id="toast"></div>
 
 <script>
@@ -812,6 +1064,12 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
   const DATA = window.__AKR_GALLERY_DATA__;
   const ALL = DATA.records || [];
 
+  const TASTE_TIERS = [
+    {{ v: "S", label: "🏆 S级典范 (14-15)", cls: "active-emerald" }},
+    {{ v: "A", label: "✨ A级佳作 (12-13)", cls: "active-purple" }},
+    {{ v: "B", label: "📘 B级扎实 (9-11)", cls: "active-ink" }},
+    {{ v: "C", label: "⚠️ C级警示 (≤8)", cls: "active-rose" }},
+  ];
   const PICK_GROUPS = ["方向1 · 缺口状态机", "方向2 · 轨迹成本与效用", "方向3 · 跨面协同与仲裁", "主图画法与标杆"];
   const VENUE_ORDER = ["ACL", "ICLR", "EMNLP", "NeurIPS", "ICML", "WWW", "SIGIR", "KDD", "NAACL", "COLM", "AAAI", "CIKM/WSDM/TACL", "arXiv 前沿"];
   const YEARS = ["2026", "2025", "2024", "2023", "toponly"];
@@ -819,6 +1077,7 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
   const PATTERNS = ["主架构与框架图", "路由与决策流", "协同取证管线", "系统综述与分类图", "动机与范式对比"];
 
   const state = {{
+    taste: "",
     pick: "",
     venue: "",
     year: "",
@@ -828,6 +1087,7 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
     sort: "rank",
     favOnly: false,
     absLang: "en",
+    tasteNotesOpen: false,
     favs: new Set(JSON.parse(localStorage.getItem("akr_topconf_favs_v1") || "[]")),
     filtered: [],
     renderedCount: 0,
@@ -879,6 +1139,7 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
 
   function readUrlState() {{
     const sp = new URLSearchParams(location.search);
+    state.taste = sp.get("t") || "";
     state.pick = sp.get("pick") || "";
     state.venue = sp.get("v") || "";
     state.year = sp.get("y") || "";
@@ -893,6 +1154,7 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
 
   function writeUrlState(hashId) {{
     const sp = new URLSearchParams();
+    if (state.taste) sp.set("t", state.taste);
     if (state.pick) sp.set("pick", state.pick);
     if (state.venue) sp.set("v", state.venue);
     if (state.year) sp.set("y", state.year);
@@ -911,33 +1173,46 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
     const recent25 = ALL.filter((x) => x.venue_year >= 2025).length;
     const highCite = ALL.filter((x) => x.citations >= 50).length;
     const pickCnt = ALL.filter((x) => Boolean(x.featured_group)).length;
+    const sCnt = ALL.filter((x) => x.taste_tier === "S").length;
+    const meanTaste = DATA.taste_stats ? DATA.taste_stats.mean_total : (ALL.reduce((acc, x) => acc + (x.taste_total || 0), 0) / Math.max(1, ALL.length)).toFixed(2);
     $("pick-count-btn").textContent = String(pickCnt);
+    $("taste-s-btn").textContent = String(sCnt);
     $("global-stats").innerHTML = `
       <span class="stat-pill">共 <strong>${{ALL.length}}</strong> 张 AKR 论文主架构图</span>
+      <span class="stat-pill taste-s-stat" id="stat-taste-s-pill" title="点击一键筛选 S 级科研品味典范">🏆 S级典范 <strong>${{sCnt}}</strong> 篇 · 均分 ${{meanTaste}}/15</span>
       <span class="stat-pill pick-stat" id="stat-pick-pill" title="点击一键查看全部重点借鉴论文">⭐ 重点借鉴 <strong>${{pickCnt}}</strong> 篇</span>
       <span class="stat-pill topc">🏛 已确认顶会 ${{topCnt}} 篇（${{Math.round(topCnt * 100 / Math.max(1, ALL.length))}}%）</span>
       <span class="stat-pill fresh">✨ 2025–2026 前沿 ${{recent25}} 篇</span>
       <span class="stat-pill cite">🔥 高引标杆（50+ 引用）${{highCite}} 篇</span>
       <span class="stat-pill fav" id="stat-fav-pill">♥ 已收藏 <span id="stat-fav-num">${{state.favs.size}}</span></span>
-      <span class="stat-note">216-DPI 论文 PDF 精准提取 · 0 工程概念图 · 100% 视觉质检</span>
+      <span class="stat-note">216-DPI 论文 PDF 精准提取 · 100% 图文三维 Taste 量化评分</span>
     `;
+    $("stat-taste-s-pill").onclick = () => {{ state.taste = state.taste === "S" ? "" : "S"; applyFilters(); }};
     $("stat-pick-pill").onclick = () => {{ state.pick = state.pick === "all" ? "" : "all"; applyFilters(); }};
     $("stat-fav-pill").onclick = () => {{ state.favOnly = !state.favOnly; applyFilters(); }};
     saveFavs();
   }}
 
   function renderFilters() {{
-    const vc = {{}}, dc = {{}}, pc = {{}}, pkc = {{}};
+    const vc = {{}}, dc = {{}}, pc = {{}}, pkc = {{}}, tc = {{}};
     let totalPick = 0;
     ALL.forEach((r) => {{
       vc[r.venue] = (vc[r.venue] || 0) + 1;
       dc[r.akr_dim] = (dc[r.akr_dim] || 0) + 1;
       pc[r.pattern] = (pc[r.pattern] || 0) + 1;
+      if (r.taste_tier) tc[r.taste_tier] = (tc[r.taste_tier] || 0) + 1;
       if (r.featured_group) {{
         pkc[r.featured_group] = (pkc[r.featured_group] || 0) + 1;
         totalPick += 1;
       }}
     }});
+
+    $("row-taste").innerHTML =
+      `<span class="facet-tag taste">★ 科研 Taste</span>` +
+      `<button class="pill ${{state.taste === "" ? "active-ink" : ""}}" data-k="taste" data-v="">全部</button>` +
+      TASTE_TIERS.filter((t) => tc[t.v]).map((t) =>
+        `<button class="pill ${{state.taste === t.v ? t.cls : ""}}" data-k="taste" data-v="${{t.v}}">${{t.label}} <span class="cnt">${{tc[t.v]}}</span></button>`
+      ).join("");
 
     $("row-pick").innerHTML =
       `<span class="facet-tag pick">★ 重点借鉴</span>` +
@@ -990,6 +1265,7 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
     const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
 
     let list = ALL.filter((r) => {{
+      if (state.taste && r.taste_tier !== state.taste) return false;
       if (state.pick) {{
         if (state.pick === "all") {{
           if (!r.featured_group) return false;
@@ -1016,9 +1292,16 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
       return true;
     }});
 
-    if (state.pick && state.sort === "rank") {{
-      list.sort((a, b) => PICK_GROUPS.indexOf(a.featured_group) - PICK_GROUPS.indexOf(b.featured_group) || a.rank - b.rank);
+    if (state.taste && state.sort === "rank") {{
+      list.sort((a, b) => (b.taste_total || 0) - (a.taste_total || 0) || (b.citations || 0) - (a.citations || 0) || a.rank - b.rank);
+    }} else if (state.pick && state.sort === "rank") {{
+      list.sort((a, b) => PICK_GROUPS.indexOf(a.featured_group) - PICK_GROUPS.indexOf(b.featured_group) || (b.taste_total || 0) - (a.taste_total || 0) || a.rank - b.rank);
     }} else if (state.sort === "rank") list.sort((a, b) => a.rank - b.rank);
+    else if (state.sort === "taste_desc") list.sort((a, b) => (b.taste_total || 0) - (a.taste_total || 0) || (b.score_motivation || 0) - (a.score_motivation || 0) || (b.citations || 0) - (a.citations || 0) || a.rank - b.rank);
+    else if (state.sort === "taste_m") list.sort((a, b) => (b.score_motivation || 0) - (a.score_motivation || 0) || (b.taste_total || 0) - (a.taste_total || 0) || a.rank - b.rank);
+    else if (state.sort === "taste_l") list.sort((a, b) => (b.score_logic || 0) - (a.score_logic || 0) || (b.taste_total || 0) - (a.taste_total || 0) || a.rank - b.rank);
+    else if (state.sort === "taste_a") list.sort((a, b) => (b.score_aesthetics || 0) - (a.score_aesthetics || 0) || (b.taste_total || 0) - (a.taste_total || 0) || a.rank - b.rank);
+    else if (state.sort === "taste_asc") list.sort((a, b) => (a.taste_total || 0) - (b.taste_total || 0) || (a.score_aesthetics || 0) - (b.score_aesthetics || 0) || a.rank - b.rank);
     else if (state.sort === "year") list.sort((a, b) => b.venue_year - a.venue_year || b.citations - a.citations || a.rank - b.rank);
     else if (state.sort === "cite") list.sort((a, b) => b.citations - a.citations || a.rank - b.rank);
     else if (state.sort === "venue") list.sort((a, b) => VENUE_ORDER.indexOf(a.venue) - VENUE_ORDER.indexOf(b.venue) || b.venue_year - a.venue_year);
@@ -1032,13 +1315,15 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
   }}
 
   function updateSummary() {{
-    const hasFilter = Boolean(state.pick || state.venue || state.year || state.dim || state.pattern || state.q.trim() || state.favOnly);
+    const hasFilter = Boolean(state.taste || state.pick || state.venue || state.year || state.dim || state.pattern || state.q.trim() || state.favOnly);
     searchClear.classList.toggle("show", Boolean(state.q.trim()));
     $("btn-reset-top").classList.toggle("show", hasFilter);
+    $("btn-taste-s").classList.toggle("active", state.taste === "S");
     $("btn-pick-all").classList.toggle("active", Boolean(state.pick));
     $("btn-fav-only").classList.toggle("active", state.favOnly);
 
     const parts = [];
+    if (state.taste) parts.push("Taste " + state.taste + "级");
     if (state.pick) parts.push(state.pick === "all" ? "⭐ 重点借鉴" : "⭐ " + state.pick);
     if (state.venue) parts.push(state.venue);
     if (state.year) parts.push(state.year === "toponly" ? "仅顶会" : state.year);
@@ -1087,15 +1372,23 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
     const art = document.createElement("article");
     const isAward = ["Oral", "Spotlight", "Best Paper"].includes(rec.venue_tier);
     const isFeatured = Boolean(rec.featured_group);
-    art.className = "card" + (isFeatured ? " is-featured" : "") + (isAward ? " is-award" : "");
+    const isTierS = rec.taste_tier === "S";
+    art.className = "card" + (isFeatured ? " is-featured" : "") + (isTierS ? " is-tier-S" : "") + (isAward ? " is-award" : "");
     art.tabIndex = 0;
     art.setAttribute("role", "button");
 
     const isFav = state.favs.has(rec.id);
     const tierTxt = rec.venue_tier ? " · " + rec.venue_tier : "";
+    const tasteChip = rec.taste_tier
+      ? `<span class="b-chip b-taste-${{esc(rec.taste_tier)}}" title="科研品味总分 ${{rec.taste_total}}/15（动机${{rec.score_motivation}}·逻辑${{rec.score_logic}}·审美${{rec.score_aesthetics}}）">${{esc(rec.taste_tier)}} · ${{rec.taste_total}}/15</span>` +
+        `<span class="b-chip b-taste-mla">动${{rec.score_motivation}}·逻${{rec.score_logic}}·审${{rec.score_aesthetics}}</span>`
+      : "";
     const pickChip = isFeatured ? `<span class="b-chip b-pick">⭐ ${{esc(rec.featured_group)}}</span>` : "";
     const citeHtml = rec.citations >= 5 ? `<span class="b-chip b-cite">引用 ${{rec.citations.toLocaleString()}}</span>` : "";
     const takeawayHtml = rec.akr_takeaway ? `<p class="card-takeaway"><strong>💡 AKR 借鉴：</strong>${{esc(rec.akr_takeaway)}}</p>` : "";
+    const tasteLineHtml = rec.taste_summary
+      ? `<p class="card-taste-line ${{rec.taste_tier === "C" ? "is-warn" : ""}}"><strong>${{rec.taste_tier === "C" ? "⚠️ 避坑" : "🎯 品味"}}：</strong>${{esc(rec.taste_summary)}}</p>`
+      : "";
 
     art.innerHTML = `
       <div class="img-slot" style="aspect-ratio: ${{rec.width}} / ${{rec.height}};">
@@ -1105,6 +1398,7 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
       </div>
       <div class="card-body">
         <div class="card-badges">
+          ${{tasteChip}}
           ${{pickChip}}
           <span class="b-chip b-dim">${{esc(rec.akr_dim)}}</span>
           <span class="b-chip b-pattern">${{esc(rec.pattern)}}</span>
@@ -1112,11 +1406,12 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
         </div>
         <h3 class="card-title-zh">${{esc(rec.title_zh || rec.title)}}</h3>
         <p class="card-title-en">${{esc(rec.title)}}</p>
+        ${{tasteLineHtml}}
         ${{takeawayHtml}}
         <p class="card-cap-preview">${{esc(rec.figure_caption_zh || rec.figure_caption)}}</p>
         <div class="card-foot">
           <span>Fig.${{rec.figure_num}} · arXiv:${{esc(rec.arxiv_id)}}</span>
-          <span class="card-foot-cta">大图与摘要 ↗</span>
+          <span class="card-foot-cta">大图与评语 ↗</span>
         </div>
       </div>
     `;
@@ -1266,6 +1561,57 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
       tkEl.innerHTML = "";
     }}
 
+    const tsEl = $("lb-taste");
+    if (rec.taste_tier) {{
+      const tierLabelMap = {{ S: "🏆 S级典范", A: "✨ A级佳作", B: "📘 B级扎实", C: "⚠️ C级警示" }};
+      state.tasteNotesOpen = false;
+      tsEl.className = "lb-taste-card tier-" + rec.taste_tier;
+      tsEl.style.display = "flex";
+      tsEl.innerHTML = `
+        <div class="lb-taste-head" id="lb-taste-head" title="点击展开或收起三维科研评价">
+          <span class="lb-taste-title">
+            <span class="b-chip b-taste-${{esc(rec.taste_tier)}}">${{tierLabelMap[rec.taste_tier] || rec.taste_tier}} · ${{rec.taste_total}}/15</span>
+            <span class="b-chip b-taste-mla">动${{rec.score_motivation}}·逻${{rec.score_logic}}·审${{rec.score_aesthetics}}</span>
+            <span class="b-chip b-pattern">${{esc(rec.paper_type || "")}}</span>
+          </span>
+          <button class="btn-taste-toggle" id="btn-taste-notes-toggle" type="button">展开三维评价 ▾</button>
+        </div>
+        <div class="lb-taste-body collapsed" id="lb-taste-body">
+          <div class="lb-taste-bars">
+            <div class="taste-bar-item">
+              <div class="taste-bar-top"><span>动机破框 M</span><span>${{rec.score_motivation}}/5</span></div>
+              <div class="taste-bar-track"><div class="taste-bar-fill tb-m" style="width:${{rec.score_motivation * 20}}%"></div></div>
+            </div>
+            <div class="taste-bar-item">
+              <div class="taste-bar-top"><span>逻辑直觉 L</span><span>${{rec.score_logic}}/5</span></div>
+              <div class="taste-bar-track"><div class="taste-bar-fill tb-l" style="width:${{rec.score_logic * 20}}%"></div></div>
+            </div>
+            <div class="taste-bar-item">
+              <div class="taste-bar-top"><span>主图审美 A</span><span>${{rec.score_aesthetics}}/5</span></div>
+              <div class="taste-bar-track"><div class="taste-bar-fill tb-a" style="width:${{rec.score_aesthetics * 20}}%"></div></div>
+            </div>
+          </div>
+          <div class="lb-taste-analogy"><strong>💬 大白话类比：</strong>${{esc(rec.plain_analogy)}} ｜ <strong>🎯 总评：</strong>${{esc(rec.taste_summary)}}</div>
+          <div class="lb-taste-notes">
+            <div><strong>• 动机检视：</strong>${{esc(rec.motivation_note)}}</div>
+            <div><strong>• 逻辑检视：</strong>${{esc(rec.logic_note)}}</div>
+            <div><strong>• 审美检视：</strong>${{esc(rec.aesthetics_note)}}</div>
+          </div>
+        </div>
+      `;
+      const toggleTaste = () => {{
+        state.tasteNotesOpen = !state.tasteNotesOpen;
+        tsEl.classList.toggle("is-open", state.tasteNotesOpen);
+        $("lb-taste-body").classList.toggle("collapsed", !state.tasteNotesOpen);
+        $("btn-taste-notes-toggle").textContent = state.tasteNotesOpen ? "收起三维评价 ▴" : "展开三维评价 ▾";
+        requestAnimationFrame(fitAbstractFont);
+      }};
+      $("lb-taste-head").onclick = toggleTaste;
+    }} else {{
+      tsEl.style.display = "none";
+      tsEl.innerHTML = "";
+    }}
+
     renderLightboxLang(rec);
 
     const dl = $("lb-download");
@@ -1369,6 +1715,10 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
   }};
 
   window.addEventListener("keydown", (e) => {{
+    if ($("rubric-modal").classList.contains("open")) {{
+      if (e.key === "Escape") $("rubric-modal").classList.remove("open");
+      return;
+    }}
     if (!lightbox.classList.contains("open")) return;
     if (e.key === "Escape") closeLightbox();
     else if (e.key === "ArrowRight" && state.currentIdx < state.filtered.length - 1) openLightbox(state.currentIdx + 1);
@@ -1387,15 +1737,19 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
   sortSelect.onchange = () => {{ state.sort = sortSelect.value; applyFilters(); }};
 
   function resetAll() {{
-    state.pick = ""; state.venue = ""; state.year = ""; state.dim = ""; state.pattern = "";
+    state.taste = ""; state.pick = ""; state.venue = ""; state.year = ""; state.dim = ""; state.pattern = "";
     state.q = ""; state.favOnly = false; state.sort = "rank";
     searchInput.value = ""; sortSelect.value = "rank";
     applyFilters();
   }}
   $("btn-reset-top").onclick = resetAll;
   $("btn-reset-empty").onclick = resetAll;
+  $("btn-taste-s").onclick = () => {{ state.taste = state.taste === "S" ? "" : "S"; applyFilters(); }};
   $("btn-pick-all").onclick = () => {{ state.pick = state.pick ? "" : "all"; applyFilters(); }};
   $("btn-fav-only").onclick = () => {{ state.favOnly = !state.favOnly; applyFilters(); }};
+  $("btn-rubric").onclick = () => {{ $("rubric-modal").classList.add("open"); }};
+  $("rubric-close").onclick = () => {{ $("rubric-modal").classList.remove("open"); }};
+  $("rubric-modal").onclick = (e) => {{ if (e.target === $("rubric-modal")) $("rubric-modal").classList.remove("open"); }};
 
   function downloadFile(name, content, mime) {{
     const blob = new Blob([content], {{ type: mime }});
@@ -1406,11 +1760,11 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
   }}
 
   $("btn-export-csv").onclick = () => {{
-    const cols = ["rank","featured_group","akr_takeaway","venue","venue_year","venue_tier","citations","akr_dim","pattern","arxiv_id","title","title_zh","figure_num","figure_caption_zh","abstract_zh","arxiv_url","pdf_url"];
+    const cols = ["rank","taste_tier","taste_total","score_motivation","score_logic","score_aesthetics","paper_type","plain_analogy","taste_summary","motivation_note","logic_note","aesthetics_note","featured_group","akr_takeaway","venue","venue_year","venue_tier","citations","akr_dim","pattern","arxiv_id","title","title_zh","figure_num","figure_caption_zh","abstract_zh","arxiv_url","pdf_url"];
     const eCsv = (v) => '"' + String(v ?? "").replace(/"/g, '""') + '"';
     const lines = [cols.join(",")].concat(state.filtered.map((r) => cols.map((c) => eCsv(r[c])).join(",")));
     downloadFile(`akr_topconf_figures_${{state.filtered.length}}.csv`, "\uFEFF" + lines.join("\r\n"), "text/csv;charset=utf-8");
-    showToast(`已导出 ${{state.filtered.length}} 篇 CSV 表格`);
+    showToast(`已导出 ${{state.filtered.length}} 篇 CSV 表格（含 Taste 评分）`);
   }};
 
   $("btn-export-md").onclick = () => {{
@@ -1418,6 +1772,7 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
       `# AKR 顶会论文主架构图灵感精选（${{state.filtered.length}} 篇）\n`,
       ...state.filtered.map((r, i) =>
         `## ${{i + 1}}. [${{r.venue}} ${{r.venue_year}}] ${{r.title_zh}} (${{r.title}})\n` +
+        (r.taste_tier ? `- **科研 Taste 量化评分**：**${{r.taste_tier}}级 · ${{r.taste_total}}/15**（动机 ${{r.score_motivation}}/5 · 逻辑 ${{r.score_logic}}/5 · 审美 ${{r.score_aesthetics}}/5 ｜ ${{r.paper_type}}）\n  - **大白话类比**：${{r.plain_analogy}}\n  - **一句话总评**：${{r.taste_summary}}\n  - **三维细评**：动机：${{r.motivation_note}} ｜ 逻辑：${{r.logic_note}} ｜ 审美：${{r.aesthetics_note}}\n` : "") +
         (r.featured_group ? `- **⭐ 重点借鉴（${{r.featured_group}}）**：${{r.akr_takeaway}}\n` : "") +
         `- **AKR 维度**：${{r.akr_dim}} ｜ **图型**：${{r.pattern}} ｜ **论文**：[arXiv:${{r.arxiv_id}}](${{r.arxiv_url}}) ([PDF](${{r.pdf_url}}))\n` +
         `- **主图说明（Fig.${{r.figure_num}}）**：${{r.figure_caption_zh}}\n` +
@@ -1425,7 +1780,7 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
       )
     ].join("\n");
     downloadFile(`akr_topconf_figures_${{state.filtered.length}}.md`, md, "text/markdown;charset=utf-8");
-    showToast(`已导出 ${{state.filtered.length}} 篇 Markdown 笔记`);
+    showToast(`已导出 ${{state.filtered.length}} 篇 Markdown 笔记（含 Taste 评分）`);
   }};
 
   function syncTheme() {{
@@ -1455,6 +1810,8 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
 
   ALL.forEach((r) => {{
     r._search = [
+      r.taste_tier ? r.taste_tier + "级" : "", r.paper_type, r.plain_analogy, r.taste_summary,
+      r.motivation_note, r.logic_note, r.aesthetics_note,
       r.featured_group, r.akr_takeaway,
       r.title, r.title_zh, r.venue, r.venue_year, r.venue_tier,
       r.akr_dim, r.pattern, r.arxiv_id, (r.authors || []).join(" "),
