@@ -421,6 +421,72 @@ a {{ color: inherit; }}
   margin: 0; font-size: 12px; color: var(--text-2); line-height: 1.48;
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
 }}
+.card.is-featured {{
+  border-color: rgba(217, 119, 6, 0.45);
+  box-shadow: 0 2px 10px rgba(217, 119, 6, 0.08);
+}}
+.card.is-featured:hover {{
+  border-color: #d97706;
+}}
+.b-pick {{
+  background: linear-gradient(135deg, #f59e0b 0%, #ea580c 100%);
+  color: #ffffff;
+}}
+.card-takeaway {{
+  margin: 1px 0 0;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: var(--amber-soft);
+  border-left: 3px solid #d97706;
+  font-size: 11.8px;
+  line-height: 1.45;
+  color: var(--text);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}}
+.facet-tag.pick {{
+  background: linear-gradient(135deg, #fef3c7 0%, #ffedd5 100%);
+  color: #b45309;
+  border: 1px solid rgba(217, 119, 6, 0.25);
+}}
+[data-theme="dark"] .facet-tag.pick {{
+  background: rgba(245, 158, 11, 0.2);
+  color: #fbbf24;
+}}
+.pill.active-gold {{
+  background: linear-gradient(135deg, #d97706 0%, #ea580c 100%);
+  border-color: #d97706;
+  color: #ffffff;
+  font-weight: 650;
+}}
+.pill.active-gold .cnt {{ opacity: 0.9; }}
+.stat-pill.pick-stat {{
+  background: linear-gradient(135deg, #fef3c7 0%, #ffedd5 100%);
+  border: 1px solid rgba(217, 119, 6, 0.35);
+  color: #b45309;
+  cursor: pointer;
+}}
+[data-theme="dark"] .stat-pill.pick-stat {{
+  background: rgba(245, 158, 11, 0.18);
+  color: #fbbf24;
+}}
+.lb-takeaway-box {{
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--amber-soft);
+  border: 1px solid rgba(217, 119, 6, 0.32);
+  border-left: 4px solid #d97706;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--text);
+}}
+.lb-takeaway-box .tk-head {{
+  font-weight: 750;
+  color: var(--amber);
+  margin-bottom: 3px;
+}}
 .card-foot {{
   margin-top: 2px; padding-top: 7px; border-top: 1px dashed var(--border);
   display: flex; align-items: center; justify-content: space-between;
@@ -604,6 +670,7 @@ a {{ color: inherit; }}
       </div>
     </div>
     <div class="brand-actions">
+      <button class="btn-util" id="btn-pick-all" title="一键筛选 18 篇 AKR 重点借鉴论文">⭐ 重点借鉴 (<span id="pick-count-btn">0</span>)</button>
       <button class="btn-util" id="btn-fav-only" title="仅查看已收藏的主架构图">☆ 仅看收藏 (<span id="fav-count-btn">0</span>)</button>
       <button class="btn-util" id="btn-export-md" title="导出当前筛选结果为 Markdown 灵感笔记">导出 Markdown</button>
       <button class="btn-util" id="btn-export-csv" title="导出当前筛选结果为 CSV 表格">导出 CSV</button>
@@ -636,6 +703,7 @@ a {{ color: inherit; }}
     </div>
 
     <div class="filter-rows">
+      <div class="filter-line" id="row-pick"></div>
       <div class="filter-line" id="row-venue"></div>
       <div class="filter-line">
         <div class="filter-group-inline" id="row-year"></div>
@@ -697,6 +765,8 @@ a {{ color: inherit; }}
       <p class="lb-title-sub" id="lb-title-sub"></p>
       <p class="lb-authors" id="lb-authors"></p>
 
+      <div class="lb-takeaway-box" id="lb-takeaway" style="display:none;"></div>
+
       <section class="abstract-box">
         <div class="abstract-head">
           <span class="abstract-source-tag" id="lb-abs-source"></span>
@@ -731,12 +801,14 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
   const DATA = window.__AKR_GALLERY_DATA__;
   const ALL = DATA.records || [];
 
+  const PICK_GROUPS = ["方向1 · 缺口状态机", "方向2 · 轨迹成本与效用", "方向3 · 跨面协同与仲裁", "主图画法与标杆"];
   const VENUE_ORDER = ["ACL", "ICLR", "EMNLP", "NeurIPS", "ICML", "WWW", "SIGIR", "KDD", "NAACL", "COLM", "AAAI", "CIKM/WSDM/TACL", "arXiv 前沿"];
   const YEARS = ["2026", "2025", "2024", "2023", "toponly"];
   const AKR_DIMS = ["跨面与多源路由", "表格×图×文档协同", "Agentic RAG 与多跳取证", "认识边界与验证抗噪", "记忆路由与上下文控制", "多智能体与工具编排"];
   const PATTERNS = ["主架构与框架图", "路由与决策流", "协同取证管线", "系统综述与分类图", "动机与范式对比"];
 
   const state = {{
+    pick: "",
     venue: "",
     year: "",
     dim: "",
@@ -796,6 +868,7 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
 
   function readUrlState() {{
     const sp = new URLSearchParams(location.search);
+    state.pick = sp.get("pick") || "";
     state.venue = sp.get("v") || "";
     state.year = sp.get("y") || "";
     state.dim = sp.get("d") || "";
@@ -809,6 +882,7 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
 
   function writeUrlState(hashId) {{
     const sp = new URLSearchParams();
+    if (state.pick) sp.set("pick", state.pick);
     if (state.venue) sp.set("v", state.venue);
     if (state.year) sp.set("y", state.year);
     if (state.dim) sp.set("d", state.dim);
@@ -825,25 +899,42 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
     const topCnt = ALL.filter((x) => x.venue !== "arXiv 前沿").length;
     const recent25 = ALL.filter((x) => x.venue_year >= 2025).length;
     const highCite = ALL.filter((x) => x.citations >= 50).length;
+    const pickCnt = ALL.filter((x) => Boolean(x.featured_group)).length;
+    $("pick-count-btn").textContent = String(pickCnt);
     $("global-stats").innerHTML = `
       <span class="stat-pill">共 <strong>${{ALL.length}}</strong> 张 AKR 论文主架构图</span>
+      <span class="stat-pill pick-stat" id="stat-pick-pill" title="点击一键查看全部重点借鉴论文">⭐ 重点借鉴 <strong>${{pickCnt}}</strong> 篇</span>
       <span class="stat-pill topc">🏛 已确认顶会 ${{topCnt}} 篇（${{Math.round(topCnt * 100 / Math.max(1, ALL.length))}}%）</span>
       <span class="stat-pill fresh">✨ 2025–2026 前沿 ${{recent25}} 篇</span>
       <span class="stat-pill cite">🔥 高引标杆（50+ 引用）${{highCite}} 篇</span>
       <span class="stat-pill fav" id="stat-fav-pill">♥ 已收藏 <span id="stat-fav-num">${{state.favs.size}}</span></span>
       <span class="stat-note">216-DPI 论文 PDF 精准提取 · 0 工程概念图 · 100% 视觉质检</span>
     `;
+    $("stat-pick-pill").onclick = () => {{ state.pick = state.pick === "all" ? "" : "all"; applyFilters(); }};
     $("stat-fav-pill").onclick = () => {{ state.favOnly = !state.favOnly; applyFilters(); }};
     saveFavs();
   }}
 
   function renderFilters() {{
-    const vc = {{}}, dc = {{}}, pc = {{}};
+    const vc = {{}}, dc = {{}}, pc = {{}}, pkc = {{}};
+    let totalPick = 0;
     ALL.forEach((r) => {{
       vc[r.venue] = (vc[r.venue] || 0) + 1;
       dc[r.akr_dim] = (dc[r.akr_dim] || 0) + 1;
       pc[r.pattern] = (pc[r.pattern] || 0) + 1;
+      if (r.featured_group) {{
+        pkc[r.featured_group] = (pkc[r.featured_group] || 0) + 1;
+        totalPick += 1;
+      }}
     }});
+
+    $("row-pick").innerHTML =
+      `<span class="facet-tag pick">★ 重点借鉴</span>` +
+      `<button class="pill ${{state.pick === "" ? "active-ink" : ""}}" data-k="pick" data-v="">全部</button>` +
+      `<button class="pill ${{state.pick === "all" ? "active-gold" : ""}}" data-k="pick" data-v="all">⭐ 全部重点借鉴 <span class="cnt">${{totalPick}}</span></button>` +
+      PICK_GROUPS.filter((g) => pkc[g]).map((g) =>
+        `<button class="pill ${{state.pick === g ? "active-gold" : ""}}" data-k="pick" data-v="${{esc(g)}}">${{esc(g)}} <span class="cnt">${{pkc[g]}}</span></button>`
+      ).join("");
 
     $("row-venue").innerHTML =
       `<span class="facet-tag venue">● 顶会</span>` +
@@ -888,6 +979,13 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
     const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
 
     let list = ALL.filter((r) => {{
+      if (state.pick) {{
+        if (state.pick === "all") {{
+          if (!r.featured_group) return false;
+        }} else if (r.featured_group !== state.pick) {{
+          return false;
+        }}
+      }}
       if (state.venue && r.venue !== state.venue) return false;
       if (state.year) {{
         if (state.year === "toponly") {{
@@ -907,7 +1005,9 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
       return true;
     }});
 
-    if (state.sort === "rank") list.sort((a, b) => a.rank - b.rank);
+    if (state.pick && state.sort === "rank") {{
+      list.sort((a, b) => PICK_GROUPS.indexOf(a.featured_group) - PICK_GROUPS.indexOf(b.featured_group) || a.rank - b.rank);
+    }} else if (state.sort === "rank") list.sort((a, b) => a.rank - b.rank);
     else if (state.sort === "year") list.sort((a, b) => b.venue_year - a.venue_year || b.citations - a.citations || a.rank - b.rank);
     else if (state.sort === "cite") list.sort((a, b) => b.citations - a.citations || a.rank - b.rank);
     else if (state.sort === "venue") list.sort((a, b) => VENUE_ORDER.indexOf(a.venue) - VENUE_ORDER.indexOf(b.venue) || b.venue_year - a.venue_year);
@@ -921,12 +1021,14 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
   }}
 
   function updateSummary() {{
-    const hasFilter = Boolean(state.venue || state.year || state.dim || state.pattern || state.q.trim() || state.favOnly);
+    const hasFilter = Boolean(state.pick || state.venue || state.year || state.dim || state.pattern || state.q.trim() || state.favOnly);
     searchClear.classList.toggle("show", Boolean(state.q.trim()));
     $("btn-reset-top").classList.toggle("show", hasFilter);
+    $("btn-pick-all").classList.toggle("active", Boolean(state.pick));
     $("btn-fav-only").classList.toggle("active", state.favOnly);
 
     const parts = [];
+    if (state.pick) parts.push(state.pick === "all" ? "⭐ 重点借鉴" : "⭐ " + state.pick);
     if (state.venue) parts.push(state.venue);
     if (state.year) parts.push(state.year === "toponly" ? "仅顶会" : state.year);
     if (state.dim) parts.push(state.dim);
@@ -973,13 +1075,16 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
   function buildCard(rec, idx) {{
     const art = document.createElement("article");
     const isAward = ["Oral", "Spotlight", "Best Paper"].includes(rec.venue_tier);
-    art.className = "card" + (isAward ? " is-award" : "");
+    const isFeatured = Boolean(rec.featured_group);
+    art.className = "card" + (isFeatured ? " is-featured" : "") + (isAward ? " is-award" : "");
     art.tabIndex = 0;
     art.setAttribute("role", "button");
 
     const isFav = state.favs.has(rec.id);
     const tierTxt = rec.venue_tier ? " · " + rec.venue_tier : "";
+    const pickChip = isFeatured ? `<span class="b-chip b-pick">⭐ ${{esc(rec.featured_group)}}</span>` : "";
     const citeHtml = rec.citations >= 5 ? `<span class="b-chip b-cite">引用 ${{rec.citations.toLocaleString()}}</span>` : "";
+    const takeawayHtml = rec.akr_takeaway ? `<p class="card-takeaway"><strong>💡 AKR 借鉴：</strong>${{esc(rec.akr_takeaway)}}</p>` : "";
 
     art.innerHTML = `
       <div class="img-slot" style="aspect-ratio: ${{rec.width}} / ${{rec.height}};">
@@ -989,12 +1094,14 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
       </div>
       <div class="card-body">
         <div class="card-badges">
+          ${{pickChip}}
           <span class="b-chip b-dim">${{esc(rec.akr_dim)}}</span>
           <span class="b-chip b-pattern">${{esc(rec.pattern)}}</span>
           ${{citeHtml}}
         </div>
         <h3 class="card-title-zh">${{esc(rec.title_zh || rec.title)}}</h3>
         <p class="card-title-en">${{esc(rec.title)}}</p>
+        ${{takeawayHtml}}
         <p class="card-cap-preview">${{esc(rec.figure_caption_zh || rec.figure_caption)}}</p>
         <div class="card-foot">
           <span>Fig.${{rec.figure_num}} · arXiv:${{esc(rec.arxiv_id)}}</span>
@@ -1090,8 +1197,10 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
 
     $("lb-hd-badge").textContent = `${{rec.venue}} ${{rec.venue_year}} · Fig.${{rec.figure_num}} · ${{rec.width}}×${{rec.height}} PNG (${{rec.size_kb}} KB) · #${{idx + 1}}/${{state.filtered.length}}`;
     const tierBadge = rec.venue_tier ? `<span class="b-chip" style="background:#be123c;color:#fff;">${{esc(rec.venue_tier)}}</span>` : "";
+    const pickBadge = rec.featured_group ? `<span class="b-chip b-pick">⭐ ${{esc(rec.featured_group)}}</span>` : "";
     const citeBadge = rec.citations >= 1 ? `<span class="b-chip b-cite">引用 ${{rec.citations.toLocaleString()}}</span>` : "";
     $("lb-badges").innerHTML = `
+      ${{pickBadge}}
       <span class="b-chip ${{venueClass(rec.venue)}}">${{esc(rec.venue)}} ${{rec.venue_year}}</span>
       ${{tierBadge}}
       <span class="b-chip b-dim">${{esc(rec.akr_dim)}}</span>
@@ -1102,6 +1211,15 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
     $("lb-authors").textContent = (rec.authors && rec.authors.length)
       ? "作者：" + rec.authors.join(", ") + (rec.published ? `（提交于 ${{rec.published}}）` : "")
       : "";
+
+    const tkEl = $("lb-takeaway");
+    if (rec.akr_takeaway) {{
+      tkEl.style.display = "block";
+      tkEl.innerHTML = `<div class="tk-head">⭐ AKR 重点借鉴要点（${{esc(rec.featured_group)}}）</div><div>${{esc(rec.akr_takeaway)}}</div>`;
+    }} else {{
+      tkEl.style.display = "none";
+      tkEl.innerHTML = "";
+    }}
 
     renderLightboxLang(rec);
 
@@ -1211,13 +1329,14 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
   sortSelect.onchange = () => {{ state.sort = sortSelect.value; applyFilters(); }};
 
   function resetAll() {{
-    state.venue = ""; state.year = ""; state.dim = ""; state.pattern = "";
+    state.pick = ""; state.venue = ""; state.year = ""; state.dim = ""; state.pattern = "";
     state.q = ""; state.favOnly = false; state.sort = "rank";
     searchInput.value = ""; sortSelect.value = "rank";
     applyFilters();
   }}
   $("btn-reset-top").onclick = resetAll;
   $("btn-reset-empty").onclick = resetAll;
+  $("btn-pick-all").onclick = () => {{ state.pick = state.pick ? "" : "all"; applyFilters(); }};
   $("btn-fav-only").onclick = () => {{ state.favOnly = !state.favOnly; applyFilters(); }};
 
   function downloadFile(name, content, mime) {{
@@ -1229,7 +1348,7 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
   }}
 
   $("btn-export-csv").onclick = () => {{
-    const cols = ["rank","venue","venue_year","venue_tier","citations","akr_dim","pattern","arxiv_id","title","title_zh","figure_num","figure_caption_zh","abstract_zh","arxiv_url","pdf_url"];
+    const cols = ["rank","featured_group","akr_takeaway","venue","venue_year","venue_tier","citations","akr_dim","pattern","arxiv_id","title","title_zh","figure_num","figure_caption_zh","abstract_zh","arxiv_url","pdf_url"];
     const eCsv = (v) => '"' + String(v ?? "").replace(/"/g, '""') + '"';
     const lines = [cols.join(",")].concat(state.filtered.map((r) => cols.map((c) => eCsv(r[c])).join(",")));
     downloadFile(`akr_topconf_figures_${{state.filtered.length}}.csv`, "\uFEFF" + lines.join("\r\n"), "text/csv;charset=utf-8");
@@ -1241,6 +1360,7 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
       `# AKR 顶会论文主架构图灵感精选（${{state.filtered.length}} 篇）\n`,
       ...state.filtered.map((r, i) =>
         `## ${{i + 1}}. [${{r.venue}} ${{r.venue_year}}] ${{r.title_zh}} (${{r.title}})\n` +
+        (r.featured_group ? `- **⭐ 重点借鉴（${{r.featured_group}}）**：${{r.akr_takeaway}}\n` : "") +
         `- **AKR 维度**：${{r.akr_dim}} ｜ **图型**：${{r.pattern}} ｜ **论文**：[arXiv:${{r.arxiv_id}}](${{r.arxiv_url}}) ([PDF](${{r.pdf_url}}))\n` +
         `- **主图说明（Fig.${{r.figure_num}}）**：${{r.figure_caption_zh}}\n` +
         `- **中文摘要**：${{r.abstract_zh}}\n`
@@ -1276,6 +1396,7 @@ window.__AKR_GALLERY_DATA__ = {safe_json};
 
   ALL.forEach((r) => {{
     r._search = [
+      r.featured_group, r.akr_takeaway,
       r.title, r.title_zh, r.venue, r.venue_year, r.venue_tier,
       r.akr_dim, r.pattern, r.arxiv_id, (r.authors || []).join(" "),
       r.figure_caption, r.figure_caption_zh, r.abstract_orig, r.abstract_zh
